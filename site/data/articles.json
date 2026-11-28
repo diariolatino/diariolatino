@@ -1,5 +1,64 @@
 [
   {
+    "id": "2e144c82-6a2b-40b7-ae20-ef6e4131013c",
+    "titulo": "Argentina mantém processo petrolífero nas Malvinas aberto",
+    "lead": "Argentina confirmou que a ação judicial sobre direitos de exploração de petróleo nas Ilhas Malvinas continua em curso após a rejeição de medida cautelar, mantendo viva a disputa soberana.",
+    "categoria": "Política",
+    "pais": "Argentina",
+    "publicado_em": "2026-11-28T17:06:52.900933+00:00",
+    "fontes": [
+      "GDELT"
+    ],
+    "url_fonte_original": "https://misionesonline.net/2026/11/28/juicio-por-el-petroleo-en-malvinas/",
+    "imagem": {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/97/2019_Visita_da_Excelent%C3%ADssima_Senhora_Gabriela_Michetti%2C_Vice-Presidente_da_Argentina.jpg/1280px-2019_Visita_da_Excelent%C3%ADssima_Senhora_Gabriela_Michetti%2C_Vice-Presidente_da_Argentina.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "fonte": "Wikimedia Commons",
+      "licenca": "CC BY 2.0",
+      "licenca_url": "https://creativecommons.org/licenses/by/2.0",
+      "nivel_licenca": "cc_by",
+      "tipo_busca": "entidade",
+      "autor": "Palácio do Planalto",
+      "url_pagina": "https://commons.wikimedia.org/wiki/File:2019_Visita_da_Excelent%C3%ADssima_Senhora_Gabriela_Michetti,_Vice-Presidente_da_Argentina.jpg",
+      "entidade": "Presidente da Argentina",
+      "verificada_em": "2026-11-28",
+      "photographer": "Palácio do Planalto",
+      "photographer_url": "https://commons.wikimedia.org/wiki/File:2019_Visita_da_Excelent%C3%ADssima_Senhora_Gabriela_Michetti,_Vice-Presidente_da_Argentina.jpg",
+      "pexels_url": "https://commons.wikimedia.org/wiki/File:2019_Visita_da_Excelent%C3%ADssima_Senhora_Gabriela_Michetti,_Vice-Presidente_da_Argentina.jpg",
+      "fonte_nome": "Wikimedia Commons",
+      "fonte_url": "https://commons.wikimedia.org/wiki/File:2019_Visita_da_Excelent%C3%ADssima_Senhora_Gabriela_Michetti,_Vice-Presidente_da_Argentina.jpg"
+    },
+    "imagem_busca": {
+      "entidades": [
+        "Presidente da Argentina",
+        "Tribunal da Argentina",
+        "Ilhas Malvinas"
+      ],
+      "lugares": [
+        "Palácio do Congresso Nacional, Buenos Aires",
+        "Buenos Aires"
+      ],
+      "palavras_chave": [
+        "Argentina Falkland Islands oil dispute",
+        "Malvinas oil drilling",
+        "Argentina government press conference"
+      ]
+    },
+    "imagem_tentativas": 0,
+    "imagem_ultima_tentativa_em": null,
+    "selo_ia": "Conteúdo redigido com auxílio de inteligência artificial, a partir de fontes verificadas",
+    "traducoes": {
+      "es": {
+        "titulo": "Argentina mantiene abierto el juicio por petróleo en Malvinas tras rechazo cautelar",
+        "lead": "Argentina confirmó que la acción judicial sobre derechos de explotación de petróleo en las Islas Malvinas continúa en curso tras la rechaza de una medida cautelar, manteniendo viva la disputa soberana."
+      },
+      "en": {
+        "titulo": "Argentina keeps oil lawsuit over Falklands open after precautionary rejection",
+        "lead": "Argentina confirmed that the legal action over oil exploration rights in the Falkland Islands remains active after a court rejected a precautionary measure, keeping the sovereignty dispute alive."
+      }
+    },
+    "atualizacao_de": null
+  },
+  {
     "id": "051acc86-b670-490e-886f-3de7afe23d61",
     "titulo": "Senado tipifica fraude contábil após escândalo das Americanas",
     "lead": "A Comissão de Constituição e Justiça do Senado aprovou, nesta quarta (25), projeto que cria crime de fraude contábil com pena de até seis anos, visando coibir fraudes como a que abalou as Lojas Americanas.",
