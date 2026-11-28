@@ -1,5 +1,65 @@
 [
   {
+    "id": "2922835e-d072-4bbf-b505-61507ec995fc",
+    "titulo": "EUA mantém fronteira fechada diante de caravanas migrantes",
+    "lead": "O governo dos Estados Unidos reiterou que a fronteira sul permanece inacessível a quem entra irregularmente, alertando que caravanas de migrantes avançam em direção ao território norteamericano.",
+    "categoria": "Segurança",
+    "pais": "América Latina",
+    "publicado_em": "2026-11-28T22:57:00.402378+00:00",
+    "fontes": [
+      "GDELT"
+    ],
+    "url_fonte_original": "https://www.diariolasamericas.com/eeuu/eeuu-advierte-que-la-frontera-sigue-cerrada-la-migracion-ilegal-el-avance-caravanas-migrantes-n5405958",
+    "imagem": {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/94/Depotation_Flight_to_Colombia_in_a_flight_from_Miramar%2C_California_by_the_U.S._Customs_and_Border_Protection_%28CBP%29_on_January_27%2C_2025_-_15.jpg/1280px-Depotation_Flight_to_Colombia_in_a_flight_from_Miramar%2C_California_by_the_U.S._Customs_and_Border_Protection_%28CBP%29_on_January_27%2C_2025_-_15.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "fonte": "Wikimedia Commons",
+      "licenca": "Public domain",
+      "licenca_url": "",
+      "nivel_licenca": "sem_restricoes",
+      "tipo_busca": "entidade",
+      "autor": "CBP Photography",
+      "url_pagina": "https://commons.wikimedia.org/wiki/File:Depotation_Flight_to_Colombia_in_a_flight_from_Miramar,_California_by_the_U.S._Customs_and_Border_Protection_(CBP)_on_January_27,_2025_-_15.jpg",
+      "entidade": "U.S. Customs and Border Protection",
+      "verificada_em": "2026-11-28",
+      "photographer": "CBP Photography",
+      "photographer_url": "https://commons.wikimedia.org/wiki/File:Depotation_Flight_to_Colombia_in_a_flight_from_Miramar,_California_by_the_U.S._Customs_and_Border_Protection_(CBP)_on_January_27,_2025_-_15.jpg",
+      "pexels_url": "https://commons.wikimedia.org/wiki/File:Depotation_Flight_to_Colombia_in_a_flight_from_Miramar,_California_by_the_U.S._Customs_and_Border_Protection_(CBP)_on_January_27,_2025_-_15.jpg",
+      "fonte_nome": "Wikimedia Commons",
+      "fonte_url": "https://commons.wikimedia.org/wiki/File:Depotation_Flight_to_Colombia_in_a_flight_from_Miramar,_California_by_the_U.S._Customs_and_Border_Protection_(CBP)_on_January_27,_2025_-_15.jpg"
+    },
+    "imagem_busca": {
+      "entidades": [
+        "U.S. Customs and Border Protection",
+        "U.S. Department of Homeland Security",
+        "El Paso border crossing"
+      ],
+      "lugares": [
+        "El Paso Port of Entry",
+        "El Paso, Texas",
+        "U.S.-Mexico border"
+      ],
+      "palavras_chave": [
+        "U.S. border patrol agents",
+        "Mexico-US border fence",
+        "Migrant caravan near El Paso"
+      ]
+    },
+    "imagem_tentativas": 0,
+    "imagem_ultima_tentativa_em": null,
+    "selo_ia": "Conteúdo redigido com auxílio de inteligência artificial, a partir de fontes verificadas",
+    "traducoes": {
+      "es": {
+        "titulo": "EEUU mantiene frontera cerrada ante caravanas migrantes",
+        "lead": "El gobierno de Estados Unidos reiteró que la frontera sur sigue inaccesible para quienes ingresan de forma irregular, advirtiendo que caravanas de migrantes avanzan hacia territorio norteamericano."
+      },
+      "en": {
+        "titulo": "US keeps border closed as migrant caravans advance",
+        "lead": "The United States government reiterated that the southern border remains inaccessible to those entering irregularly, warning that migrant caravans are advancing toward American territory."
+      }
+    },
+    "atualizacao_de": null
+  },
+  {
     "id": "2e144c82-6a2b-40b7-ae20-ef6e4131013c",
     "titulo": "Argentina mantém processo petrolífero nas Malvinas aberto",
     "lead": "Argentina confirmou que a ação judicial sobre direitos de exploração de petróleo nas Ilhas Malvinas continua em curso após a rejeição de medida cautelar, mantendo viva a disputa soberana.",
