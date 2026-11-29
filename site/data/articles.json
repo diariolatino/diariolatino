@@ -1,5 +1,61 @@
 [
   {
+    "id": "83b7fab0-368d-477d-8513-5bd915a460bf",
+    "titulo": "Brasil impede retorno do embaixador à Argentina",
+    "lead": "O governo brasileiro decidiu que o embaixador Julio Bitelli não pode reassumir o posto em Buenos Aires, reforçando a rebaixada das relações diplomáticas entre os dois países.",
+    "categoria": "Política",
+    "pais": "Brasil",
+    "publicado_em": "2026-11-29T12:19:37.454192+00:00",
+    "fontes": [
+      "Agência Brasil"
+    ],
+    "url_fonte_original": "https://agenciabrasil.ebc.com.br/internacional/noticia/2026-11/brasil-decide-que-embaixador-nao-deve-mais-voltar-argentina-de-milei",
+    "imagem": {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/76/2024-07-15_Reuni%C3%A3o_de_Geraldo_Alckmin_com_Julio_Glinternick_Bitelli%2C_21.jpg/1280px-2024-07-15_Reuni%C3%A3o_de_Geraldo_Alckmin_com_Julio_Glinternick_Bitelli%2C_21.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "fonte": "Wikimedia Commons",
+      "licenca": "CC BY 2.0",
+      "licenca_url": "https://creativecommons.org/licenses/by/2.0",
+      "nivel_licenca": "cc_by",
+      "tipo_busca": "entidade",
+      "autor": "Vice-Presidência da República (VPR)",
+      "url_pagina": "https://commons.wikimedia.org/wiki/File:2024-07-15_Reuni%C3%A3o_de_Geraldo_Alckmin_com_Julio_Glinternick_Bitelli,_21.jpg",
+      "entidade": "Julio Bitelli",
+      "verificada_em": "2026-11-29",
+      "photographer": "Vice-Presidência da República (VPR)",
+      "photographer_url": "https://commons.wikimedia.org/wiki/File:2024-07-15_Reuni%C3%A3o_de_Geraldo_Alckmin_com_Julio_Glinternick_Bitelli,_21.jpg",
+      "pexels_url": "https://commons.wikimedia.org/wiki/File:2024-07-15_Reuni%C3%A3o_de_Geraldo_Alckmin_com_Julio_Glinternick_Bitelli,_21.jpg",
+      "fonte_nome": "Wikimedia Commons",
+      "fonte_url": "https://commons.wikimedia.org/wiki/File:2024-07-15_Reuni%C3%A3o_de_Geraldo_Alckmin_com_Julio_Glinternick_Bitelli,_21.jpg"
+    },
+    "imagem_busca": {
+      "entidades": [
+        "Julio Bitelli",
+        "Embaixada do Brasil em Buenos Aires",
+        "Itamaraty"
+      ],
+      "lugares": [],
+      "palavras_chave": [
+        "Julio Bitelli Buenos Aires embassy",
+        "Brazil Argentina diplomatic tension",
+        "South American diplomatic meeting"
+      ]
+    },
+    "imagem_tentativas": 0,
+    "imagem_ultima_tentativa_em": null,
+    "selo_ia": "Conteúdo redigido com auxílio de inteligência artificial, a partir de fontes verificadas",
+    "traducoes": {
+      "es": {
+        "titulo": "Brasil impide retorno del embajador a Argentina",
+        "lead": "El gobierno brasileño decidió que el embajador Julio Bitelli no puede retomar su cargo en Buenos Aires, reforzando el descenso de las relaciones diplomáticas entre ambos países."
+      },
+      "en": {
+        "titulo": "Brazil blocks ambassador's return to Argentina",
+        "lead": "The Brazilian government decided that Ambassador Julio Bitelli cannot resume his post in Buenos Aires, reinforcing the downgrade of diplomatic relations between the two countries."
+      }
+    },
+    "atualizacao_de": "1e16e54b-21ef-4961-b67b-c8e6188a4870"
+  },
+  {
     "id": "7ca166e8-743a-40c3-8c24-99dd8a13c950",
     "titulo": "Venezuela elimina visto para cidadãos panamenhos",
     "lead": "Venezuela anunciou a suspensão do visto de entrada para cidadãos panamenhos, medida que deve facilitar viagens e comércio entre os dois países sul‑americanos da região latina.",
