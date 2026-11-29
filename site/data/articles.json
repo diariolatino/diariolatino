@@ -1,5 +1,61 @@
 [
   {
+    "id": "7ca166e8-743a-40c3-8c24-99dd8a13c950",
+    "titulo": "Venezuela elimina visto para cidadãos panamenhos",
+    "lead": "Venezuela anunciou a suspensão do visto de entrada para cidadãos panamenhos, medida que deve facilitar viagens e comércio entre os dois países sul‑americanos da região latina.",
+    "categoria": "Política",
+    "pais": "Venezuela",
+    "publicado_em": "2026-11-29T03:26:47.003019+00:00",
+    "fontes": [
+      "GDELT"
+    ],
+    "url_fonte_original": "https://www.critica.com.pa/nacional/venezuela-elimina-el-requisito-de-visado-para-los-ciudadanos-de-panama-520702",
+    "imagem": {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8b/2023-07-03_Ses%C3%A3o_Solene_-_Dia_Mundial_do_Refugiado_04.jpg/1280px-2023-07-03_Ses%C3%A3o_Solene_-_Dia_Mundial_do_Refugiado_04.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "fonte": "Wikimedia Commons",
+      "licenca": "CC BY 2.0",
+      "licenca_url": "https://creativecommons.org/licenses/by/2.0",
+      "nivel_licenca": "cc_by",
+      "tipo_busca": "entidade",
+      "autor": "Senado Federal",
+      "url_pagina": "https://commons.wikimedia.org/wiki/File:2023-07-03_Ses%C3%A3o_Solene_-_Dia_Mundial_do_Refugiado_04.jpg",
+      "entidade": "Ministério das Relações Exteriores da Venezuela",
+      "verificada_em": "2026-11-29",
+      "photographer": "Senado Federal",
+      "photographer_url": "https://commons.wikimedia.org/wiki/File:2023-07-03_Ses%C3%A3o_Solene_-_Dia_Mundial_do_Refugiado_04.jpg",
+      "pexels_url": "https://commons.wikimedia.org/wiki/File:2023-07-03_Ses%C3%A3o_Solene_-_Dia_Mundial_do_Refugiado_04.jpg",
+      "fonte_nome": "Wikimedia Commons",
+      "fonte_url": "https://commons.wikimedia.org/wiki/File:2023-07-03_Ses%C3%A3o_Solene_-_Dia_Mundial_do_Refugiado_04.jpg"
+    },
+    "imagem_busca": {
+      "entidades": [
+        "Ministério das Relações Exteriores da Venezuela",
+        "Embaixada da Venezuela em Panamá",
+        "Aeroporto Internacional Simón Bolívar"
+      ],
+      "lugares": [],
+      "palavras_chave": [
+        "Venezuela Panama visa agreement",
+        "Venezuela passport control",
+        "Caracas airport"
+      ]
+    },
+    "imagem_tentativas": 0,
+    "imagem_ultima_tentativa_em": null,
+    "selo_ia": "Conteúdo redigido com auxílio de inteligência artificial, a partir de fontes verificadas",
+    "traducoes": {
+      "es": {
+        "titulo": "Venezuela elimina visa para ciudadanos panameños",
+        "lead": "Venezuela anunció la suspensión del visado de entrada para ciudadanos panameños, medida que debería facilitar viajes y comercio entre los dos países sudamericanos de la región latina."
+      },
+      "en": {
+        "titulo": "Venezuela scraps visa for Panamanian citizens",
+        "lead": "Venezuela announced the suspension of entry visas for Panamanian citizens, a move that should ease travel and trade between the two South American nations of the Latin region."
+      }
+    },
+    "atualizacao_de": null
+  },
+  {
     "id": "2922835e-d072-4bbf-b505-61507ec995fc",
     "titulo": "EUA mantém fronteira fechada diante de caravanas migrantes",
     "lead": "O governo dos Estados Unidos reiterou que a fronteira sul permanece inacessível a quem entra irregularmente, alertando que caravanas de migrantes avançam em direção ao território norteamericano.",
