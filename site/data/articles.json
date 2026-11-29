@@ -1,5 +1,61 @@
 [
   {
+    "id": "dd1d4f63-38ca-464a-9703-b2f8aa3964c4",
+    "titulo": "Polícia Civil prende líder da milícia no Rio",
+    "lead": "Leonardo Magalhães Gomes da Silva, conhecido como Capitão Léo, foi capturado em operação da Delegacia de Homicídios da Capital, reforçando o combate à disputa territorial entre milícias e facções no Rio de Janeiro.",
+    "categoria": "Segurança",
+    "pais": "Brasil",
+    "publicado_em": "2026-11-29T20:48:36.486604+00:00",
+    "fontes": [
+      "Agência Brasil"
+    ],
+    "url_fonte_original": "https://agenciabrasil.ebc.com.br/geral/noticia/2026-11/policia-civil-prende-lider-de-milicia-no-rio-de-janeiro",
+    "imagem": {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/66/Banda_da_Guarda_Civil_do_Rio_de_Janeiro.JPG/1280px-Banda_da_Guarda_Civil_do_Rio_de_Janeiro.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "fonte": "Wikimedia Commons",
+      "licenca": "CC0",
+      "licenca_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "nivel_licenca": "sem_restricoes",
+      "tipo_busca": "entidade",
+      "autor": "EUDOXIO",
+      "url_pagina": "https://commons.wikimedia.org/wiki/File:Banda_da_Guarda_Civil_do_Rio_de_Janeiro.JPG",
+      "entidade": "Polícia Civil do Rio de Janeiro",
+      "verificada_em": "2026-11-29",
+      "photographer": "EUDOXIO",
+      "photographer_url": "https://commons.wikimedia.org/wiki/File:Banda_da_Guarda_Civil_do_Rio_de_Janeiro.JPG",
+      "pexels_url": "https://commons.wikimedia.org/wiki/File:Banda_da_Guarda_Civil_do_Rio_de_Janeiro.JPG",
+      "fonte_nome": "Wikimedia Commons",
+      "fonte_url": "https://commons.wikimedia.org/wiki/File:Banda_da_Guarda_Civil_do_Rio_de_Janeiro.JPG"
+    },
+    "imagem_busca": {
+      "entidades": [
+        "Leonardo Magalhães Gomes da Silva (Capitão Léo)",
+        "Delegacia de Homicídios da Capital (DHC)",
+        "Polícia Civil do Rio de Janeiro"
+      ],
+      "lugares": [],
+      "palavras_chave": [
+        "Rio de Janeiro police raid militia leader",
+        "Recreio dos Bandeirantes police operation",
+        "Brazil militia arrest"
+      ]
+    },
+    "imagem_tentativas": 0,
+    "imagem_ultima_tentativa_em": null,
+    "selo_ia": "Conteúdo redigido com auxílio de inteligência artificial, a partir de fontes verificadas",
+    "traducoes": {
+      "es": {
+        "titulo": "Policía Civil detiene líder de milicia en Río",
+        "lead": "Leonardo Magalhães Gomes da Silva, alias Capitán Léo, fue capturado en una operación de la Delegación de Homicidios de la Capital, reforzando la lucha contra la disputa territorial entre milicias y bandas en Río de Janeiro."
+      },
+      "en": {
+        "titulo": "Civil Police arrests militia leader in Rio",
+        "lead": "Leonardo Magalhães Gomes da Silva, known as Captain Léo, was captured in a Capital Homicide Division operation, strengthening the fight against territorial disputes between militias and gangs in Rio de Janeiro."
+      }
+    },
+    "atualizacao_de": "97f7c3f5-f279-4707-9342-7ca72fd702c4"
+  },
+  {
     "id": "83b7fab0-368d-477d-8513-5bd915a460bf",
     "titulo": "Brasil impede retorno do embaixador à Argentina",
     "lead": "O governo brasileiro decidiu que o embaixador Julio Bitelli não pode reassumir o posto em Buenos Aires, reforçando a rebaixada das relações diplomáticas entre os dois países.",
