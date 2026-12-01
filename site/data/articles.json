@@ -1,5 +1,61 @@
 [
   {
+    "id": "2fca01cc-d256-4ce5-ab2f-2c52bb5f4652",
+    "titulo": "Ibovespa sobe 1% e registra melhor mês desde janeiro",
+    "lead": "A bolsa brasileira avançou 1% nesta segunda‑feira, fechando próximo a 178 mil pontos e acumulando alta de 6,21% em novembro, o melhor desempenho mensal desde janeiro.",
+    "categoria": "Economia",
+    "pais": "Brasil",
+    "publicado_em": "2026-12-01T00:50:53.177257+00:00",
+    "fontes": [
+      "Agência Brasil"
+    ],
+    "url_fonte_original": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-11/bolsa-avanca-1-e-registra-melhor-desempenho-mensal-desde-janeiro",
+    "imagem": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/7/75/Ibovespa_log2_8k_64k.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "fonte": "Wikimedia Commons",
+      "licenca": "CC0",
+      "licenca_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "nivel_licenca": "sem_restricoes",
+      "tipo_busca": "entidade",
+      "autor": "Wikimedia Commons",
+      "url_pagina": "https://commons.wikimedia.org/wiki/File:Ibovespa_log2_8k_64k.png",
+      "entidade": "Ibovespa",
+      "verificada_em": "2026-12-01",
+      "photographer": "Wikimedia Commons",
+      "photographer_url": "https://commons.wikimedia.org/wiki/File:Ibovespa_log2_8k_64k.png",
+      "pexels_url": "https://commons.wikimedia.org/wiki/File:Ibovespa_log2_8k_64k.png",
+      "fonte_nome": "Wikimedia Commons",
+      "fonte_url": "https://commons.wikimedia.org/wiki/File:Ibovespa_log2_8k_64k.png"
+    },
+    "imagem_busca": {
+      "entidades": [
+        "Ibovespa",
+        "B3 – Bolsa de Valores de São Paulo",
+        "Banco Central do Brasil"
+      ],
+      "lugares": [],
+      "palavras_chave": [
+        "B3 São Paulo trading floor",
+        "Brazil stock market",
+        "São Paulo financial district"
+      ]
+    },
+    "imagem_tentativas": 0,
+    "imagem_ultima_tentativa_em": null,
+    "selo_ia": "Conteúdo redigido com auxílio de inteligência artificial, a partir de fontes verificadas",
+    "traducoes": {
+      "es": {
+        "titulo": "Ibovespa sube 1% y registra mejor mes desde enero",
+        "lead": "La bolsa brasileña avanzó 1% este lunes, cerrando cerca de 178 mil puntos y acumulando una subida del 6,21% en noviembre, el mejor desempeño mensual desde enero."
+      },
+      "en": {
+        "titulo": "Ibovespa rises 1% and logs best month since January",
+        "lead": "Brazil's stock market advanced 1% on Monday, closing near 178,000 points and posting a 6.21% gain in November, its strongest monthly performance since January."
+      }
+    },
+    "atualizacao_de": null
+  },
+  {
     "id": "263989cb-c632-4fdb-afa7-1ef8dafc9bf6",
     "titulo": "Tesouro Direto bate recorde de R$10,57 bi em outubro",
     "lead": "Em outubro, o Tesouro Direto registrou vendas de R$10,57 bilhões, 20,37% acima de setembro e 47,15% maior que no mesmo mês do ano passado, impulsionado pelo novo título Tesouro Reserva.",
