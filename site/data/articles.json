@@ -1,5 +1,65 @@
 [
   {
+    "id": "de1e0117-d70c-4e2e-a296-51b5080762a0",
+    "titulo": "São Paulo destina R$ 4 bi para frear alta de água",
+    "lead": "O estado usou R$ 4 bilhões do FAUSP para reduzir o reajuste de 6,2% nas tarifas de água e esgoto, evitando que o aumento real chegasse a 16,24% a partir de 2027.",
+    "categoria": "Economia",
+    "pais": "Brasil",
+    "publicado_em": "2026-12-01T16:51:36.239679+00:00",
+    "fontes": [
+      "Agência Brasil"
+    ],
+    "url_fonte_original": "https://agenciabrasil.ebc.com.br/geral/noticia/2026-12/%20governo-de-sp-utiliza-4-bi-para-conter-reajuste-nas-tarifas-de-agua",
+    "imagem": {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bc/Teatro_Municipal_de_S%C3%A3o_Paulo_8.jpg/1280px-Teatro_Municipal_de_S%C3%A3o_Paulo_8.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "fonte": "Wikimedia Commons",
+      "licenca": "CC0",
+      "licenca_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "nivel_licenca": "sem_restricoes",
+      "tipo_busca": "lugar",
+      "autor": "Wilfredor",
+      "url_pagina": "https://commons.wikimedia.org/wiki/File:Teatro_Municipal_de_S%C3%A3o_Paulo_8.jpg",
+      "entidade": "São Paulo, capital",
+      "verificada_em": "2026-12-01",
+      "photographer": "Wilfredor",
+      "photographer_url": "https://commons.wikimedia.org/wiki/File:Teatro_Municipal_de_S%C3%A3o_Paulo_8.jpg",
+      "pexels_url": "https://commons.wikimedia.org/wiki/File:Teatro_Municipal_de_S%C3%A3o_Paulo_8.jpg",
+      "fonte_nome": "Wikimedia Commons",
+      "fonte_url": "https://commons.wikimedia.org/wiki/File:Teatro_Municipal_de_S%C3%A3o_Paulo_8.jpg"
+    },
+    "imagem_busca": {
+      "entidades": [
+        "Fundo de Apoio à Universalização do Saneamento (FAUSP) office",
+        "Companhia de Saneamento Básico do Estado de São Paulo (Sabesp) headquarters",
+        "Governador Tarcísio de Freitas"
+      ],
+      "lugares": [
+        "Diário Oficial de São Paulo",
+        "São Paulo, capital",
+        "Sabesp headquarters, São Paulo"
+      ],
+      "palavras_chave": [
+        "São Paulo water tariff increase 2027",
+        "FAUSP fund São Paulo",
+        "Sabesp privatization"
+      ]
+    },
+    "imagem_tentativas": 0,
+    "imagem_ultima_tentativa_em": null,
+    "selo_ia": "Conteúdo redigido com auxílio de inteligência artificial, a partir de fontes verificadas",
+    "traducoes": {
+      "es": {
+        "titulo": "São Paulo destina R$ 4 mil millones para frenar alza del agua",
+        "lead": "El estado usó R$ 4 mil millones del FAUSP para reducir el ajuste del 6,2% en las tarifas de agua y alcantarillado, evitando que el aumento real alcanzara el 16,24% a partir de 2027."
+      },
+      "en": {
+        "titulo": "São Paulo allocates R$4 bn to curb water rate hike",
+        "lead": "The state used R$4 billion from the FAUSP fund to trim the 6.2% water and sewage tariff increase, preventing the real rise from reaching 16.24% starting in 2027."
+      }
+    },
+    "atualizacao_de": null
+  },
+  {
     "id": "2fca01cc-d256-4ce5-ab2f-2c52bb5f4652",
     "titulo": "Ibovespa sobe 1% e registra melhor mês desde janeiro",
     "lead": "A bolsa brasileira avançou 1% nesta segunda‑feira, fechando próximo a 178 mil pontos e acumulando alta de 6,21% em novembro, o melhor desempenho mensal desde janeiro.",
