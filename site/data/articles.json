@@ -1,5 +1,65 @@
 [
   {
+    "id": "97c7e230-9cb7-4e9e-8724-a8e9f01c7f02",
+    "titulo": "Interpol cria força‑tarefa em 12 países sul‑americanos",
+    "lead": "Doze nações da América do Sul terão, a partir de agora, uma força‑tarefa conjunta da Interpol para combater tráfico de drogas, armas e crimes ambientais, ampliando a cooperação policial regional.",
+    "categoria": "Segurança",
+    "pais": "América Latina",
+    "publicado_em": "2026-12-02T14:17:00.749986+00:00",
+    "fontes": [
+      "Agência Brasil"
+    ],
+    "url_fonte_original": "https://agenciabrasil.ebc.com.br/geral/noticia/2026-12/forca-tarefa-da-interpol-vai-atuar-nos-12-paises-da-america-do-sul",
+    "imagem": {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/74/Department_of_Homeland_Security_%28DHS%29_Secretary_Kristi_Noem_meets_with_Secretary_General_Valdecy_Urquiza_of_INTERPOL_at_DHS_Headquarters_in_Washington%2C_D.C.%2C_March_18%2C_2025_-_2.jpg/1280px-thumbnail.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "fonte": "Wikimedia Commons",
+      "licenca": "Public domain",
+      "licenca_url": "",
+      "nivel_licenca": "sem_restricoes",
+      "tipo_busca": "entidade",
+      "autor": "DHSgov",
+      "url_pagina": "https://commons.wikimedia.org/wiki/File:Department_of_Homeland_Security_(DHS)_Secretary_Kristi_Noem_meets_with_Secretary_General_Valdecy_Urquiza_of_INTERPOL_at_DHS_Headquarters_in_Washington,_D.C.,_March_18,_2025_-_2.jpg",
+      "entidade": "Valdecy Urquiza",
+      "verificada_em": "2026-12-02",
+      "photographer": "DHSgov",
+      "photographer_url": "https://commons.wikimedia.org/wiki/File:Department_of_Homeland_Security_(DHS)_Secretary_Kristi_Noem_meets_with_Secretary_General_Valdecy_Urquiza_of_INTERPOL_at_DHS_Headquarters_in_Washington,_D.C.,_March_18,_2025_-_2.jpg",
+      "pexels_url": "https://commons.wikimedia.org/wiki/File:Department_of_Homeland_Security_(DHS)_Secretary_Kristi_Noem_meets_with_Secretary_General_Valdecy_Urquiza_of_INTERPOL_at_DHS_Headquarters_in_Washington,_D.C.,_March_18,_2025_-_2.jpg",
+      "fonte_nome": "Wikimedia Commons",
+      "fonte_url": "https://commons.wikimedia.org/wiki/File:Department_of_Homeland_Security_(DHS)_Secretary_Kristi_Noem_meets_with_Secretary_General_Valdecy_Urquiza_of_INTERPOL_at_DHS_Headquarters_in_Washington,_D.C.,_March_18,_2025_-_2.jpg"
+    },
+    "imagem_busca": {
+      "entidades": [
+        "Andrei Rodrigues",
+        "Valdecy Urquiza",
+        "Escritório Regional da Interpol em Buenos Aires",
+        "Polícia Federal do Brasil"
+      ],
+      "lugares": [
+        "Hong Kong, China",
+        "Escritório Regional da Interpol, Buenos Aires"
+      ],
+      "palavras_chave": [
+        "Interpol regional office Buenos Aires",
+        "South America police cooperation",
+        "Andrei Rodrigues Interpol meeting Hong Kong"
+      ]
+    },
+    "imagem_tentativas": 0,
+    "imagem_ultima_tentativa_em": null,
+    "selo_ia": "Conteúdo redigido com auxílio de inteligência artificial, a partir de fontes verificadas",
+    "traducoes": {
+      "es": {
+        "titulo": "Interpol crea fuerza‑tarea en 12 países sudamericanos",
+        "lead": "Doce naciones de América del Sur contarán, a partir de ahora, con una fuerza‑tarea conjunta de Interpol para combatir el tráfico de drogas, armas y delitos ambientales, ampliando la cooperación policial regional."
+      },
+      "en": {
+        "titulo": "Interpol launches task force in 12 South American countries",
+        "lead": "Twelve South American nations will now have a joint Interpol task force to fight drug trafficking, arms smuggling and environmental crimes, expanding regional police cooperation."
+      }
+    },
+    "atualizacao_de": null
+  },
+  {
     "id": "de1e0117-d70c-4e2e-a296-51b5080762a0",
     "titulo": "São Paulo destina R$ 4 bi para frear alta de água",
     "lead": "O estado usou R$ 4 bilhões do FAUSP para reduzir o reajuste de 6,2% nas tarifas de água e esgoto, evitando que o aumento real chegasse a 16,24% a partir de 2027.",
