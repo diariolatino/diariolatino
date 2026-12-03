@@ -1,5 +1,60 @@
 [
   {
+    "id": "21378835-e20a-4d3f-908e-3a554a9eea31",
+    "titulo": "Edmundo González planeja retorno à Venezuela nesta quinta",
+    "lead": "Depois de dois anos exilado na Espanha, o opositor Edmundo González anuncia que voltará à Venezuela na quinta‑feira, movimento que pode reavivar tensões políticas no país.",
+    "categoria": "Política",
+    "pais": "Venezuela",
+    "publicado_em": "2026-12-03T16:48:06.154591+00:00",
+    "fontes": [
+      "GDELT"
+    ],
+    "url_fonte_original": "https://confirmado.com.ve/edmundo-gonzalez-preve-volver-el-jueves-a-venezuela-despues-de-dos-anos-exiliado-en-espana/",
+    "imagem": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/8/8b/Edmundo_Gonz%C3%A1lez_Urrutia_2024.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "fonte": "Wikimedia Commons",
+      "licenca": "Public domain",
+      "licenca_url": "",
+      "nivel_licenca": "sem_restricoes",
+      "tipo_busca": "entidade",
+      "autor": "Adriana Núñez Rabascall (VOA)",
+      "url_pagina": "https://commons.wikimedia.org/wiki/File:Edmundo_Gonz%C3%A1lez_Urrutia_2024.jpg",
+      "entidade": "Edmundo González",
+      "verificada_em": "2026-12-03",
+      "photographer": "Adriana Núñez Rabascall (VOA)",
+      "photographer_url": "https://commons.wikimedia.org/wiki/File:Edmundo_Gonz%C3%A1lez_Urrutia_2024.jpg",
+      "pexels_url": "https://commons.wikimedia.org/wiki/File:Edmundo_Gonz%C3%A1lez_Urrutia_2024.jpg",
+      "fonte_nome": "Wikimedia Commons",
+      "fonte_url": "https://commons.wikimedia.org/wiki/File:Edmundo_Gonz%C3%A1lez_Urrutia_2024.jpg"
+    },
+    "imagem_busca": {
+      "entidades": [
+        "Edmundo González",
+        "Assembleia Nacional da Venezuela"
+      ],
+      "lugares": [],
+      "palavras_chave": [
+        "Edmundo González Venezuela",
+        "Venezuela political exile return",
+        "Venezuelan opposition leader"
+      ]
+    },
+    "imagem_tentativas": 0,
+    "imagem_ultima_tentativa_em": null,
+    "selo_ia": "Conteúdo redigido com auxílio de inteligência artificial, a partir de fontes verificadas",
+    "traducoes": {
+      "es": {
+        "titulo": "Edmundo González planea volver a Venezuela este jueves",
+        "lead": "Tras dos años de exilio en España, el opositor Edmundo González anuncia su regreso a Venezuela el jueves, movimiento que podría reavivar tensiones políticas en el país."
+      },
+      "en": {
+        "titulo": "Edmundo González plans to return to Venezuela Thursday",
+        "lead": "After two years in exile in Spain, opposition figure Edmundo González announces he will return to Venezuela on Thursday, a move that could revive political tensions in the country."
+      }
+    },
+    "atualizacao_de": null
+  },
+  {
     "id": "97c7e230-9cb7-4e9e-8724-a8e9f01c7f02",
     "titulo": "Interpol cria força‑tarefa em 12 países sul‑americanos",
     "lead": "Doze nações da América do Sul terão, a partir de agora, uma força‑tarefa conjunta da Interpol para combater tráfico de drogas, armas e crimes ambientais, ampliando a cooperação policial regional.",
