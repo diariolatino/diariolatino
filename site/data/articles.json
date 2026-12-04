@@ -1,5 +1,61 @@
 [
   {
+    "id": "75b438e6-0ebe-40f3-985a-2e1b54de00ec",
+    "titulo": "Milei anuncia medidas econômicas ao vivo",
+    "lead": "Em transmissão ao vivo nesta quarta, o presidente argentino Javier Milei revelou um pacote de medidas governamentais que prometem mudar a política econômica e social do país, gerando intensas reações.",
+    "categoria": "Política",
+    "pais": "Argentina",
+    "publicado_em": "2026-12-04T18:15:57.131489+00:00",
+    "fontes": [
+      "GDELT"
+    ],
+    "url_fonte_original": "http://www.eldestapeweb.com/politica/milei-medidas-gobierno-vivo-hoy-4-diciembre-2026-ultimas-noticias-anuncios-oficiales-decisiones-politicas-repercusiones-argentina-202612472533",
+    "imagem": {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f9/Asamblealegislativamileiquince.jpg/1280px-Asamblealegislativamileiquince.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "fonte": "Wikimedia Commons",
+      "licenca": "Public domain",
+      "licenca_url": "",
+      "nivel_licenca": "sem_restricoes",
+      "tipo_busca": "entidade",
+      "autor": "Cámara de Diputados de la Nación",
+      "url_pagina": "https://commons.wikimedia.org/wiki/File:Asamblealegislativamileiquince.jpg",
+      "entidade": "Javier Milei",
+      "verificada_em": "2026-12-04",
+      "photographer": "Cámara de Diputados de la Nación",
+      "photographer_url": "https://commons.wikimedia.org/wiki/File:Asamblealegislativamileiquince.jpg",
+      "pexels_url": "https://commons.wikimedia.org/wiki/File:Asamblealegislativamileiquince.jpg",
+      "fonte_nome": "Wikimedia Commons",
+      "fonte_url": "https://commons.wikimedia.org/wiki/File:Asamblealegislativamileiquince.jpg"
+    },
+    "imagem_busca": {
+      "entidades": [
+        "Javier Milei",
+        "Casa Rosada",
+        "Presidência da Argentina"
+      ],
+      "lugares": [],
+      "palavras_chave": [
+        "Javier Milei live press conference",
+        "Casa Rosada Argentina",
+        "Argentina presidential announcement"
+      ]
+    },
+    "imagem_tentativas": 0,
+    "imagem_ultima_tentativa_em": null,
+    "selo_ia": "Conteúdo redigido com auxílio de inteligência artificial, a partir de fontes verificadas",
+    "traducoes": {
+      "es": {
+        "titulo": "Milei anuncia medidas económicas en vivo",
+        "lead": "En transmisión en directo este miércoles, el presidente argentino Javier Milei presentó un paquete de medidas gubernamentales que prometen transformar la política económica y social del país, generando intensas reacciones."
+      },
+      "en": {
+        "titulo": "Milei Announces Economic Measures Live",
+        "lead": "In a live broadcast this Wednesday, Argentine President Javier Milei unveiled a package of government measures that promise to reshape the country's economic and social policy, sparking intense reactions."
+      }
+    },
+    "atualizacao_de": null
+  },
+  {
     "id": "568f907e-8f3a-48c3-b07c-f0ff55911506",
     "titulo": "Ecuador e EUA apreendem duas toneladas de drogas",
     "lead": "Autoridades equatorianas e norte‑americanas confiscaram cerca de duas toneladas de entorpecentes a bordo de uma embarcação, reforçando a cooperação no combate ao tráfico marítimo na região.",
