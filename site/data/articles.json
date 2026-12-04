@@ -1,5 +1,63 @@
 [
   {
+    "id": "568f907e-8f3a-48c3-b07c-f0ff55911506",
+    "titulo": "Ecuador e EUA apreendem duas toneladas de drogas",
+    "lead": "Autoridades equatorianas e norte‑americanas confiscaram cerca de duas toneladas de entorpecentes a bordo de uma embarcação, reforçando a cooperação no combate ao tráfico marítimo na região.",
+    "categoria": "Segurança",
+    "pais": "Equador",
+    "publicado_em": "2026-12-04T09:08:07.357176+00:00",
+    "fontes": [
+      "GDELT"
+    ],
+    "url_fonte_original": "https://www.notimerica.com/politica/noticia-ecuador-ecuador-eeuu-incautan-dos-toneladas-drogas-bordo-embarcacion-20261204050421.html",
+    "imagem": {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6e/Wordmark_of_the_United_States_Coast_Guard.png/1280px-Wordmark_of_the_United_States_Coast_Guard.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "fonte": "Wikimedia Commons",
+      "licenca": "Public domain",
+      "licenca_url": "",
+      "nivel_licenca": "sem_restricoes",
+      "tipo_busca": "entidade",
+      "autor": "USCG",
+      "url_pagina": "https://commons.wikimedia.org/wiki/File:Wordmark_of_the_United_States_Coast_Guard.png",
+      "entidade": "US Coast Guard",
+      "verificada_em": "2026-12-04",
+      "photographer": "USCG",
+      "photographer_url": "https://commons.wikimedia.org/wiki/File:Wordmark_of_the_United_States_Coast_Guard.png",
+      "pexels_url": "https://commons.wikimedia.org/wiki/File:Wordmark_of_the_United_States_Coast_Guard.png",
+      "fonte_nome": "Wikimedia Commons",
+      "fonte_url": "https://commons.wikimedia.org/wiki/File:Wordmark_of_the_United_States_Coast_Guard.png"
+    },
+    "imagem_busca": {
+      "entidades": [
+        "Guardia Costera del Ecuador",
+        "US Coast Guard"
+      ],
+      "lugares": [
+        "Mar territorial do Equador",
+        "Costa do Equador"
+      ],
+      "palavras_chave": [
+        "Ecuador coast guard drug seizure boat",
+        "US Coast Guard Ecuador narcotics operation",
+        "drug bust boat Ecuador"
+      ]
+    },
+    "imagem_tentativas": 0,
+    "imagem_ultima_tentativa_em": null,
+    "selo_ia": "Conteúdo redigido com auxílio de inteligência artificial, a partir de fontes verificadas",
+    "traducoes": {
+      "es": {
+        "titulo": "Ecuador y EE.UU. incautan dos toneladas de droga",
+        "lead": "Autoridades ecuatorianas y norteamericanas confiscaron cerca de dos toneladas de estupefacientes a bordo de una embarcación, reforzando la cooperación en la lucha contra el tráfico marítimo en la región."
+      },
+      "en": {
+        "titulo": "Ecuador and US seize two tonnes of drugs",
+        "lead": "Ecuadorian and U.S. authorities confiscated roughly two tonnes of narcotics aboard a vessel, underscoring joint efforts to curb maritime drug trafficking in the region."
+      }
+    },
+    "atualizacao_de": null
+  },
+  {
     "id": "21378835-e20a-4d3f-908e-3a554a9eea31",
     "titulo": "Edmundo González planeja retorno à Venezuela nesta quinta",
     "lead": "Depois de dois anos exilado na Espanha, o opositor Edmundo González anuncia que voltará à Venezuela na quinta‑feira, movimento que pode reavivar tensões políticas no país.",
