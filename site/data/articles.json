@@ -1,5 +1,64 @@
 [
   {
+    "id": "67f07bc9-4edf-4a0c-846c-6fd6f91301a7",
+    "titulo": "Pobreza no Brasil atinge menor nível histórico em 2025",
+    "lead": "A taxa de pobreza caiu para 24,8% da população, o menor índice desde 2012, enquanto a extrema pobreza permanece em 4,6%, segundo a pesquisa do IBGE divulgada em dezembro.",
+    "categoria": "Economia",
+    "pais": "Brasil",
+    "publicado_em": "2026-12-05T09:23:41.291470+00:00",
+    "fontes": [
+      "Agência Brasil"
+    ],
+    "url_fonte_original": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/ibge-pobreza-atinge-menor-valor-da-serie-historica",
+    "imagem": {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/84/Palacio_do_Planalto.jpeg/1280px-Palacio_do_Planalto.jpeg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "fonte": "Wikimedia Commons",
+      "licenca": "Public domain",
+      "licenca_url": "",
+      "nivel_licenca": "sem_restricoes",
+      "tipo_busca": "entidade",
+      "autor": "Annemariebr at English Wikipedia",
+      "url_pagina": "https://commons.wikimedia.org/wiki/File:Palacio_do_Planalto.jpeg",
+      "entidade": "Palácio do Planalto",
+      "verificada_em": "2026-12-05",
+      "photographer": "Annemariebr at English Wikipedia",
+      "photographer_url": "https://commons.wikimedia.org/wiki/File:Palacio_do_Planalto.jpeg",
+      "pexels_url": "https://commons.wikimedia.org/wiki/File:Palacio_do_Planalto.jpeg",
+      "fonte_nome": "Wikimedia Commons",
+      "fonte_url": "https://commons.wikimedia.org/wiki/File:Palacio_do_Planalto.jpeg"
+    },
+    "imagem_busca": {
+      "entidades": [
+        "Instituto Brasileiro de Geografia e Estatística (IBGE)",
+        "Palácio do Planalto",
+        "Brasília"
+      ],
+      "lugares": [
+        "IBGE headquarters, Rio de Janeiro",
+        "Palácio do Planalto, Brasília"
+      ],
+      "palavras_chave": [
+        "Brazil IBGE poverty survey 2025",
+        "Brazil poverty map",
+        "Brazil statistical office"
+      ]
+    },
+    "imagem_tentativas": 0,
+    "imagem_ultima_tentativa_em": null,
+    "selo_ia": "Conteúdo redigido com auxílio de inteligência artificial, a partir de fontes verificadas",
+    "traducoes": {
+      "es": {
+        "titulo": "Pobreza en Brasil alcanza nivel histórico bajo en 2025",
+        "lead": "La tasa de pobreza descendió a 24,8% de la población, el índice más bajo desde 2012, mientras la pobreza extrema se mantiene en 4,6%, según la encuesta del IBGE publicada en diciembre."
+      },
+      "en": {
+        "titulo": "Brazil's Poverty Rate Hits Historic Low in 2025",
+        "lead": "The poverty rate fell to 24.8% of the population, the lowest level since 2012, while extreme poverty remains at 4.6%, according to the IBGE survey released in December."
+      }
+    },
+    "atualizacao_de": null
+  },
+  {
     "id": "89800d54-fd23-4e6a-97b1-73e8c9776148",
     "titulo": "Atualização: Dólar rompe R$5,70, alta de 3,5% na semana",
     "lead": "O dólar supera R$5,70, acumulando 3,5% de valorização em sete dias, pressionando a bolsa e refletindo dúvidas sobre o pacote fiscal brasileiro e dados fracos do mercado de trabalho dos EUA.",
