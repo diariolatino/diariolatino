@@ -1,5 +1,64 @@
 [
   {
+    "id": "89800d54-fd23-4e6a-97b1-73e8c9776148",
+    "titulo": "Atualização: Dólar rompe R$5,70, alta de 3,5% na semana",
+    "lead": "O dólar supera R$5,70, acumulando 3,5% de valorização em sete dias, pressionando a bolsa e refletindo dúvidas sobre o pacote fiscal brasileiro e dados fracos do mercado de trabalho dos EUA.",
+    "categoria": "Economia",
+    "pais": "Brasil",
+    "publicado_em": "2026-12-05T01:11:50.845351+00:00",
+    "fontes": [
+      "Agência Brasil"
+    ],
+    "url_fonte_original": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/dolar-fecha-acima-de-r-570-e-sobe-35-na-semana",
+    "imagem": {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fe/Banco_Central_do_Brasil_1966.jpg/1280px-Banco_Central_do_Brasil_1966.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "fonte": "Wikimedia Commons",
+      "licenca": "Public domain",
+      "licenca_url": "",
+      "nivel_licenca": "sem_restricoes",
+      "tipo_busca": "entidade",
+      "autor": "Governo do Brasil/Banco Central do Brasil/Museu de Valores do Banco Central do Brasil",
+      "url_pagina": "https://commons.wikimedia.org/wiki/File:Banco_Central_do_Brasil_1966.jpg",
+      "entidade": "Banco Central do Brasil",
+      "verificada_em": "2026-12-05",
+      "photographer": "Governo do Brasil/Banco Central do Brasil/Museu de Valores do Banco Central do Brasil",
+      "photographer_url": "https://commons.wikimedia.org/wiki/File:Banco_Central_do_Brasil_1966.jpg",
+      "pexels_url": "https://commons.wikimedia.org/wiki/File:Banco_Central_do_Brasil_1966.jpg",
+      "fonte_nome": "Wikimedia Commons",
+      "fonte_url": "https://commons.wikimedia.org/wiki/File:Banco_Central_do_Brasil_1966.jpg"
+    },
+    "imagem_busca": {
+      "entidades": [
+        "Bolsa de Valores de São Paulo (B3)",
+        "Banco Central do Brasil",
+        "Luiz Inácio Lula da Silva"
+      ],
+      "lugares": [
+        "Avenida Paulista, São Paulo – B3",
+        "Brasília – Palácio do Planalto"
+      ],
+      "palavras_chave": [
+        "Brazil currency exchange market",
+        "Brazil stock exchange B3 trading floor",
+        "Brazil dollar exchange rate"
+      ]
+    },
+    "imagem_tentativas": 0,
+    "imagem_ultima_tentativa_em": null,
+    "selo_ia": "Conteúdo redigido com auxílio de inteligência artificial, a partir de fontes verificadas",
+    "traducoes": {
+      "es": {
+        "titulo": "Actualización: Dólar supera R$5,70, sube 3,5% en la semana",
+        "lead": "El dólar supera los R$5,70, acumulando una revaluación del 3,5% en siete días, presionando la bolsa y reflejando dudas sobre el paquete fiscal brasileño y datos débiles del mercado laboral de EE. UU."
+      },
+      "en": {
+        "titulo": "Update: Dollar Breaks R$5.70, Up 3.5% This Week",
+        "lead": "The dollar surpasses R$5.70, gaining 3.5% in seven days, pressuring the stock market and reflecting doubts about Brazil's fiscal package and weak U.S. jobs data."
+      }
+    },
+    "atualizacao_de": "53bf59f4-3434-46c1-acdf-33afba8a9f15"
+  },
+  {
     "id": "75b438e6-0ebe-40f3-985a-2e1b54de00ec",
     "titulo": "Milei anuncia medidas econômicas ao vivo",
     "lead": "Em transmissão ao vivo nesta quarta, o presidente argentino Javier Milei revelou um pacote de medidas governamentais que prometem mudar a política econômica e social do país, gerando intensas reações.",
