@@ -1,5 +1,66 @@
 [
   {
+    "id": "2f4e4be7-d257-47ed-8716-eeabd3586932",
+    "titulo": "Cibercrime tira R$ 57,8 bi do PIB brasileiro",
+    "lead": "Um estudo do INCC e da Global Anti-Scam Alliance estima que fraudes digitais deixaram de gerar até R$ 57,8 bilhões ao Produto Interno Bruto do Brasil em 12 meses, afetando empresas, consumidores e milhares de empregos.",
+    "categoria": "Economia",
+    "pais": "Brasil",
+    "publicado_em": "2026-12-05T18:20:22.654447+00:00",
+    "fontes": [
+      "Agência Brasil"
+    ],
+    "url_fonte_original": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/cibercrime-provoca-perdas-de-ate-r-578-bilhoes-no-pib-brasileiro",
+    "imagem": {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/84/CENU%2C_S%C3%A3o_Paulo%2C_Brasil.jpg/1280px-CENU%2C_S%C3%A3o_Paulo%2C_Brasil.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "fonte": "Wikimedia Commons",
+      "licenca": "CC0",
+      "licenca_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "nivel_licenca": "sem_restricoes",
+      "tipo_busca": "lugar",
+      "autor": "ikedaleo",
+      "url_pagina": "https://commons.wikimedia.org/wiki/File:CENU,_S%C3%A3o_Paulo,_Brasil.jpg",
+      "entidade": "São Paulo",
+      "verificada_em": "2026-12-05",
+      "photographer": "ikedaleo",
+      "photographer_url": "https://commons.wikimedia.org/wiki/File:CENU,_S%C3%A3o_Paulo,_Brasil.jpg",
+      "pexels_url": "https://commons.wikimedia.org/wiki/File:CENU,_S%C3%A3o_Paulo,_Brasil.jpg",
+      "fonte_nome": "Wikimedia Commons",
+      "fonte_url": "https://commons.wikimedia.org/wiki/File:CENU,_S%C3%A3o_Paulo,_Brasil.jpg"
+    },
+    "imagem_busca": {
+      "entidades": [
+        "Instituto Nacional de Combate ao Cibercrime e Terrorismo (INCC)",
+        "Luana Tavares",
+        "Renata Salvini",
+        "Banco Central do Brasil"
+      ],
+      "lugares": [
+        "São Paulo",
+        "Brasília",
+        "Instituto Nacional de Combate ao Cibercrime e Terrorismo - Brasília"
+      ],
+      "palavras_chave": [
+        "Brazil cybercrime report",
+        "Brazil digital fraud investigation",
+        "Brazil cybercrime conference"
+      ]
+    },
+    "imagem_tentativas": 0,
+    "imagem_ultima_tentativa_em": null,
+    "selo_ia": "Conteúdo redigido com auxílio de inteligência artificial, a partir de fontes verificadas",
+    "traducoes": {
+      "es": {
+        "titulo": "Cibercrimen quita R$ 57,8 mil millones al PIB brasileño",
+        "lead": "Un estudio del INCC y de la Global Anti‑Scam Alliance estima que las estafas digitales dejaron de generar hasta R$ 57,8 mil millones al Producto Interno Bruto de Brasil en 12 meses, afectando a empresas, consumidores y miles de empleos."
+      },
+      "en": {
+        "titulo": "Cybercrime wipes R$ 57.8 bn from Brazil's GDP",
+        "lead": "A study by the INCC and the Global Anti‑Scam Alliance estimates that digital frauds prevented up to R$ 57.8 billion from being generated in Brazil's Gross Domestic Product over 12 months, affecting firms, consumers and thousands of jobs."
+      }
+    },
+    "atualizacao_de": null
+  },
+  {
     "id": "67f07bc9-4edf-4a0c-846c-6fd6f91301a7",
     "titulo": "Pobreza no Brasil atinge menor nível histórico em 2025",
     "lead": "A taxa de pobreza caiu para 24,8% da população, o menor índice desde 2012, enquanto a extrema pobreza permanece em 4,6%, segundo a pesquisa do IBGE divulgada em dezembro.",
