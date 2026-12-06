@@ -1,5 +1,64 @@
 [
   {
+    "id": "1d1bc7a7-0de3-4696-a1c5-1cc3554213d2",
+    "titulo": "Lula denuncia violação ao Mercosul e promete revisar regras",
+    "lead": "Na 69ª cúpula do bloco, em Montevidéu, o presidente brasileiro afirma que membros negociam acordos bilaterais que quebram o tratado e avisa que o Brasil pode agir sozinho.",
+    "categoria": "Política",
+    "pais": "Brasil",
+    "publicado_em": "2026-12-06T07:57:48.629334+00:00",
+    "fontes": [
+      "Agência Brasil"
+    ],
+    "url_fonte_original": "https://agenciabrasil.ebc.com.br/politica/noticia/2026-12/lula-acusa-paises-do-mercosul-de-violar-acordo-e-ameaca-revisar-regras",
+    "imagem": {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/15/Javier_Milei_VIVA_24_%287%29.jpg/1280px-Javier_Milei_VIVA_24_%287%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "fonte": "Wikimedia Commons",
+      "licenca": "CC0",
+      "licenca_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "nivel_licenca": "sem_restricoes",
+      "tipo_busca": "entidade",
+      "autor": "Vox España",
+      "url_pagina": "https://commons.wikimedia.org/wiki/File:Javier_Milei_VIVA_24_(7).jpg",
+      "entidade": "Javier Milei",
+      "verificada_em": "2026-12-06",
+      "photographer": "Vox España",
+      "photographer_url": "https://commons.wikimedia.org/wiki/File:Javier_Milei_VIVA_24_(7).jpg",
+      "pexels_url": "https://commons.wikimedia.org/wiki/File:Javier_Milei_VIVA_24_(7).jpg",
+      "fonte_nome": "Wikimedia Commons",
+      "fonte_url": "https://commons.wikimedia.org/wiki/File:Javier_Milei_VIVA_24_(7).jpg"
+    },
+    "imagem_busca": {
+      "entidades": [
+        "Luiz Inácio Lula da Silva",
+        "Javier Milei",
+        "Palácio Legislativo de Montevidéu"
+      ],
+      "lugares": [
+        "Palácio Legislativo, Montevidéu",
+        "Montevidéu"
+      ],
+      "palavras_chave": [
+        "Brazil Lula Mercosur summit Montevideo",
+        "Mercosur leaders meeting",
+        "Montevideo legislative palace"
+      ]
+    },
+    "imagem_tentativas": 0,
+    "imagem_ultima_tentativa_em": null,
+    "selo_ia": "Conteúdo redigido com auxílio de inteligência artificial, a partir de fontes verificadas",
+    "traducoes": {
+      "es": {
+        "titulo": "Lula denuncia violación al Mercosur y promete revisar normas",
+        "lead": "En la 69ª cumbre del bloque, en Montevideo, el presidente brasileño afirma que miembros negocian acuerdos bilaterales que rompen el tratado y advierte que Brasil puede actuar solo."
+      },
+      "en": {
+        "titulo": "Lula accuses Mercosur members of breach and vows rule revision",
+        "lead": "At the bloc’s 69th summit in Montevideo, the Brazilian president says members are signing bilateral deals that break the treaty and warns Brazil may act alone."
+      }
+    },
+    "atualizacao_de": null
+  },
+  {
     "id": "a583172a-a03b-47cb-bfeb-32db7d0bc635",
     "titulo": "Governo define jornada de 42h e duas folgas semanais",
     "lead": "A nova portaria do Ministério do Trabalho, publicada em 3 de dezembro, estabelece jornada máxima de 42 horas e garante dois dias de descanso remunerado para categorias como telemarketing, mineração e artistas.",
