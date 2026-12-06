@@ -1,5 +1,65 @@
 [
   {
+    "id": "4393a4c7-67b9-47f7-9a06-cbedffa5095d",
+    "titulo": "Lula e Alliana priorizam acordo de Itaipu em Montevidéu",
+    "lead": "Em reunião na 69ª Cúpula do Mercosul, presidente Lula e o novo chefe de Estado paraguaio, Pedro Alliana, colocam a conclusão do Anexo C do Tratado de Itaipu como prioridade para garantir tarifas mais estáveis e energia previsível.",
+    "categoria": "Política",
+    "pais": "Brasil",
+    "publicado_em": "2026-12-06T16:44:56.300974+00:00",
+    "fontes": [
+      "Agência Brasil"
+    ],
+    "url_fonte_original": "https://agenciabrasil.ebc.com.br/internacional/noticia/2026-12/lula-e-presidente-do-paraguai-dao-prioridade-acordo-de-itaipu",
+    "imagem": {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3c/Verde_mar_%28atribu%C3%ADdo%29%2C_da_cole%C3%A7%C3%A3o_Museu_Hist%C3%B3rico_Nacional.jpg/1280px-Verde_mar_%28atribu%C3%ADdo%29%2C_da_cole%C3%A7%C3%A3o_Museu_Hist%C3%B3rico_Nacional.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "fonte": "Wikimedia Commons",
+      "licenca": "Public domain",
+      "licenca_url": "",
+      "nivel_licenca": "sem_restricoes",
+      "tipo_busca": "entidade",
+      "autor": "Unknown",
+      "url_pagina": "https://commons.wikimedia.org/wiki/File:Verde_mar_(atribu%C3%ADdo),_da_cole%C3%A7%C3%A3o_Museu_Hist%C3%B3rico_Nacional.jpg",
+      "entidade": "Museu Histórico Nacional",
+      "verificada_em": "2026-12-06",
+      "photographer": "Unknown",
+      "photographer_url": "https://commons.wikimedia.org/wiki/File:Verde_mar_(atribu%C3%ADdo),_da_cole%C3%A7%C3%A3o_Museu_Hist%C3%B3rico_Nacional.jpg",
+      "pexels_url": "https://commons.wikimedia.org/wiki/File:Verde_mar_(atribu%C3%ADdo),_da_cole%C3%A7%C3%A3o_Museu_Hist%C3%B3rico_Nacional.jpg",
+      "fonte_nome": "Wikimedia Commons",
+      "fonte_url": "https://commons.wikimedia.org/wiki/File:Verde_mar_(atribu%C3%ADdo),_da_cole%C3%A7%C3%A3o_Museu_Hist%C3%B3rico_Nacional.jpg"
+    },
+    "imagem_busca": {
+      "entidades": [
+        "Luiz Inácio Lula da Silva",
+        "Pedro Alliana",
+        "Usina Hidrelétrica de Itaipu",
+        "Museu Histórico Nacional"
+      ],
+      "lugares": [
+        "Centro de Convenções de Montevidéu",
+        "Montevidéu"
+      ],
+      "palavras_chave": [
+        "Brazil Paraguay Itaipu dam meeting",
+        "Luiz Inácio Lula da Silva meeting with Pedro Alliana",
+        "Itaipu hydroelectric dam"
+      ]
+    },
+    "imagem_tentativas": 0,
+    "imagem_ultima_tentativa_em": null,
+    "selo_ia": "Conteúdo redigido com auxílio de inteligência artificial, a partir de fontes verificadas",
+    "traducoes": {
+      "es": {
+        "titulo": "Lula y Alliana priorizan acuerdo de Itaipú en Montevideo",
+        "lead": "En reunión en la 69ª Cumbre del Mercosur, el presidente Lula y el nuevo jefe de Estado paraguayo, Pedro Alliana, ponen como prioridad la conclusión del Anexo C del Tratado de Itaipú para asegurar tarifas más estables y energía previsible."
+      },
+      "en": {
+        "titulo": "Lula and Alliana prioritize Itaipu deal in Montevideo",
+        "lead": "At the 69th Mercosur Summit, President Lula and Paraguay's new head of state, Pedro Alliana, make concluding Annex C of the Itaipu Treaty a top priority to secure steadier tariffs and predictable energy."
+      }
+    },
+    "atualizacao_de": "8b593791-9407-46d5-ac46-22f48686a3b0"
+  },
+  {
     "id": "1d1bc7a7-0de3-4696-a1c5-1cc3554213d2",
     "titulo": "Lula denuncia violação ao Mercosul e promete revisar regras",
     "lead": "Na 69ª cúpula do bloco, em Montevidéu, o presidente brasileiro afirma que membros negociam acordos bilaterais que quebram o tratado e avisa que o Brasil pode agir sozinho.",
