@@ -1,5 +1,64 @@
 [
   {
+    "id": "a583172a-a03b-47cb-bfeb-32db7d0bc635",
+    "titulo": "Governo define jornada de 42h e duas folgas semanais",
+    "lead": "A nova portaria do Ministério do Trabalho, publicada em 3 de dezembro, estabelece jornada máxima de 42 horas e garante dois dias de descanso remunerado para categorias como telemarketing, mineração e artistas.",
+    "categoria": "Economia",
+    "pais": "Brasil",
+    "publicado_em": "2026-12-06T00:25:38.302281+00:00",
+    "fontes": [
+      "Agência Brasil"
+    ],
+    "url_fonte_original": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/fim-da-escala-6x1-governo-publica-regras-para-jornadas-especiais",
+    "imagem": {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b7/Imagens_de_Bras%C3%ADlia_%2852653001295%29.jpg/1280px-Imagens_de_Bras%C3%ADlia_%2852653001295%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "fonte": "Wikimedia Commons",
+      "licenca": "CC BY 2.0",
+      "licenca_url": "https://creativecommons.org/licenses/by/2.0",
+      "nivel_licenca": "cc_by",
+      "tipo_busca": "entidade",
+      "autor": "Agência Senado from Brasilia, Brazil",
+      "url_pagina": "https://commons.wikimedia.org/wiki/File:Imagens_de_Bras%C3%ADlia_(52653001295).jpg",
+      "entidade": "Ministério do Trabalho e Emprego",
+      "verificada_em": "2026-12-06",
+      "photographer": "Agência Senado from Brasilia, Brazil",
+      "photographer_url": "https://commons.wikimedia.org/wiki/File:Imagens_de_Bras%C3%ADlia_(52653001295).jpg",
+      "pexels_url": "https://commons.wikimedia.org/wiki/File:Imagens_de_Bras%C3%ADlia_(52653001295).jpg",
+      "fonte_nome": "Wikimedia Commons",
+      "fonte_url": "https://commons.wikimedia.org/wiki/File:Imagens_de_Bras%C3%ADlia_(52653001295).jpg"
+    },
+    "imagem_busca": {
+      "entidades": [
+        "Ministério do Trabalho e Emprego",
+        "Portaria do Ministério do Trabalho",
+        "Diário Oficial da União"
+      ],
+      "lugares": [
+        "Ministério do Trabalho e Emprego, Brasília",
+        "Diário Oficial da União, Brasília"
+      ],
+      "palavras_chave": [
+        "Brazil Ministry of Labor building",
+        "Brazil labor law document",
+        "Brazil workers meeting"
+      ]
+    },
+    "imagem_tentativas": 0,
+    "imagem_ultima_tentativa_em": null,
+    "selo_ia": "Conteúdo redigido com auxílio de inteligência artificial, a partir de fontes verificadas",
+    "traducoes": {
+      "es": {
+        "titulo": "Gobierno define jornada de 42h y dos descansos semanales",
+        "lead": "La nueva orden del Ministerio de Trabajo, publicada el 3 de diciembre, establece una jornada máxima de 42 horas y garantiza dos días de descanso remunerado para categorías como telemarketing, minería y artistas."
+      },
+      "en": {
+        "titulo": "Government sets 42h workweek and two paid days off",
+        "lead": "The new Ministry of Labor decree, published on December 3, establishes a maximum 42‑hour week and guarantees two paid rest days for sectors such as telemarketing, mining and performers."
+      }
+    },
+    "atualizacao_de": null
+  },
+  {
     "id": "2f4e4be7-d257-47ed-8716-eeabd3586932",
     "titulo": "Cibercrime tira R$ 57,8 bi do PIB brasileiro",
     "lead": "Um estudo do INCC e da Global Anti-Scam Alliance estima que fraudes digitais deixaram de gerar até R$ 57,8 bilhões ao Produto Interno Bruto do Brasil em 12 meses, afetando empresas, consumidores e milhares de empregos.",
