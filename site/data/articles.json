@@ -1,5 +1,63 @@
 [
   {
+    "id": "17f35362-681a-42b6-95d3-55a63a28f361",
+    "titulo": "12 milhões votam na segunda eleição regional do Peru",
+    "lead": "Mais de 12 milhões de eleitores peruanos foram às urnas para escolher governadores em 15 unidades federativas, reforçando a importância da democracia subnacional na América Latina.",
+    "categoria": "Política",
+    "pais": "Peru",
+    "publicado_em": "2026-12-06T23:03:38.004741+00:00",
+    "fontes": [
+      "GDELT"
+    ],
+    "url_fonte_original": "https://www.peruinforma.com/mas-de-12-millones-de-peruanos-eligen-a-sus-gobernadores-en-15-regiones-en-segunda-eleccion-regional/",
+    "imagem": {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d6/Lima_public_square.jpg/1280px-Lima_public_square.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "fonte": "Wikimedia Commons",
+      "licenca": "Public domain",
+      "licenca_url": "",
+      "nivel_licenca": "sem_restricoes",
+      "tipo_busca": "lugar",
+      "autor": "Nyttend",
+      "url_pagina": "https://commons.wikimedia.org/wiki/File:Lima_public_square.jpg",
+      "entidade": "Lima",
+      "verificada_em": "2026-12-06",
+      "photographer": "Nyttend",
+      "photographer_url": "https://commons.wikimedia.org/wiki/File:Lima_public_square.jpg",
+      "pexels_url": "https://commons.wikimedia.org/wiki/File:Lima_public_square.jpg",
+      "fonte_nome": "Wikimedia Commons",
+      "fonte_url": "https://commons.wikimedia.org/wiki/File:Lima_public_square.jpg"
+    },
+    "imagem_busca": {
+      "entidades": [
+        "Centro de Votação em Lima",
+        "Jurado Nacional de Elecciones del Perú"
+      ],
+      "lugares": [
+        "Centro de Votação da Praça da República, Lima",
+        "Lima"
+      ],
+      "palavras_chave": [
+        "Peru regional election 2024",
+        "Peru voters casting ballots",
+        "Peruvian governor candidates"
+      ]
+    },
+    "imagem_tentativas": 0,
+    "imagem_ultima_tentativa_em": null,
+    "selo_ia": "Conteúdo redigido com auxílio de inteligência artificial, a partir de fontes verificadas",
+    "traducoes": {
+      "es": {
+        "titulo": "12 millones votan en segunda elección regional del Perú",
+        "lead": "Más de 12 millones de peruanos acudieron a las urnas para elegir gobernadores en 15 regiones, reforzando la importancia de la democracia subnacional en América Latina."
+      },
+      "en": {
+        "titulo": "12 million vote in Peru's second regional election",
+        "lead": "Over 12 million Peruvian voters went to the polls to choose governors in 15 regions, underscoring the importance of subnational democracy across Latin America."
+      }
+    },
+    "atualizacao_de": null
+  },
+  {
     "id": "4393a4c7-67b9-47f7-9a06-cbedffa5095d",
     "titulo": "Lula e Alliana priorizam acordo de Itaipu em Montevidéu",
     "lead": "Em reunião na 69ª Cúpula do Mercosul, presidente Lula e o novo chefe de Estado paraguaio, Pedro Alliana, colocam a conclusão do Anexo C do Tratado de Itaipu como prioridade para garantir tarifas mais estáveis e energia previsível.",
