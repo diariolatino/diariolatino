@@ -1,5 +1,66 @@
 [
   {
+    "id": "4436c251-ea5b-4633-beca-062af2eda801",
+    "titulo": "CGI.Br pede regulamentação urgente das redes sociais",
+    "lead": "Renata Mielli, coordenadora do Comitê Gestor da Internet no Brasil, alerta que a ausência de regras para plataformas digitais ameaça direitos, soberania e o processo eleitoral de 2026.",
+    "categoria": "Política",
+    "pais": "Brasil",
+    "publicado_em": "2026-12-07T04:04:41.610861+00:00",
+    "fontes": [
+      "Agência Brasil"
+    ],
+    "url_fonte_original": "https://agenciabrasil.ebc.com.br/geral/noticia/2026-12/comite-gestor-da-internet-no-brasil-regular-redes-sociais-e-urgente",
+    "imagem": {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9a/CMMPV_-_Comiss%C3%B5es_Mistas_Medidas_Provis%C3%B3rias_%2830501561924%29.jpg/1280px-CMMPV_-_Comiss%C3%B5es_Mistas_Medidas_Provis%C3%B3rias_%2830501561924%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "fonte": "Wikimedia Commons",
+      "licenca": "CC BY 2.0",
+      "licenca_url": "https://creativecommons.org/licenses/by/2.0",
+      "nivel_licenca": "cc_by",
+      "tipo_busca": "entidade",
+      "autor": "Senado Federal",
+      "url_pagina": "https://commons.wikimedia.org/wiki/File:CMMPV_-_Comiss%C3%B5es_Mistas_Medidas_Provis%C3%B3rias_(30501561924).jpg",
+      "entidade": "Renata Mielli",
+      "verificada_em": "2026-12-07",
+      "photographer": "Senado Federal",
+      "photographer_url": "https://commons.wikimedia.org/wiki/File:CMMPV_-_Comiss%C3%B5es_Mistas_Medidas_Provis%C3%B3rias_(30501561924).jpg",
+      "pexels_url": "https://commons.wikimedia.org/wiki/File:CMMPV_-_Comiss%C3%B5es_Mistas_Medidas_Provis%C3%B3rias_(30501561924).jpg",
+      "fonte_nome": "Wikimedia Commons",
+      "fonte_url": "https://commons.wikimedia.org/wiki/File:CMMPV_-_Comiss%C3%B5es_Mistas_Medidas_Provis%C3%B3rias_(30501561924).jpg"
+    },
+    "imagem_busca": {
+      "entidades": [
+        "Renata Mielli",
+        "Ministério da Ciência, Tecnologia e Inovação (MCTI)",
+        "Comitê Gestor da Internet no Brasil (CGI.Br)"
+      ],
+      "lugares": [
+        "Sala de reuniões do CGI.Br, Brasília",
+        "Edifício do Ministério da Ciência, Tecnologia e Inovação, Brasília"
+      ],
+      "palavras_chave": [
+        "Renata Mielli interview",
+        "Brazil internet governance committee meeting",
+        "Brazil Ministry of Science Technology Innovation building"
+      ]
+    },
+    "imagem_tentativas": 0,
+    "imagem_ultima_tentativa_em": null,
+    "selo_ia": "Conteúdo redigido com auxílio de inteligência artificial, a partir de fontes verificadas",
+    "traducoes": {
+      "es": {
+        "titulo": "CGI.Br exige regulación urgente de redes sociales",
+        "lead": "Renata Mielli, coordinadora del Comité Gestor de Internet en Brasil, advierte que la falta de normas para plataformas digitales amenaza derechos, soberanía y el proceso electoral de 2026.",
+        "cuerpo": "La coordinadora del Comité Gestor de Internet en Brasil, Renata Mielli, declaró que la ausencia de un marco regulatorio para redes sociales se ha convertido en una urgencia nacional. En entrevista, resaltó que la falta de procedimientos claros dificulta la fiscalización y abre espacio a asimetrías en el tratamiento de datos y usuarios, especialmente durante la campaña electoral de 2026.\n\nEl CGI.Br, organismo vinculado al Ministerio de Ciencia, Tecnología e Innovación, defiende una regulación \"general y robusta\" que garantice protección a los ciudadanos, libertad de expresión y un entorno digital confiable. Según el comité, las resoluciones del Tribunal Superior Electoral sobre el uso de plataformas en las elecciones siguen siendo insuficientes, pues no establecen mecanismos permanentes de seguimiento y responsabilidad.\n\nEntre sus recomendaciones, el comité solicita transparencia en las prácticas de las empresas, investigación de posibles rupturas de isonomía en la votación de 2026 y la creación de salvaguardas contra la difusión de contenido antidemocrático. Mielli subraya que la moderación debe ser protectora, asegurando acceso a información de calidad y preservando la soberanía digital del país.\n\nLa propuesta de regulación se remonta al Marco Civil de Internet (2014) y a la Ley General de Protección de Datos, pero señala la necesidad de avanzar más allá de esas normas. El proyecto de ley conocido como PL de Fake News (PL 2630/2020) se citó como el intento más cercano de establecer normas integrales, aunque no fue aprobado.\n\nPara Mielli, el camino para materializar el cambio pasa por un amplio debate público y legislativo, con participación multissetorial. \"El país no tiene una legislación integral que defina obligaciones de las plataformas digitales; el vacío ha sido llenado por iniciativas puntuales del STF y del TSE\", concluyó."
+      },
+      "en": {
+        "title": "CGI.Br Calls for Urgent Regulation of Social Media",
+        "lead": "Renata Mielli, coordinator of Brazil's Internet Governance Committee, warns that the lack of rules for digital platforms threatens rights, sovereignty and the 2026 electoral process.",
+        "body": "The coordinator of Brazil's Internet Governance Committee, Renata Mielli, stated that the absence of a regulatory framework for social networks has become a national urgency. In an interview, she highlighted that the lack of clear procedures hampers oversight and creates room for asymmetries in data and user treatment, especially during the 2026 election campaign.\n\nThe CGI.Br, linked to the Ministry of Science, Technology and Innovation, advocates a \"general and robust\" regulation that ensures citizen protection, freedom of expression and a trustworthy digital environment. According to the committee, the Superior Electoral Court's resolutions on platform use during elections remain insufficient, as they do not establish permanent monitoring and accountability mechanisms.\n\nAmong its recommendations, the committee calls for transparency in companies' practices, investigation of possible violations of equality in the 2026 vote, and the creation of safeguards against the spread of anti‑democratic content. Mielli stresses that moderation must be protective, guaranteeing access to quality information and preserving the country's digital sovereignty.\n\nThe regulatory proposal builds on the 2014 Internet Civil Framework and the General Data Protection Law, but points to the need to go beyond those rules. The bill known as the Fake News Bill (PL 2630/2020) was cited as the closest attempt to set comprehensive rules, though it did not pass.\n\nFor Mielli, the path to effective change requires broad public and legislative debate with multistakeholder participation. \"The country lacks comprehensive legislation to define obligations for digital platforms; the vacuum has been filled by ad‑hoc initiatives from the Supreme Court and the Electoral Court,\" she concluded."
+      }
+    },
+    "atualizacao_de": null
+  },
+  {
     "id": "17f35362-681a-42b6-95d3-55a63a28f361",
     "titulo": "12 milhões votam na segunda eleição regional do Peru",
     "lead": "Mais de 12 milhões de eleitores peruanos foram às urnas para escolher governadores em 15 unidades federativas, reforçando a importância da democracia subnacional na América Latina.",
