@@ -1,5 +1,62 @@
 [
   {
+    "id": "f8574e51-aff7-48d5-a4a1-ec385512b9b9",
+    "titulo": "Lula parte para Montevidéu e lidera 69ª Cúpula do Mercosul",
+    "lead": "O presidente Luiz Inácio Lula da Silva embarca às 18h desta quinta‑feira rumo a Montevidéu, onde conduzirá a cúpula que transfere a presidência do Mercosul à Argentina e reúne os cinco chefes de Estado do bloco.",
+    "categoria": "Política",
+    "pais": "Brasil",
+    "publicado_em": "2026-12-07T15:56:13.801817+00:00",
+    "fontes": [
+      "Agência Brasil"
+    ],
+    "url_fonte_original": "https://agenciabrasil.ebc.com.br/internacional/noticia/2026-12/lula-embarca-para-montevideu-nesta-tarde-para-69a-cupula-do-mercosul",
+    "imagem": {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b2/Emb._Kelly_Keiderling_visita_Canelones_%2833857829436%29.jpg/1280px-Emb._Kelly_Keiderling_visita_Canelones_%2833857829436%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "fonte": "Wikimedia Commons",
+      "licenca": "Public domain",
+      "licenca_url": "",
+      "nivel_licenca": "sem_restricoes",
+      "tipo_busca": "entidade",
+      "autor": "Embajada de los Estados Unidos en Uruguay from Montevideo, Uruguay",
+      "url_pagina": "https://commons.wikimedia.org/wiki/File:Emb._Kelly_Keiderling_visita_Canelones_(33857829436).jpg",
+      "entidade": "Yamandú Orsi",
+      "verificada_em": "2026-12-07",
+      "photographer": "Embajada de los Estados Unidos en Uruguay from Montevideo, Uruguay",
+      "photographer_url": "https://commons.wikimedia.org/wiki/File:Emb._Kelly_Keiderling_visita_Canelones_(33857829436).jpg",
+      "pexels_url": "https://commons.wikimedia.org/wiki/File:Emb._Kelly_Keiderling_visita_Canelones_(33857829436).jpg",
+      "fonte_nome": "Wikimedia Commons",
+      "fonte_url": "https://commons.wikimedia.org/wiki/File:Emb._Kelly_Keiderling_visita_Canelones_(33857829436).jpg"
+    },
+    "imagem_busca": {
+      "entidades": [
+        "Luiz Inácio Lula da Silva",
+        "Yamandú Orsi",
+        "Pedro Alliana",
+        "Palacio Legislativo de Montevideo"
+      ],
+      "lugares": [],
+      "palavras_chave": [
+        "Luiz Inácio Lula da Silva Montevideo summit",
+        "Mercosur summit Montevideo",
+        "Palacio Legislativo Uruguay"
+      ]
+    },
+    "imagem_tentativas": 0,
+    "imagem_ultima_tentativa_em": null,
+    "selo_ia": "Conteúdo redigido com auxílio de inteligência artificial, a partir de fontes verificadas",
+    "traducoes": {
+      "es": {
+        "titulo": "Lula parte a Montevideo y lidera la 69ª Cumbre del Mercosur",
+        "lead": "El presidente Luiz Inácio Lula da Silva embarca a las 18 h de este jueves rumbo a Montevideo, donde dirigirá la cumbre que transfiere la presidencia del Mercosur a Argentina y reúne a los cinco jefes de Estado del bloque."
+      },
+      "en": {
+        "titulo": "Lula departs for Montevideo to head 69th Mercosur summit",
+        "lead": "President Luiz Inácio Lula da Silva boards at 6 p.m. Thursday to travel to Montevideo, where he will lead the summit that transfers Mercosur’s presidency to Argentina and gathers the bloc’s five heads of state."
+      }
+    },
+    "atualizacao_de": null
+  },
+  {
     "id": "4436c251-ea5b-4633-beca-062af2eda801",
     "titulo": "CGI.Br pede regulamentação urgente das redes sociais",
     "lead": "Renata Mielli, coordenadora do Comitê Gestor da Internet no Brasil, alerta que a ausência de regras para plataformas digitais ameaça direitos, soberania e o processo eleitoral de 2026.",
