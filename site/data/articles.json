@@ -1,5 +1,61 @@
 [
   {
+    "id": "62813c37-2e5a-4563-a306-49a5672ae1d1",
+    "titulo": "Atualização: Bolsonaro recebe alta após 16 dias de internação",
+    "lead": "O ex‑presidente Jair Bolsonaro saiu do Hospital DF Star em Brasília neste sábado, encerrando 16 dias de tratamento por obstrução intestinal e pneumonia, mas continuará sob acompanhamento domiciliar.",
+    "categoria": "Política",
+    "pais": "Brasil",
+    "publicado_em": "2026-12-08T04:47:17.611489+00:00",
+    "fontes": [
+      "Agência Brasil"
+    ],
+    "url_fonte_original": "https://agenciabrasil.ebc.com.br/geral/noticia/2026-12/jair-bolsonaro-recebe-alta-apos-16-dias-internado-em-brasilia",
+    "imagem": {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4d/Jair_Bolsonaro_71st_birthday_of_Israel.jpg/1280px-Jair_Bolsonaro_71st_birthday_of_Israel.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "fonte": "Wikimedia Commons",
+      "licenca": "CC BY 2.0",
+      "licenca_url": "https://creativecommons.org/licenses/by/2.0",
+      "nivel_licenca": "cc_by",
+      "tipo_busca": "entidade",
+      "autor": "Miguel Discart",
+      "url_pagina": "https://commons.wikimedia.org/wiki/File:Jair_Bolsonaro_71st_birthday_of_Israel.jpg",
+      "entidade": "Jair Bolsonaro",
+      "verificada_em": "2026-12-08",
+      "photographer": "Miguel Discart",
+      "photographer_url": "https://commons.wikimedia.org/wiki/File:Jair_Bolsonaro_71st_birthday_of_Israel.jpg",
+      "pexels_url": "https://commons.wikimedia.org/wiki/File:Jair_Bolsonaro_71st_birthday_of_Israel.jpg",
+      "fonte_nome": "Wikimedia Commons",
+      "fonte_url": "https://commons.wikimedia.org/wiki/File:Jair_Bolsonaro_71st_birthday_of_Israel.jpg"
+    },
+    "imagem_busca": {
+      "entidades": [
+        "Jair Bolsonaro",
+        "Hospital DF Star",
+        "Supremo Tribunal Federal"
+      ],
+      "lugares": [],
+      "palavras_chave": [
+        "Jair Bolsonaro hospital discharge",
+        "Brazil former president leaving hospital",
+        "Hospital DF Star Brasília"
+      ]
+    },
+    "imagem_tentativas": 0,
+    "imagem_ultima_tentativa_em": null,
+    "selo_ia": "Conteúdo redigido com auxílio de inteligência artificial, a partir de fontes verificadas",
+    "traducoes": {
+      "es": {
+        "titulo": "Actualización: Bolsonaro recibe alta tras 16 días de internación",
+        "lead": "El ex presidente Jair Bolsonaro salió del Hospital DF Star en Brasilia este sábado, poniendo fin a 16 días de tratamiento por obstrucción intestinal y neumonía, pero seguirá bajo seguimiento domiciliario."
+      },
+      "en": {
+        "titulo": "Update: Bolsonaro Discharged After 16 Days Hospitalized",
+        "lead": "Former president Jair Bolsonaro left the DF Star Hospital in Brasília on Saturday, ending 16 days of treatment for intestinal blockage and pneumonia, but will continue under home medical monitoring."
+      }
+    },
+    "atualizacao_de": "83658de1-9f43-4928-8f8f-9914420d49d8"
+  },
+  {
     "id": "f8574e51-aff7-48d5-a4a1-ec385512b9b9",
     "titulo": "Lula parte para Montevidéu e lidera 69ª Cúpula do Mercosul",
     "lead": "O presidente Luiz Inácio Lula da Silva embarca às 18h desta quinta‑feira rumo a Montevidéu, onde conduzirá a cúpula que transfere a presidência do Mercosul à Argentina e reúne os cinco chefes de Estado do bloco.",
