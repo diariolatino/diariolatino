@@ -1,5 +1,65 @@
 [
   {
+    "id": "0c90312b-7f53-4c14-8648-52ec8ab16b7b",
+    "titulo": "UE alerta uso de drones explosivos por CJNG e Sinaloa",
+    "lead": "A União Europeia alertou que os cartéis Jalisco Nueva Generación e Sinaloa estão empregando drones armados com explosivos para tentar assassinar autoridades no México, um risco que pode reverberar em toda a região.",
+    "categoria": "Segurança",
+    "pais": "México",
+    "publicado_em": "2026-12-09T14:10:37.193637+00:00",
+    "fontes": [
+      "GDELT"
+    ],
+    "url_fonte_original": "https://www.calibre800.com/2026/12/08/eu-advierte-que-el-cjng-y-el-cartel-de-sinaloa-utilizan-drones-con-explosivos-e-intentan-asesinar-a-funcionarios-en-mexico/",
+    "imagem": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/d/dc/CJNG_and_Los_Cuinis_-_Individuals.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "fonte": "Wikimedia Commons",
+      "licenca": "Public domain",
+      "licenca_url": "",
+      "nivel_licenca": "sem_restricoes",
+      "tipo_busca": "entidade",
+      "autor": "United States Department of the Treasury",
+      "url_pagina": "https://commons.wikimedia.org/wiki/File:CJNG_and_Los_Cuinis_-_Individuals.png",
+      "entidade": "Cártel Jalisco Nueva Generación (CJNG)",
+      "verificada_em": "2026-12-09",
+      "photographer": "United States Department of the Treasury",
+      "photographer_url": "https://commons.wikimedia.org/wiki/File:CJNG_and_Los_Cuinis_-_Individuals.png",
+      "pexels_url": "https://commons.wikimedia.org/wiki/File:CJNG_and_Los_Cuinis_-_Individuals.png",
+      "fonte_nome": "Wikimedia Commons",
+      "fonte_url": "https://commons.wikimedia.org/wiki/File:CJNG_and_Los_Cuinis_-_Individuals.png"
+    },
+    "imagem_busca": {
+      "entidades": [
+        "Cártel Jalisco Nueva Generación (CJNG)",
+        "Cártel de Sinaloa",
+        "Polícia Federal do México"
+      ],
+      "lugares": [
+        "Guadalajara",
+        "Estado de Sinaloa",
+        "México"
+      ],
+      "palavras_chave": [
+        "Mexico drug cartel drone explosion",
+        "CJNG drone attack",
+        "Sinaloa cartel drone"
+      ]
+    },
+    "imagem_tentativas": 0,
+    "imagem_ultima_tentativa_em": null,
+    "selo_ia": "Conteúdo redigido com auxílio de inteligência artificial, a partir de fontes verificadas",
+    "traducoes": {
+      "es": {
+        "titulo": "UE advierte uso de drones explosivos por CJNG y Sinaloa",
+        "lead": "La Unión Europea advirtió que los cárteles Jalisco Nueva Generación y Sinaloa están empleando drones armados con explosivos para intentar asesinar a autoridades en México, un riesgo que puede repercutir en toda la región."
+      },
+      "en": {
+        "titulo": "EU warns of explosive drones used by CJNG and Sinaloa",
+        "lead": "The European Union warned that the Jalisco Nueva Generación and Sinaloa cartels are employing drones armed with explosives to try to assassinate officials in Mexico, a risk that could reverberate across the region."
+      }
+    },
+    "atualizacao_de": null
+  },
+  {
     "id": "7fc5958f-6a4c-4b55-bbf3-44e9b5e9817e",
     "titulo": "Câmara aprova urgência para taxa de 5% sobre big techs",
     "lead": "Com 318 votos a favor, a Câmara dos Deputados aprovou regime de urgência para o PL 6155/2026, que cria a Cide‑Digital de 5% sobre receita das grandes plataformas digitais no Brasil.",
