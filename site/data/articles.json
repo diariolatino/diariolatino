@@ -1,5 +1,61 @@
 [
   {
+    "id": "6ea742d9-017b-448b-8fc7-dcc1f0eacbf4",
+    "titulo": "EUA prometem caçar autores de ataque ao presidente da Colômbia",
+    "lead": "Os Estados Unidos declararam que irão perseguir e eliminar os responsáveis pelo recente ataque contra o presidente da Colômbia, reforçando a cooperação em segurança entre os dois países.",
+    "categoria": "Política",
+    "pais": "Colômbia",
+    "publicado_em": "2026-12-10T21:09:41.769600+00:00",
+    "fontes": [
+      "GDELT"
+    ],
+    "url_fonte_original": "https://operamundi.uol.com.br/america-latina/eua-prometem-cacar-e-matar-responsaveis-por-ataque-contra-presidente-da-colombia/",
+    "imagem": {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/19/Hall_Casa_de_Nari%C3%B1o.jpg/1280px-Hall_Casa_de_Nari%C3%B1o.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "fonte": "Wikimedia Commons",
+      "licenca": "Public domain",
+      "licenca_url": "",
+      "nivel_licenca": "sem_restricoes",
+      "tipo_busca": "entidade",
+      "autor": "SC National Guard",
+      "url_pagina": "https://commons.wikimedia.org/wiki/File:Hall_Casa_de_Nari%C3%B1o.jpg",
+      "entidade": "Casa de Nariño",
+      "verificada_em": "2026-12-10",
+      "photographer": "SC National Guard",
+      "photographer_url": "https://commons.wikimedia.org/wiki/File:Hall_Casa_de_Nari%C3%B1o.jpg",
+      "pexels_url": "https://commons.wikimedia.org/wiki/File:Hall_Casa_de_Nari%C3%B1o.jpg",
+      "fonte_nome": "Wikimedia Commons",
+      "fonte_url": "https://commons.wikimedia.org/wiki/File:Hall_Casa_de_Nari%C3%B1o.jpg"
+    },
+    "imagem_busca": {
+      "entidades": [
+        "Presidente da Colômbia",
+        "Embaixada dos Estados Unidos em Bogotá",
+        "Casa de Nariño"
+      ],
+      "lugares": [],
+      "palavras_chave": [
+        "United States officials meeting Colombian president",
+        "US embassy Bogotá",
+        "Colombian presidential palace Casa de Nariño"
+      ]
+    },
+    "imagem_tentativas": 0,
+    "imagem_ultima_tentativa_em": null,
+    "selo_ia": "Conteúdo redigido com auxílio de inteligência artificial, a partir de fontes verificadas",
+    "traducoes": {
+      "es": {
+        "titulo": "EE. UU. prometen cazar autores del ataque al presidente colombiano",
+        "lead": "Estados Unidos declararon que perseguirán y eliminarán a los responsables del reciente ataque contra el presidente de Colombia, reforzando la cooperación en seguridad entre ambos países."
+      },
+      "en": {
+        "titulo": "US vows to hunt attackers of Colombia's president",
+        "lead": "The United States announced it will pursue and eliminate those responsible for the recent attack on Colombia's president, reinforcing security cooperation between the two nations."
+      }
+    },
+    "atualizacao_de": null
+  },
+  {
     "id": "2bf04bcd-8bed-46cd-8c8b-7cc7ef607ccb",
     "titulo": "Presidente da Colômbia é alvo de denúncia de atentado",
     "lead": "Autoridades colombianas abriram investigação após receber denúncia de um suposto plano de ataque contra o presidente Gustavo Petro, gerando alerta sobre a estabilidade política na região.",
