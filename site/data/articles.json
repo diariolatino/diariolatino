@@ -1,5 +1,61 @@
 [
   {
+    "id": "2bf04bcd-8bed-46cd-8c8b-7cc7ef607ccb",
+    "titulo": "Presidente da Colômbia é alvo de denúncia de atentado",
+    "lead": "Autoridades colombianas abriram investigação após receber denúncia de um suposto plano de ataque contra o presidente Gustavo Petro, gerando alerta sobre a estabilidade política na região.",
+    "categoria": "Política",
+    "pais": "Colômbia",
+    "publicado_em": "2026-12-10T05:11:10.535084+00:00",
+    "fontes": [
+      "GDELT"
+    ],
+    "url_fonte_original": "https://www.notisistema.com/noticias/denuncia-presidente-de-colombia-presunto-atentado-en-su-contra/",
+    "imagem": {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cd/20251106_COP30-_Llegada_del_Presidente_Gustavo_Petro_a_la_Zona_Azul_-_Joel_Gonz%C3%A1lez_%287%29_%2854906197890%29.jpg/1280px-20251106_COP30-_Llegada_del_Presidente_Gustavo_Petro_a_la_Zona_Azul_-_Joel_Gonz%C3%A1lez_%287%29_%2854906197890%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "fonte": "Wikimedia Commons",
+      "licenca": "Public domain",
+      "licenca_url": "",
+      "nivel_licenca": "sem_restricoes",
+      "tipo_busca": "entidade",
+      "autor": "Fotografía oficial de la Presidencia de Colombia from Colombia",
+      "url_pagina": "https://commons.wikimedia.org/wiki/File:20251106_COP30-_Llegada_del_Presidente_Gustavo_Petro_a_la_Zona_Azul_-_Joel_Gonz%C3%A1lez_(7)_(54906197890).jpg",
+      "entidade": "Presidente Gustavo Petro",
+      "verificada_em": "2026-12-10",
+      "photographer": "Fotografía oficial de la Presidencia de Colombia from Colombia",
+      "photographer_url": "https://commons.wikimedia.org/wiki/File:20251106_COP30-_Llegada_del_Presidente_Gustavo_Petro_a_la_Zona_Azul_-_Joel_Gonz%C3%A1lez_(7)_(54906197890).jpg",
+      "pexels_url": "https://commons.wikimedia.org/wiki/File:20251106_COP30-_Llegada_del_Presidente_Gustavo_Petro_a_la_Zona_Azul_-_Joel_Gonz%C3%A1lez_(7)_(54906197890).jpg",
+      "fonte_nome": "Wikimedia Commons",
+      "fonte_url": "https://commons.wikimedia.org/wiki/File:20251106_COP30-_Llegada_del_Presidente_Gustavo_Petro_a_la_Zona_Azul_-_Joel_Gonz%C3%A1lez_(7)_(54906197890).jpg"
+    },
+    "imagem_busca": {
+      "entidades": [
+        "Presidente Gustavo Petro",
+        "Casa de Nariño",
+        "Polícia Nacional da Colômbia"
+      ],
+      "lugares": [],
+      "palavras_chave": [
+        "Colombia president security",
+        "Gustavo Petro press conference",
+        "Colombia police investigation"
+      ]
+    },
+    "imagem_tentativas": 0,
+    "imagem_ultima_tentativa_em": null,
+    "selo_ia": "Conteúdo redigido com auxílio de inteligência artificial, a partir de fontes verificadas",
+    "traducoes": {
+      "es": {
+        "titulo": "Presidente de Colombia es objetivo de denuncia de atentado",
+        "lead": "Autoridades colombianas iniciaron una investigación tras recibir una denuncia sobre un presunto plan de ataque contra el presidente Gustavo Petro, generando alerta sobre la estabilidad política en la región."
+      },
+      "en": {
+        "titulo": "Colombia President Targeted by Attack Denunciation",
+        "lead": "Colombian authorities launched an investigation after receiving a complaint alleging a possible plot to attack President Gustavo Petro, raising concerns about political stability across the region."
+      }
+    },
+    "atualizacao_de": "9126e96f-95c5-4a6a-8d27-a7d9dfc13e93"
+  },
+  {
     "id": "0c90312b-7f53-4c14-8648-52ec8ab16b7b",
     "titulo": "UE alerta uso de drones explosivos por CJNG e Sinaloa",
     "lead": "A União Europeia alertou que os cartéis Jalisco Nueva Generación e Sinaloa estão empregando drones armados com explosivos para tentar assassinar autoridades no México, um risco que pode reverberar em toda a região.",
