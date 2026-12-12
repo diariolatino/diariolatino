@@ -1,5 +1,62 @@
 [
   {
+    "id": "44f357ef-b279-45ee-851b-01e4284c2482",
+    "titulo": "Suspeito de matar prefeito de Rio Bonito é preso em flagrante",
+    "lead": "O homem apontado como o assassino de Marcos Abrahão, prefeito de Rio Bonito, foi detido nesta sexta-feira (11) em operação conjunta da Polícia Civil e Militar do Rio de Janeiro, encerrando a investigação que culminou no crime de tiros à queima-roupa.",
+    "categoria": "Segurança",
+    "pais": "Brasil",
+    "publicado_em": "2026-12-12T19:08:50.823896+00:00",
+    "fontes": [
+      "Agência Brasil"
+    ],
+    "url_fonte_original": "https://agenciabrasil.ebc.com.br/geral/noticia/2026-12/rj-suspeito-de-executar-prefeito-de-rio-bonito-e-preso-em-flagrante",
+    "imagem": {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/43/Rio_de_Janeiro_-_Policia_Militar_-_01.jpg/1280px-Rio_de_Janeiro_-_Policia_Militar_-_01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "fonte": "Wikimedia Commons",
+      "licenca": "CC BY 2.0",
+      "licenca_url": "https://creativecommons.org/licenses/by/2.0",
+      "nivel_licenca": "cc_by",
+      "tipo_busca": "entidade",
+      "autor": "André Gustavo Stumpf",
+      "url_pagina": "https://commons.wikimedia.org/wiki/File:Rio_de_Janeiro_-_Policia_Militar_-_01.jpg",
+      "entidade": "Polícia Militar do Rio de Janeiro",
+      "verificada_em": "2026-12-12",
+      "photographer": "André Gustavo Stumpf",
+      "photographer_url": "https://commons.wikimedia.org/wiki/File:Rio_de_Janeiro_-_Policia_Militar_-_01.jpg",
+      "pexels_url": "https://commons.wikimedia.org/wiki/File:Rio_de_Janeiro_-_Policia_Militar_-_01.jpg",
+      "fonte_nome": "Wikimedia Commons",
+      "fonte_url": "https://commons.wikimedia.org/wiki/File:Rio_de_Janeiro_-_Policia_Militar_-_01.jpg"
+    },
+    "imagem_busca": {
+      "entidades": [
+        "Polícia Militar do Rio de Janeiro",
+        "Delegacia de Homicídios de Niterói",
+        "BPVE",
+        "Polícia Civil do Rio de Janeiro"
+      ],
+      "lugares": [],
+      "palavras_chave": [
+        "Rio Bonito",
+        "polícia arrest",
+        "murder suspect"
+      ]
+    },
+    "imagem_tentativas": 0,
+    "imagem_ultima_tentativa_em": null,
+    "selo_ia": "Conteúdo redigido com auxílio de inteligência artificial, a partir de fontes verificadas",
+    "traducoes": {
+      "es": {
+        "titulo": "El sospechoso de matar al alcalde de Rio Bonito es detenido en flagrante",
+        "lead": "El hombre señalado como el asesino de Marcos Abrahão, alcalde de Rio Bonito, fue detenido el viernes (11) en una operación conjunta de la Policía Civil y Militar de Río de Janeiro, cerrando la investigación que culminó en el crimen de disparos a corta distancia."
+      },
+      "en": {
+        "titulo": "Suspect Who Killed Rio Bonito Mayor Arrested in Flagrante",
+        "lead": "The man identified as the assassin of Marcos Abrahão, mayor of Rio Bonito, was detained this Friday (11) in a joint operation by the Rio de Janeiro Civil and Military Police, concluding the investigation that culminated in the close-range shooting."
+      }
+    },
+    "atualizacao_de": null
+  },
+  {
     "id": "88e9851e-fb0b-46fb-802a-43fb839b0de9",
     "titulo": "Câmara aprova pacote fiscal que deve arrecadar R$18 bi",
     "lead": "Aprovado com 361 votos a favor, o PL traz tributação de big techs, aumento da CSLL dos bancos e novas alíquotas sobre investimentos, projetando R$18 bilhões de receita para 2027.",
