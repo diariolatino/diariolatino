@@ -1,5 +1,61 @@
 [
   {
+    "id": "88e9851e-fb0b-46fb-802a-43fb839b0de9",
+    "titulo": "Câmara aprova pacote fiscal que deve arrecadar R$18 bi",
+    "lead": "Aprovado com 361 votos a favor, o PL traz tributação de big techs, aumento da CSLL dos bancos e novas alíquotas sobre investimentos, projetando R$18 bilhões de receita para 2027.",
+    "categoria": "Economia",
+    "pais": "Brasil",
+    "publicado_em": "2026-12-12T04:00:02.351869+00:00",
+    "fontes": [
+      "Agência Brasil"
+    ],
+    "url_fonte_original": "https://agenciabrasil.ebc.com.br/politica/noticia/2026-12/camara-aprova-projeto-de-pacote-fiscal-do-governo",
+    "imagem": {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bf/Regimento_Interno_da_C%C3%A2mara_dos_Deputados_do_Brasil_1832.png/1280px-Regimento_Interno_da_C%C3%A2mara_dos_Deputados_do_Brasil_1832.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "fonte": "Wikimedia Commons",
+      "licenca": "Public domain",
+      "licenca_url": "",
+      "nivel_licenca": "sem_restricoes",
+      "tipo_busca": "entidade",
+      "autor": "Governo do Brasil",
+      "url_pagina": "https://commons.wikimedia.org/wiki/File:Regimento_Interno_da_C%C3%A2mara_dos_Deputados_do_Brasil_1832.png",
+      "entidade": "Câmara dos Deputados (Brasil)",
+      "verificada_em": "2026-12-12",
+      "photographer": "Governo do Brasil",
+      "photographer_url": "https://commons.wikimedia.org/wiki/File:Regimento_Interno_da_C%C3%A2mara_dos_Deputados_do_Brasil_1832.png",
+      "pexels_url": "https://commons.wikimedia.org/wiki/File:Regimento_Interno_da_C%C3%A2mara_dos_Deputados_do_Brasil_1832.png",
+      "fonte_nome": "Wikimedia Commons",
+      "fonte_url": "https://commons.wikimedia.org/wiki/File:Regimento_Interno_da_C%C3%A2mara_dos_Deputados_do_Brasil_1832.png"
+    },
+    "imagem_busca": {
+      "entidades": [
+        "Paulo Pimenta",
+        "Claudio Cajado",
+        "Câmara dos Deputados (Brasil)"
+      ],
+      "lugares": [],
+      "palavras_chave": [
+        "Brazil Chamber of Deputies fiscal package vote",
+        "Brazil big tech tax",
+        "Brazil Congress building"
+      ]
+    },
+    "imagem_tentativas": 0,
+    "imagem_ultima_tentativa_em": null,
+    "selo_ia": "Conteúdo redigido com auxílio de inteligência artificial, a partir de fontes verificadas",
+    "traducoes": {
+      "es": {
+        "titulo": "Cámara aprueba paquete fiscal que generará 18 mil millones de reales",
+        "lead": "Aprobado con 361 votos a favor, el proyecto incluye tributación a big techs, aumento de la CSLL de los bancos y nuevas alícuotas sobre inversiones, proyectando 18 mil millones de reales para 2027."
+      },
+      "en": {
+        "titulo": "Chamber approves fiscal package expected to raise R$18 bn",
+        "lead": "Approved with 361 votes in favor, the bill introduces big‑tech taxes, raises banks' CSLL and adds new rates on investments, projecting R$18 billion revenue for 2027."
+      }
+    },
+    "atualizacao_de": "7fc5958f-6a4c-4b55-bbf3-44e9b5e9817e"
+  },
+  {
     "id": "9571322d-1858-49a2-9cf6-0dc2ad3d9975",
     "titulo": "Helicóptero de De la Espriella é alvo; 2 civis mortos",
     "lead": "Um helicóptero usado por De la Espriella foi alvo de ataque na Colômbia, resultando na morte de dois civis. O incidente reacende temores sobre a segurança de autoridades em áreas de conflito.",
