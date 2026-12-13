@@ -1,5 +1,62 @@
 [
   {
+    "id": "4a5e04fc-6570-47ec-a0af-f16d3bc6b504",
+    "titulo": "Trump propõe 'Estado 51' para pactos duradouros com Venezuela",
+    "lead": "Donald Trump sugeriu a criação de um 'Estado 51' para facilitar um acordo duradouro com a Venezuela, buscando redefinir as negociações bilaterais e trazer estabilidade à região.",
+    "categoria": "Política",
+    "pais": "Venezuela",
+    "publicado_em": "2026-12-13T23:59:22.445616+00:00",
+    "fontes": [
+      "GDELT"
+    ],
+    "url_fonte_original": "https://www.laverdad.es/internacional/eeuu/trump-usa-idea-estado-negociar-pacto-duradero-20261212164452-ntrc.html",
+    "imagem": {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6c/Donald_Trump_swearing_in_ceremony.jpg/1280px-Donald_Trump_swearing_in_ceremony.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "fonte": "Wikimedia Commons",
+      "licenca": "Public domain",
+      "licenca_url": "",
+      "nivel_licenca": "sem_restricoes",
+      "tipo_busca": "entidade",
+      "autor": "The White House",
+      "url_pagina": "https://commons.wikimedia.org/wiki/File:Donald_Trump_swearing_in_ceremony.jpg",
+      "entidade": "Donald Trump",
+      "verificada_em": "2026-12-13",
+      "photographer": "The White House",
+      "photographer_url": "https://commons.wikimedia.org/wiki/File:Donald_Trump_swearing_in_ceremony.jpg",
+      "pexels_url": "https://commons.wikimedia.org/wiki/File:Donald_Trump_swearing_in_ceremony.jpg",
+      "fonte_nome": "Wikimedia Commons",
+      "fonte_url": "https://commons.wikimedia.org/wiki/File:Donald_Trump_swearing_in_ceremony.jpg"
+    },
+    "imagem_busca": {
+      "entidades": [
+        "Donald Trump",
+        "Venezuelan President",
+        "U.S. Capitol",
+        "Venezuelan flag"
+      ],
+      "lugares": [],
+      "palavras_chave": [
+        "Trump meeting Venezuela",
+        "U.S. Capitol building",
+        "Venezuelan flag"
+      ]
+    },
+    "imagem_tentativas": 0,
+    "imagem_ultima_tentativa_em": null,
+    "selo_ia": "Conteúdo redigido com auxílio de inteligência artificial, a partir de fontes verificadas",
+    "traducoes": {
+      "es": {
+        "titulo": "Trump propone 'Estado 51' para pactos duraderos con Venezuela",
+        "lead": "Donald Trump sugirió crear un 'Estado 51' para facilitar un acuerdo duradero con Venezuela, buscando redefinir las negociaciones bilaterales y aportar estabilidad a la región."
+      },
+      "en": {
+        "titulo": "Trump Proposes 'State 51' to Secure Long‑Term Deal with Venezuela",
+        "lead": "Donald Trump has floated the idea of a 'State 51' to streamline a durable agreement with Venezuela, aiming to reshape bilateral talks and bring regional stability."
+      }
+    },
+    "atualizacao_de": null
+  },
+  {
     "id": "f0ef3c41-f8af-46f2-98e0-ddf564fb1911",
     "titulo": "Trump afirma que não planeja ação militar contra Cuba",
     "lead": "O ex‑presidente dos EUA, Donald Trump, declarou que, por enquanto, não considera uma ação militar contra o regime cubano, sinalizando uma pausa nas tensões históricas entre os dois países.",
