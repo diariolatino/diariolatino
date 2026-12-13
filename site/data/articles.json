@@ -1,5 +1,61 @@
 [
   {
+    "id": "f0ef3c41-f8af-46f2-98e0-ddf564fb1911",
+    "titulo": "Trump afirma que não planeja ação militar contra Cuba",
+    "lead": "O ex‑presidente dos EUA, Donald Trump, declarou que, por enquanto, não considera uma ação militar contra o regime cubano, sinalizando uma pausa nas tensões históricas entre os dois países.",
+    "categoria": "Política",
+    "pais": "Cuba",
+    "publicado_em": "2026-12-13T08:04:47.985009+00:00",
+    "fontes": [
+      "GDELT"
+    ],
+    "url_fonte_original": "https://www.infobae.com/estados-unidos/2026/12/13/trump-aseguro-que-por-ahora-no-considera-llevar-adelante-una-accion-militar-contra-el-regimen-de-cuba/",
+    "imagem": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/b/b9/Trump_at_King_Khalid_International_Airport.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "fonte": "Wikimedia Commons",
+      "licenca": "Public domain",
+      "licenca_url": "",
+      "nivel_licenca": "sem_restricoes",
+      "tipo_busca": "entidade",
+      "autor": "Shealeah Craighead",
+      "url_pagina": "https://commons.wikimedia.org/wiki/File:Trump_at_King_Khalid_International_Airport.jpg",
+      "entidade": "Donald Trump",
+      "verificada_em": "2026-12-13",
+      "photographer": "Shealeah Craighead",
+      "photographer_url": "https://commons.wikimedia.org/wiki/File:Trump_at_King_Khalid_International_Airport.jpg",
+      "pexels_url": "https://commons.wikimedia.org/wiki/File:Trump_at_King_Khalid_International_Airport.jpg",
+      "fonte_nome": "Wikimedia Commons",
+      "fonte_url": "https://commons.wikimedia.org/wiki/File:Trump_at_King_Khalid_International_Airport.jpg"
+    },
+    "imagem_busca": {
+      "entidades": [
+        "Donald Trump",
+        "Cuba flag",
+        "White House"
+      ],
+      "lugares": [],
+      "palavras_chave": [
+        "Donald Trump",
+        "Cuba flag",
+        "White House"
+      ]
+    },
+    "imagem_tentativas": 0,
+    "imagem_ultima_tentativa_em": null,
+    "selo_ia": "Conteúdo redigido com auxílio de inteligência artificial, a partir de fontes verificadas",
+    "traducoes": {
+      "es": {
+        "titulo": "Trump afirma que no planea acción militar contra Cuba",
+        "lead": "El expresidente de EE. UU., Donald Trump, declaró que, por ahora, no considera una acción militar contra el régimen cubano, indicando una pausa en las tensiones históricas entre ambos países."
+      },
+      "en": {
+        "titulo": "Trump says he does not plan military action against Cuba",
+        "lead": "Former U.S. President Donald Trump declared that, for now, he does not consider a military action against the Cuban regime, indicating a pause in historic tensions between the two countries."
+      }
+    },
+    "atualizacao_de": null
+  },
+  {
     "id": "44f357ef-b279-45ee-851b-01e4284c2482",
     "titulo": "Suspeito de matar prefeito de Rio Bonito é preso em flagrante",
     "lead": "O homem apontado como o assassino de Marcos Abrahão, prefeito de Rio Bonito, foi detido nesta sexta-feira (11) em operação conjunta da Polícia Civil e Militar do Rio de Janeiro, encerrando a investigação que culminou no crime de tiros à queima-roupa.",
