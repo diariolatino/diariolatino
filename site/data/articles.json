@@ -1,5 +1,53 @@
 [
   {
+    "id": "ba1f1372-8476-4868-a62c-e5269ec0e5d1",
+    "titulo": "Bogotá abre vacinação contra polio e sarampo hoje",
+    "lead": "Nesta terça‑feira, 13 de dezembro de 2026, a capital colombiana divulga os locais onde a população pode receber vacinas contra poliomielite, sarampo, difteria, tosse ferina e outras doenças, em campanha gratuita de saúde pública.",
+    "categoria": "Sociedade",
+    "pais": "Colômbia",
+    "publicado_em": "2026-12-14T11:35:07.932068+00:00",
+    "fontes": [
+      "GDELT"
+    ],
+    "url_fonte_original": "https://www.radiosantafe.com/2026/12/13/estos-son-los-puntos-de-vacunacion-en-bogota-contra-poliomielitis-sarampion-difteria-tos-ferina-y-mas-hoy-13-de-diciembre-de-2026/",
+    "imagem": {
+      "url": "https://images.pexels.com/photos/9344579/pexels-photo-9344579.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
+      "photographer": "Jorge López",
+      "photographer_url": "https://www.pexels.com/@jorgemendoza80",
+      "fonte_nome": "Pexels",
+      "fonte_url": "https://www.pexels.com/photo/close-up-photo-of-injecting-of-medicine-on-a-person-9344579/"
+    },
+    "imagem_busca": {
+      "entidades": [
+        "Unidade de Saúde da Bogotá",
+        "Hospital Universitário San Ignacio",
+        "Secretaria de Saúde de Bogotá"
+      ],
+      "lugares": [],
+      "palavras_chave": [
+        "Bogotá vaccination site",
+        "Bogotá health clinic vaccination",
+        "Colombia public health vaccination"
+      ]
+    },
+    "imagem_tentativas": 0,
+    "imagem_ultima_tentativa_em": null,
+    "selo_ia": "Conteúdo redigido com auxílio de inteligência artificial, a partir de fontes verificadas",
+    "traducoes": {
+      "es": {
+        "titulo": "Bogotá abre vacunación contra polio y sarampión hoy",
+        "lead": "Este martes 13 de diciembre de 2026, la capital colombiana publica los lugares donde la población puede recibir vacunas contra polio, sarampión, difteria, tos ferina y otras enfermedades, en una campaña gratuita de salud pública.",
+        "cuerpo": "Hoy, 13 de diciembre, Bogotá pone a disposición puntos de vacunación contra polio, sarampión, difteria y tos ferina, entre otras inmunizaciones, en toda la ciudad. La lista completa fue anunciada por la Radio Santa Fe 1070 AM, que transmitió las direcciones de las unidades de salud participantes. \n\nLa iniciativa forma parte del calendario nacional de inmunizaciones, reforzado ante el aumento de casos de sarampión en América Latina en los últimos meses. Las autoridades de salud de Bogotá subrayan que las vacunas son gratuitas y recomendadas para niños, adolescentes y adultos que no tengan el esquema vacunal al día. \n\nLos puntos de vacunación están distribuidos por los diferentes distritos de la ciudad, abarcando tanto centros de salud de gran capacidad como unidades más pequeñas en barrios residenciales. Cada sitio funciona en horario ampliado, permitiendo que trabajadores y estudiantes acudan sin necesidad de ausentarse del trabajo o de clases. \n\nPara quienes tengan dudas sobre el punto más cercano, la Radio Santa Fe ofrece un número telefónico de atención y recomienda consultar el sitio oficial de la Secretaría de Salud de Bogotá. La campaña también incluye folletos informativos distribuidos en escuelas y mercados, con el objetivo de alcanzar a la población con acceso limitado a internet. \n\nEspecialistas advierten que la adherencia a la vacunación es esencial para mantener la inmunidad colectiva y evitar brotes que puedan sobrecargar el sistema de salud. El gobierno municipal refuerza que, además de las enfermedades citadas, se ofrecerán vacunas contra hepatitis B, influenza y otras enfermedades de prevención recomendada. \n\nSe espera que miles de bogotanos aprovechen la oportunidad y se inmunicen, contribuyendo a la meta regional de eliminar el sarampión y reducir drásticamente la incidencia de polio en los próximos años."
+      },
+      "en": {
+        "titulo": "Bogotá launches vaccination sites for polio and measles today",
+        "lead": "On Tuesday, December 13, 2026, Colombia's capital announced the locations where the public can receive free vaccines against polio, measles, diphtheria, pertussis and other diseases in a nationwide health campaign.",
+        "cuerpo": "Today, December 13, Bogotá is opening vaccination points for polio, measles, diphtheria and pertussis, among other immunizations, across the city. The full list was broadcast by Radio Santa Fe 1070 AM, which aired the addresses of participating health centers. \n\nThe effort is part of the national immunization calendar, intensified after a recent rise in measles cases throughout Latin America. Bogotá health officials emphasize that the vaccines are free and recommended for children, adolescents and adults who are not up to date with their vaccination schedule. \n\nVaccination sites are spread across the city's districts, covering both large health centers and smaller neighborhood clinics. Each location operates extended hours, allowing workers and students to attend without missing work or classes. \n\nFor those unsure which site is closest, Radio Santa Fe provides a hotline and advises checking the official website of Bogotá's Health Secretariat. The campaign also distributes informational leaflets in schools and markets to reach people with limited internet access. \n\nExperts warn that high vaccination uptake is crucial to maintain herd immunity and prevent outbreaks that could strain the health system. Municipal authorities also note that, besides the listed diseases, vaccines against hepatitis B, influenza and other recommended illnesses will be offered. \n\nThe expectation is that thousands of Bogotanos will take advantage of the opportunity and get immunized, helping the regional goal of eradicating measles and dramatically lowering polio incidence in the coming years."
+      }
+    },
+    "atualizacao_de": null
+  },
+  {
     "id": "4a5e04fc-6570-47ec-a0af-f16d3bc6b504",
     "titulo": "Trump propõe 'Estado 51' para pactos duradouros com Venezuela",
     "lead": "Donald Trump sugeriu a criação de um 'Estado 51' para facilitar um acordo duradouro com a Venezuela, buscando redefinir as negociações bilaterais e trazer estabilidade à região.",
