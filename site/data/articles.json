@@ -1,5 +1,61 @@
 [
   {
+    "id": "082ea907-d019-4762-885e-0b2cf39cc8ac",
+    "titulo": "Delcy Rodríguez concede indulto a 1.000 venezuelanos, 300 presos",
+    "lead": "A vice‑presidenta venezuelana Delcy Rodríguez anunciou a concessão de indulto a mil pessoas, incluindo trezentas que estavam encarceradas, gerando expectativas de alívio no sistema prisional.",
+    "categoria": "Política",
+    "pais": "Venezuela",
+    "publicado_em": "2026-12-15T09:05:09.431097+00:00",
+    "fontes": [
+      "GDELT"
+    ],
+    "url_fonte_original": "https://www.teletica.com/bbc-news-mundo/delcy-rodriguez-anuncia-indulto-de-1000-personas-en-venezuela-entre-ellas-300-encarceladas_423107",
+    "imagem": {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/38/Secretary_Kerry_Stands_With_Venezuelan_Foreign_Minister_Rodriguez_Before_Their_Meeting_in_Santo_Domingo_%2827393923070%29.jpg/1280px-Secretary_Kerry_Stands_With_Venezuelan_Foreign_Minister_Rodriguez_Before_Their_Meeting_in_Santo_Domingo_%2827393923070%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "fonte": "Wikimedia Commons",
+      "licenca": "Public domain",
+      "licenca_url": "",
+      "nivel_licenca": "sem_restricoes",
+      "tipo_busca": "entidade",
+      "autor": "U.S. Department of State from United States",
+      "url_pagina": "https://commons.wikimedia.org/wiki/File:Secretary_Kerry_Stands_With_Venezuelan_Foreign_Minister_Rodriguez_Before_Their_Meeting_in_Santo_Domingo_(27393923070).jpg",
+      "entidade": "Delcy Rodríguez",
+      "verificada_em": "2026-12-15",
+      "photographer": "U.S. Department of State from United States",
+      "photographer_url": "https://commons.wikimedia.org/wiki/File:Secretary_Kerry_Stands_With_Venezuelan_Foreign_Minister_Rodriguez_Before_Their_Meeting_in_Santo_Domingo_(27393923070).jpg",
+      "pexels_url": "https://commons.wikimedia.org/wiki/File:Secretary_Kerry_Stands_With_Venezuelan_Foreign_Minister_Rodriguez_Before_Their_Meeting_in_Santo_Domingo_(27393923070).jpg",
+      "fonte_nome": "Wikimedia Commons",
+      "fonte_url": "https://commons.wikimedia.org/wiki/File:Secretary_Kerry_Stands_With_Venezuelan_Foreign_Minister_Rodriguez_Before_Their_Meeting_in_Santo_Domingo_(27393923070).jpg"
+    },
+    "imagem_busca": {
+      "entidades": [
+        "Delcy Rodríguez",
+        "Palacio de Miraflores (Venezuela)",
+        "Presidência da República Bolivariana da Venezuela"
+      ],
+      "lugares": [],
+      "palavras_chave": [
+        "Venezuela Delcy Rodriguez indulto",
+        "Venezuela pardon announcement",
+        "Venezuela political press conference"
+      ]
+    },
+    "imagem_tentativas": 0,
+    "imagem_ultima_tentativa_em": null,
+    "selo_ia": "Conteúdo redigido com auxílio de inteligência artificial, a partir de fontes verificadas",
+    "traducoes": {
+      "es": {
+        "titulo": "Delcy Rodríguez concede indulto a 1.000 venezolanos, 300 presos",
+        "lead": "La vicepresidenta venezolana Delcy Rodríguez anunció la concesión de indulto a mil personas, incluyendo trescientos presos, generando expectativas de alivio en el sistema penitenciario."
+      },
+      "en": {
+        "titulo": "Delcy Rodríguez grants pardon to 1,000 Venezuelans, 300 inmates",
+        "lead": "Venezuelan Vice President Delcy Rodríguez announced a pardon for a thousand people, including three hundred prisoners, raising hopes for relief in the prison system."
+      }
+    },
+    "atualizacao_de": null
+  },
+  {
     "id": "ba1f1372-8476-4868-a62c-e5269ec0e5d1",
     "titulo": "Bogotá abre vacinação contra polio e sarampo hoje",
     "lead": "Nesta terça‑feira, 13 de dezembro de 2026, a capital colombiana divulga os locais onde a população pode receber vacinas contra poliomielite, sarampo, difteria, tosse ferina e outras doenças, em campanha gratuita de saúde pública.",
