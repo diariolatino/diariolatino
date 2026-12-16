@@ -1,5 +1,65 @@
 [
   {
+    "id": "62214f03-74f8-4fa0-9348-b91a2aa4aee5",
+    "titulo": "Brasil, México e Canadá firmam pacto comercial no G20",
+    "lead": "Três nações concordam em ampliar o comércio e cooperar em setores estratégicos durante encontro em Miami, reforçando a defesa da democracia e a luta contra o crime transnacional.",
+    "categoria": "Economia",
+    "pais": "Brasil",
+    "publicado_em": "2026-12-16T04:32:59.316051+00:00",
+    "fontes": [
+      "Agência Brasil"
+    ],
+    "url_fonte_original": "https://agenciabrasil.ebc.com.br/internacional/noticia/2026-12/brasil-mexico-e-canada-anunciam-cooperacao-e-aumento-do-comercio",
+    "imagem": {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2d/Boulevard_Hotel_%28Neon_sign%29%2C_Miami_Beach.jpg/1280px-Boulevard_Hotel_%28Neon_sign%29%2C_Miami_Beach.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "fonte": "Wikimedia Commons",
+      "licenca": "Public domain",
+      "licenca_url": "",
+      "nivel_licenca": "sem_restricoes",
+      "tipo_busca": "lugar",
+      "autor": "Photograph: Radomianin",
+      "url_pagina": "https://commons.wikimedia.org/wiki/File:Boulevard_Hotel_(Neon_sign),_Miami_Beach.jpg",
+      "entidade": "Miami, Flórida",
+      "verificada_em": "2026-12-16",
+      "photographer": "Photograph: Radomianin",
+      "photographer_url": "https://commons.wikimedia.org/wiki/File:Boulevard_Hotel_(Neon_sign),_Miami_Beach.jpg",
+      "pexels_url": "https://commons.wikimedia.org/wiki/File:Boulevard_Hotel_(Neon_sign),_Miami_Beach.jpg",
+      "fonte_nome": "Wikimedia Commons",
+      "fonte_url": "https://commons.wikimedia.org/wiki/File:Boulevard_Hotel_(Neon_sign),_Miami_Beach.jpg"
+    },
+    "imagem_busca": {
+      "entidades": [
+        "Luiz Inácio Lula da Silva",
+        "Claudia Sheinbaum",
+        "Mark Carney",
+        "Miami Beach Convention Center"
+      ],
+      "lugares": [
+        "Miami Beach Convention Center",
+        "Miami, Flórida"
+      ],
+      "palavras_chave": [
+        "Brazil Mexico Canada trade agreement Miami G20",
+        "Lula meeting with Sheinbaum and Carney",
+        "G20 summit Miami 2026"
+      ]
+    },
+    "imagem_tentativas": 0,
+    "imagem_ultima_tentativa_em": null,
+    "selo_ia": "Conteúdo redigido com auxílio de inteligência artificial, a partir de fontes verificadas",
+    "traducoes": {
+      "es": {
+        "titulo": "Brasil, México y Canadá firman pacto comercial en el G20",
+        "lead": "Tres naciones acuerdan ampliar el comercio y cooperar en sectores estratégicos durante reunión en Miami, reforzando la defensa de la democracia y la lucha contra el crimen transnacional."
+      },
+      "en": {
+        "titulo": "Brazil, Mexico and Canada Sign Trade Pact at G20",
+        "lead": "Three nations agree to expand trade and cooperate in strategic sectors during a Miami meeting, reinforcing democracy defense and the fight against transnational crime."
+      }
+    },
+    "atualizacao_de": null
+  },
+  {
     "id": "082ea907-d019-4762-885e-0b2cf39cc8ac",
     "titulo": "Delcy Rodríguez concede indulto a 1.000 venezuelanos, 300 presos",
     "lead": "A vice‑presidenta venezuelana Delcy Rodríguez anunciou a concessão de indulto a mil pessoas, incluindo trezentas que estavam encarceradas, gerando expectativas de alívio no sistema prisional.",
