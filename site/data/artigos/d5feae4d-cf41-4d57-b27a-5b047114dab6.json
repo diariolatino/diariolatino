@@ -1,0 +1,48 @@
+{
+  "id": "d5feae4d-cf41-4d57-b27a-5b047114dab6",
+  "titulo": "Venezuela concede maior indulto da história",
+  "lead": "O governo venezuelano anunciou o indulto mais amplo já concedido, prometendo libertar dezenas de presos, embora ainda não tenha divulgado a lista completa nem os critérios que faltam esclarecer.",
+  "corpo": "Um número ainda não revelado de detentos será incluído no indulto que o governo venezuelano descreveu como o maior da história do país. A medida foi anunciada em comunicado oficial que destacou a intenção de reduzir a superlotação carcerária e de atender a pedidos de revisão de penas. Até o momento, as autoridades não divulgaram quem exatamente será beneficiado nem quais processos ainda precisam ser concluídos para que a libertação ocorra. Analistas apontam que a iniciativa pode ter repercussões políticas, já que parte dos presos inclui indivíduos vinculados a protestos recentes e a casos de corrupção. O indulto também levanta questões sobre a capacidade do sistema judicial de acompanhar a liberação em massa e de garantir a reintegração social dos libertados. Enquanto isso, organizações de direitos humanos aguardam detalhes para avaliar se o processo respeitará os padrões internacionais de justiça. O anúncio vem em um momento de tensão econômica e social, reforçando a necessidade de medidas que aliviem pressões internas sem comprometer a ordem pública. Ainda não há cronograma definido para a efetivação total do indulto, e o governo promete atualizar a população assim que houver novos avanços.",
+  "categoria": "Política",
+  "pais": "Venezuela",
+  "publicado_em": "2026-12-16T15:35:50.544048+00:00",
+  "fontes": [
+    "GDELT"
+  ],
+  "url_fonte_original": "https://efe.com/mundo/2026-12-16/claves-indulto-mas-grande-venezuela-presos-politicos/",
+  "imagem": {
+    "url": "https://images.pexels.com/photos/4103096/pexels-photo-4103096.png?auto=compress&cs=tinysrgb&h=650&w=940",
+    "photographer": "Jorge Soto Farias",
+    "photographer_url": "https://www.pexels.com/@jorgesotofarias",
+    "fonte_nome": "Pexels",
+    "fonte_url": "https://www.pexels.com/photo/a-man-standing-near-the-statue-4103096/"
+  },
+  "imagem_busca": {
+    "entidades": [
+      "Palácio Miraflores, Caracas",
+      "Presidência da Venezuela"
+    ],
+    "lugares": [],
+    "palavras_chave": [
+      "Venezuela presidential pardon ceremony",
+      "Venezuela prison release announcement",
+      "Venezuela Miraflores Palace"
+    ]
+  },
+  "imagem_tentativas": 0,
+  "imagem_ultima_tentativa_em": null,
+  "selo_ia": "Conteúdo redigido com auxílio de inteligência artificial, a partir de fontes verificadas",
+  "traducoes": {
+    "es": {
+      "titulo": "Venezuela otorga el mayor indulto de su historia",
+      "lead": "El gobierno venezolano anunció el indulto más amplio jamás concedido, prometiendo liberar a decenas de presos, aunque aún no ha publicado la lista completa ni los criterios que faltan aclarar.",
+      "corpo": "Un número aún no revelado de detenidos será incluido en el indulto que el gobierno venezolano describió como el mayor de la historia del país. La medida se anunció en un comunicado oficial que destacó la intención de reducir la sobrepoblación carcelaria y atender solicitudes de revisión de penas. Hasta el momento, las autoridades no han divulgado quién será beneficiado ni qué procesos aún deben completarse para que la liberación ocurra. Analistas señalan que la iniciativa podría tener repercusiones políticas, ya que parte de los presos incluye individuos vinculados a protestas recientes y a casos de corrupción. El indulto también plantea interrogantes sobre la capacidad del sistema judicial para gestionar la liberación masiva y garantizar la reintegración social de los liberados. Mientras tanto, organizaciones de derechos humanos esperan detalles para evaluar si el proceso respetará los estándares internacionales de justicia. El anuncio llega en un momento de tensión económica y social, reforzando la necesidad de medidas que alivien presiones internas sin comprometer el orden público. Aún no hay un cronograma definido para la implementación total del indulto, y el gobierno promete actualizar a la población tan pronto como haya nuevos avances."
+    },
+    "en": {
+      "titulo": "Venezuela grants its biggest ever pardon",
+      "lead": "The Venezuelan government announced the most extensive pardon ever granted, promising to free dozens of inmates, though it has not yet released the full list or clarified the missing criteria.",
+      "corpo": "An as‑yet unrevealed number of detainees will be covered by the pardon the Venezuelan government described as the largest in the nation’s history. The measure was announced in an official statement that highlighted the aim of easing prison overcrowding and addressing requests for sentence reviews. So far, authorities have not disclosed who exactly will benefit nor which procedural steps remain to be completed for the releases to take effect. Analysts note that the initiative could have political repercussions, as some of those incarcerated are linked to recent protests and corruption cases. The pardon also raises questions about the judicial system’s capacity to manage a mass release and ensure the social reintegration of freed individuals. Meanwhile, human‑rights groups await details to assess whether the process will meet international justice standards. The announcement comes amid economic and social tension, underscoring the need for measures that ease internal pressures without compromising public order. No definitive timetable has been set for the full implementation of the pardon, and the government promises to update the public as new developments arise."
+    }
+  },
+  "atualizacao_de": null
+}
