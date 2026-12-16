@@ -1,5 +1,63 @@
 [
   {
+    "id": "47f5c38b-a2f4-4a33-9887-0f6028f163f3",
+    "titulo": "Argentina registra recessão técnica com PIB caindo 1,6%",
+    "lead": "A queda de 1,6% no Produto Interno Bruto no terceiro trimestre colocou a Argentina em recessão técnica, sinalizando piora econômica que afeta salários, investimentos e a confiança dos mercados regionais.",
+    "categoria": "Economia",
+    "pais": "Argentina",
+    "publicado_em": "2026-12-16T22:54:10.015116+00:00",
+    "fontes": [
+      "GDELT"
+    ],
+    "url_fonte_original": "https://www.ultimahora.com/argentina-entra-en-recesion-tecnica-con-caida-del-pib-del-1-6-en-el-tercer-trimestre",
+    "imagem": {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/11/BancoCentral023.jpg/1280px-BancoCentral023.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "fonte": "Wikimedia Commons",
+      "licenca": "Public domain",
+      "licenca_url": "",
+      "nivel_licenca": "sem_restricoes",
+      "tipo_busca": "entidade",
+      "autor": "Claudio Elias",
+      "url_pagina": "https://commons.wikimedia.org/wiki/File:BancoCentral023.jpg",
+      "entidade": "Banco Central da República Argentina",
+      "verificada_em": "2026-12-16",
+      "photographer": "Claudio Elias",
+      "photographer_url": "https://commons.wikimedia.org/wiki/File:BancoCentral023.jpg",
+      "pexels_url": "https://commons.wikimedia.org/wiki/File:BancoCentral023.jpg",
+      "fonte_nome": "Wikimedia Commons",
+      "fonte_url": "https://commons.wikimedia.org/wiki/File:BancoCentral023.jpg"
+    },
+    "imagem_busca": {
+      "entidades": [
+        "Banco Central da República Argentina",
+        "Ministério da Economia da Argentina"
+      ],
+      "lugares": [
+        "Casa Rosada, Buenos Aires",
+        "Buenos Aires"
+      ],
+      "palavras_chave": [
+        "Argentina GDP decline 2023",
+        "Argentina economic recession",
+        "Argentina finance ministry"
+      ]
+    },
+    "imagem_tentativas": 0,
+    "imagem_ultima_tentativa_em": null,
+    "selo_ia": "Conteúdo redigido com auxílio de inteligência artificial, a partir de fontes verificadas",
+    "traducoes": {
+      "es": {
+        "titulo": "Argentina registra recesión técnica con PIB 1,6%",
+        "lead": "La caída del 1,6% del Producto Interno Bruto en el tercer trimestre sumió a Argentina en recesión técnica, señalando una peoría económica que afecta salarios, inversiones y la confianza de los mercados regionales."
+      },
+      "en": {
+        "titulo": "Argentina records technical recession as GDP falls 1.6%",
+        "lead": "A 1.6% drop in Gross Domestic Product in the third quarter pushed Argentina into a technical recession, signaling an economic downturn that affects wages, investments and regional market confidence."
+      }
+    },
+    "atualizacao_de": null
+  },
+  {
     "id": "d5feae4d-cf41-4d57-b27a-5b047114dab6",
     "titulo": "Venezuela concede maior indulto da história",
     "lead": "O governo venezuelano anunciou o indulto mais amplo já concedido, prometendo libertar dezenas de presos, embora ainda não tenha divulgado a lista completa nem os critérios que faltam esclarecer.",
