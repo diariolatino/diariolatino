@@ -1,5 +1,51 @@
 [
   {
+    "id": "40bad836-3790-42e7-891a-1682011a7246",
+    "titulo": "El Salvador admite encarcerar dezenas de mil sem provas",
+    "lead": "Em declaração ao governo dos Estados Unidos, autoridades salvadorenhas confirmaram que, no âmbito da chamada 'guerra antipandillas', dezenas de milhares de pessoas foram mantidas presos sem evidências concretas, gerando críticas internacionais.",
+    "categoria": "Política",
+    "pais": "El Salvador",
+    "publicado_em": "2026-12-17T09:03:41.186559+00:00",
+    "fontes": [
+      "GDELT"
+    ],
+    "url_fonte_original": "https://www.contextotucuman.com/nota/431485/guerra-antipandillas-revelan-que-el-salvador-admitio-ante-eeuu-que-encarcelo-a-decenas-de-miles-de-personas-sin-pruebas.html",
+    "imagem": {
+      "url": "https://images.pexels.com/photos/36692240/pexels-photo-36692240.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
+      "photographer": "Diego Lopez",
+      "photographer_url": "https://www.pexels.com/@disalomo",
+      "fonte_nome": "Pexels",
+      "fonte_url": "https://www.pexels.com/photo/aerial-view-of-zacatecoluca-el-salvador-at-sunset-36692240/"
+    },
+    "imagem_busca": {
+      "entidades": [
+        "Presidente Nayib Bukele",
+        "Polícia Nacional Civil de El Salvador",
+        "Presidência da República de El Salvador"
+      ],
+      "lugares": [],
+      "palavras_chave": [
+        "El Salvador prison crackdown",
+        "El Salvador President Nayib Bukele",
+        "El Salvador police detention"
+      ]
+    },
+    "imagem_tentativas": 0,
+    "imagem_ultima_tentativa_em": null,
+    "selo_ia": "Conteúdo redigido com auxílio de inteligência artificial, a partir de fontes verificadas",
+    "traducoes": {
+      "es": {
+        "titulo": "El Salvador admite encarcelar decenas de mil sin pruebas",
+        "lead": "En una declaración al gobierno de Estados Unidos, autoridades salvadoreñas confirmaron que, dentro de la llamada 'guerra antipandillas', decenas de miles de personas fueron detenidas sin pruebas concretas, generando críticas internacionales."
+      },
+      "en": {
+        "titulo": "El Salvador admits imprisoning tens of thousands without evidence",
+        "lead": "In a statement to the United States, Salvadoran officials confirmed that, under the so‑called ‘anti‑pandillas’ war, tens of thousands were detained without concrete proof, sparking international criticism."
+      }
+    },
+    "atualizacao_de": null
+  },
+  {
     "id": "1d09db0d-a257-4485-ada8-696f8d02d69c",
     "titulo": "Lula recusa assinar documento final da cúpula do G20",
     "lead": "Durante a cúpula do G20, o presidente brasileiro Luiz Inácio Lula da Silva se recusou a assinar o comunicado final, gerando dúvidas sobre a coesão das decisões multilaterais e seu impacto na América Latina.",
