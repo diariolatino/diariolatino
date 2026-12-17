@@ -1,5 +1,66 @@
 [
   {
+    "id": "a4556d56-f42c-4dad-b5c1-cafd3a30fa42",
+    "titulo": "EUA e Colômbia eliminam tarifas mútuas em novo acordo",
+    "lead": "Os dois países anunciaram a assinatura de um acordo comercial que elimina impostos de importação recíprocos, prometendo impulsionar exportações e reduzir preços para consumidores latino-americanos.",
+    "categoria": "Economia",
+    "pais": "Colômbia",
+    "publicado_em": "2026-12-17T15:42:39.280626+00:00",
+    "fontes": [
+      "GDELT"
+    ],
+    "url_fonte_original": "https://es.euronews.com/2026/12/17/eeuu-colombia-acuerdo-comercial-elimina-aranceles",
+    "imagem": {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4b/Aerial_view_of_White_House_and_downtown%2C_Washington%2C_D.C_LCCN2010630891.jpg/1280px-Aerial_view_of_White_House_and_downtown%2C_Washington%2C_D.C_LCCN2010630891.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "fonte": "Wikimedia Commons",
+      "licenca": "Public domain",
+      "licenca_url": "",
+      "nivel_licenca": "sem_restricoes",
+      "tipo_busca": "lugar",
+      "autor": "Carol M. Highsmith",
+      "url_pagina": "https://commons.wikimedia.org/wiki/File:Aerial_view_of_White_House_and_downtown,_Washington,_D.C_LCCN2010630891.jpg",
+      "entidade": "Washington D.C.",
+      "verificada_em": "2026-12-17",
+      "photographer": "Carol M. Highsmith",
+      "photographer_url": "https://commons.wikimedia.org/wiki/File:Aerial_view_of_White_House_and_downtown,_Washington,_D.C_LCCN2010630891.jpg",
+      "pexels_url": "https://commons.wikimedia.org/wiki/File:Aerial_view_of_White_House_and_downtown,_Washington,_D.C_LCCN2010630891.jpg",
+      "fonte_nome": "Wikimedia Commons",
+      "fonte_url": "https://commons.wikimedia.org/wiki/File:Aerial_view_of_White_House_and_downtown,_Washington,_D.C_LCCN2010630891.jpg"
+    },
+    "imagem_busca": {
+      "entidades": [
+        "Presidente dos Estados Unidos",
+        "Presidente da Colômbia",
+        "Secretaria de Comércio dos EUA",
+        "Casa Branca"
+      ],
+      "lugares": [
+        "Washington D.C.",
+        "Departamento de Comércio dos EUA",
+        "Bogotá"
+      ],
+      "palavras_chave": [
+        "United States Colombia trade agreement signing",
+        "Colombia export market",
+        "US trade officials"
+      ]
+    },
+    "imagem_tentativas": 0,
+    "imagem_ultima_tentativa_em": null,
+    "selo_ia": "Conteúdo redigido com auxílio de inteligência artificial, a partir de fontes verificadas",
+    "traducoes": {
+      "es": {
+        "titulo": "EE. UU. y Colombia eliminan aranceles mutuos en nuevo acuerdo",
+        "lead": "Los dos países anunciaron la firma de un acuerdo comercial que suprime los impuestos de importación recíprocos, prometiendo impulsar exportaciones y reducir precios para consumidores latinoamericanos."
+      },
+      "en": {
+        "titulo": "US and Colombia Remove Mutual Tariffs in New Deal",
+        "lead": "Both countries announced a trade pact that lifts reciprocal import duties, promising to boost exports and lower prices for Latin American consumers."
+      }
+    },
+    "atualizacao_de": null
+  },
+  {
     "id": "40bad836-3790-42e7-891a-1682011a7246",
     "titulo": "El Salvador admite encarcerar dezenas de mil sem provas",
     "lead": "Em declaração ao governo dos Estados Unidos, autoridades salvadorenhas confirmaram que, no âmbito da chamada 'guerra antipandillas', dezenas de milhares de pessoas foram mantidas presos sem evidências concretas, gerando críticas internacionais.",
