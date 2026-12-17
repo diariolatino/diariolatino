@@ -1,5 +1,51 @@
 [
   {
+    "id": "219d5191-dea1-48af-9062-aa4ac43ce5d7",
+    "titulo": "BC corta projeção de crescimento do PIB 2027 para 0,7%",
+    "lead": "O Banco Central reduziu pela metade a expectativa de expansão da economia brasileira em 2027, de 1,4% para 0,7%, refletindo a desaceleração observada no segundo semestre de 2026.",
+    "categoria": "Economia",
+    "pais": "Brasil",
+    "publicado_em": "2026-12-17T20:09:21.689961+00:00",
+    "fontes": [
+      "Agência Brasil"
+    ],
+    "url_fonte_original": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/bc-reduz-de-14-para-07-previsao-de-crescimento-do-pib-em-2027",
+    "imagem": {
+      "url": "https://images.pexels.com/photos/37201878/pexels-photo-37201878.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
+      "photographer": "Matheus Natan",
+      "photographer_url": "https://www.pexels.com/@matheusnatan",
+      "fonte_nome": "Pexels",
+      "fonte_url": "https://www.pexels.com/photo/banco-de-brasilia-building-against-clear-blue-sky-37201878/"
+    },
+    "imagem_busca": {
+      "entidades": [
+        "Banco Central do Brasil",
+        "Prédio do Banco Central em Brasília",
+        "Sala de reuniões do Copom"
+      ],
+      "lugares": [],
+      "palavras_chave": [
+        "Banco Central do Brasil building",
+        "Brazil central bank meeting",
+        "Selic interest rate conference room"
+      ]
+    },
+    "imagem_tentativas": 0,
+    "imagem_ultima_tentativa_em": null,
+    "selo_ia": "Conteúdo redigido com auxílio de inteligência artificial, a partir de fontes verificadas",
+    "traducoes": {
+      "es": {
+        "titulo": "BC recorta proyección de crecimiento del PIB 2027 a 0,7%",
+        "lead": "El Banco Central redujo a la mitad la expectativa de expansión de la economía brasileña en 2027, de 1,4% a 0,7%, reflejando la desaceleración observada en el segundo semestre de 2026."
+      },
+      "en": {
+        "titulo": "Brazil central bank cuts 2027 GDP growth forecast to 0.7%",
+        "lead": "The Central Bank halved its outlook for Brazil’s economy in 2027, lowering growth expectations from 1.4% to 0.7% as activity slowed in the second half of 2026."
+      }
+    },
+    "atualizacao_de": null
+  },
+  {
     "id": "a4556d56-f42c-4dad-b5c1-cafd3a30fa42",
     "titulo": "EUA e Colômbia eliminam tarifas mútuas em novo acordo",
     "lead": "Os dois países anunciaram a assinatura de um acordo comercial que elimina impostos de importação recíprocos, prometendo impulsionar exportações e reduzir preços para consumidores latino-americanos.",
