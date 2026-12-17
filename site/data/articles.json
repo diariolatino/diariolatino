@@ -1,5 +1,51 @@
 [
   {
+    "id": "8513114b-6700-4d01-b1fd-36546341cab0",
+    "titulo": "Indústria automotiva mexicana teme prejuízos com novos tarifas da UE",
+    "lead": "A indústria automotiva do México alerta que os recentes aranceles da União Europeia podem reduzir suas exportações, ameaçando empregos e investimentos no setor e comprometer a competitividade global.",
+    "categoria": "Economia",
+    "pais": "México",
+    "publicado_em": "2026-12-17T23:47:53.975446+00:00",
+    "fontes": [
+      "GDELT"
+    ],
+    "url_fonte_original": "https://www.elpuntocritico.com/nacionales/163-noticias-de-mexico-en-resumen/225797-advierte-industria-automotriz-mexicana-riesgo-por-nuevos-aranceles-de-eu",
+    "imagem": {
+      "url": "https://images.pexels.com/photos/19233057/pexels-photo-19233057.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
+      "photographer": "Hyundai Motor Group",
+      "photographer_url": "https://www.pexels.com/@hyundaimotorgroup",
+      "fonte_nome": "Pexels",
+      "fonte_url": "https://www.pexels.com/photo/assembling-machines-in-factory-19233057/"
+    },
+    "imagem_busca": {
+      "entidades": [
+        "Fábrica da General Motors em Silao",
+        "Associação Mexicana da Indústria Automotiva (AMIA)",
+        "Porto de Veracruz"
+      ],
+      "lugares": [],
+      "palavras_chave": [
+        "Mexico automotive factory EU tariffs",
+        "Mexican car export port",
+        "Mexico automotive industry workers"
+      ]
+    },
+    "imagem_tentativas": 0,
+    "imagem_ultima_tentativa_em": null,
+    "selo_ia": "Conteúdo redigido com auxílio de inteligência artificial, a partir de fontes verificadas",
+    "traducoes": {
+      "es": {
+        "titulo": "Industria automotriz mexicana teme pérdidas con nuevas tarifas de la UE",
+        "lead": "La industria automotriz de México advierte que los recientes aranceles de la Unión Europea pueden reducir sus exportaciones, amenazando empleos e inversiones en el sector y comprometiendo la competitividad global."
+      },
+      "en": {
+        "titulo": "Mexican auto industry warns of losses from new EU tariffs",
+        "lead": "Mexico's automotive industry warns that recent EU tariffs could cut its exports, jeopardizing jobs and investment in the sector and undermining global competitiveness."
+      }
+    },
+    "atualizacao_de": null
+  },
+  {
     "id": "219d5191-dea1-48af-9062-aa4ac43ce5d7",
     "titulo": "BC corta projeção de crescimento do PIB 2027 para 0,7%",
     "lead": "O Banco Central reduziu pela metade a expectativa de expansão da economia brasileira em 2027, de 1,4% para 0,7%, refletindo a desaceleração observada no segundo semestre de 2026.",
