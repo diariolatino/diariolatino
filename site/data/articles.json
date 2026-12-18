@@ -1,5 +1,65 @@
 [
   {
+    "id": "555644cb-88c1-4369-9f7d-e9a0db78a55e",
+    "titulo": "Déficit externo do Brasil soma US$ 4,4 bi em novembro",
+    "lead": "Malha cambial aperta: apesar do superávit comercial recorde, o Brasil fechou novembro com rombo externo de US$ 4,4 bilhões, pressionado por lucros remessados ao exterior.",
+    "categoria": "Economia",
+    "pais": "Brasil",
+    "publicado_em": "2026-12-18T23:50:43.176903+00:00",
+    "fontes": [
+      "Agência Brasil"
+    ],
+    "url_fonte_original": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/contas-externas-tem-deficit-de-us-44-bilhoes-em-novembro",
+    "imagem": {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/15/4Banco-Central-do-Brasil-1966.png/1280px-4Banco-Central-do-Brasil-1966.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "fonte": "Wikimedia Commons",
+      "licenca": "Public domain",
+      "licenca_url": "",
+      "nivel_licenca": "sem_restricoes",
+      "tipo_busca": "entidade",
+      "autor": "Governo do Brasil/Banco Central do Brasil/Museu de Valores do Banco Central do Brasil",
+      "url_pagina": "https://commons.wikimedia.org/wiki/File:4Banco-Central-do-Brasil-1966.png",
+      "entidade": "Banco Central do Brasil",
+      "verificada_em": "2026-12-18",
+      "photographer": "Governo do Brasil/Banco Central do Brasil/Museu de Valores do Banco Central do Brasil",
+      "photographer_url": "https://commons.wikimedia.org/wiki/File:4Banco-Central-do-Brasil-1966.png",
+      "pexels_url": "https://commons.wikimedia.org/wiki/File:4Banco-Central-do-Brasil-1966.png",
+      "fonte_nome": "Wikimedia Commons",
+      "fonte_url": "https://commons.wikimedia.org/wiki/File:4Banco-Central-do-Brasil-1966.png"
+    },
+    "imagem_busca": {
+      "entidades": [
+        "Banco Central do Brasil",
+        "Governo Federal do Brasil",
+        "Mercado Financeiro Brasileiro"
+      ],
+      "lugares": [
+        "Prédio do Banco Central do Brasil",
+        "Brasília",
+        "Brasil"
+      ],
+      "palavras_chave": [
+        "Brazil central bank building exterior view",
+        "Brazilian real currency exchange rate chart",
+        "International trade shipping port Brazil"
+      ]
+    },
+    "imagem_tentativas": 0,
+    "imagem_ultima_tentativa_em": null,
+    "selo_ia": "Conteúdo redigido com auxílio de inteligência artificial, a partir de fontes verificadas",
+    "traducoes": {
+      "es": {
+        "titulo": "Déficit externo de Brasil suma US$ 4,4 bi en noviembre",
+        "lead": "La presión cambiaria aprieta: pese al superávit comercial récord, Brasil cerró noviembre con un déficit externo de US$ 4,4 mil millones, presionado por las ganancias enviadas al exterior."
+      },
+      "en": {
+        "titulo": "Brazil external deficit hits $4.4B in November",
+        "lead": "Currency pressure tightens: despite a record trade surplus, Brazil closed November with a $4.4B external deficit, squeezed by profits remitted abroad."
+      }
+    },
+    "atualizacao_de": null
+  },
+  {
     "id": "923b5f90-a149-457a-935d-99ba34857914",
     "titulo": "Receita Federal bate recorde histórico de R$ 253,9 bi",
     "lead": "A arrecadação federal de novembro atingiu R$ 253,9 bilhões, o maior valor já registrado para o mês desde 1995, impulsionada por petróleo e lucros corporativos.",
