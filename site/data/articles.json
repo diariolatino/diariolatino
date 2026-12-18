@@ -1,5 +1,65 @@
 [
   {
+    "id": "f4f8d79c-f9f9-4577-8dfe-9336818fda4b",
+    "titulo": "Congresso derruba 18 vetos e garante reajuste a servidores",
+    "lead": "Parlamentares reverteram decisões do Executivo, restabelecendo aumentos salariais escalonados para o Judiciário e MPU, além de flexibilizar regras para o primeiro emprego de jovens.",
+    "categoria": "Política",
+    "pais": "Brasil",
+    "publicado_em": "2026-12-18T03:00:06.542145+00:00",
+    "fontes": [
+      "Agência Brasil"
+    ],
+    "url_fonte_original": "https://agenciabrasil.ebc.com.br/politica/noticia/2026-12/congresso-derruba-18-vetos-e-restabelece-reajustes-de-servidores",
+    "imagem": {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ed/Metro_do_Distrito_Federal_%28Brasilia%29_-_Projeto_%281989%29.jpg/1280px-Metro_do_Distrito_Federal_%28Brasilia%29_-_Projeto_%281989%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "fonte": "Wikimedia Commons",
+      "licenca": "Public domain",
+      "licenca_url": "",
+      "nivel_licenca": "sem_restricoes",
+      "tipo_busca": "lugar",
+      "autor": "Governo do Distrito Federal/Instituto Mauá de Tecnologia",
+      "url_pagina": "https://commons.wikimedia.org/wiki/File:Metro_do_Distrito_Federal_(Brasilia)_-_Projeto_(1989).jpg",
+      "entidade": "Distrito Federal",
+      "verificada_em": "2026-12-18",
+      "photographer": "Governo do Distrito Federal/Instituto Mauá de Tecnologia",
+      "photographer_url": "https://commons.wikimedia.org/wiki/File:Metro_do_Distrito_Federal_(Brasilia)_-_Projeto_(1989).jpg",
+      "pexels_url": "https://commons.wikimedia.org/wiki/File:Metro_do_Distrito_Federal_(Brasilia)_-_Projeto_(1989).jpg",
+      "fonte_nome": "Wikimedia Commons",
+      "fonte_url": "https://commons.wikimedia.org/wiki/File:Metro_do_Distrito_Federal_(Brasilia)_-_Projeto_(1989).jpg"
+    },
+    "imagem_busca": {
+      "entidades": [
+        "Congresso Nacional do Brasil",
+        "Brasília",
+        "Ministério do Planejamento e Orçamento"
+      ],
+      "lugares": [
+        "Plenário do Congresso Nacional",
+        "Brasília",
+        "Distrito Federal"
+      ],
+      "palavras_chave": [
+        "Brazil National Congress building Brasília exterior",
+        "Brazilian parliamentarians voting in plenary session",
+        "Legislative building Latin America"
+      ]
+    },
+    "imagem_tentativas": 0,
+    "imagem_ultima_tentativa_em": null,
+    "selo_ia": "Conteúdo redigido com auxílio de inteligência artificial, a partir de fontes verificadas",
+    "traducoes": {
+      "es": {
+        "titulo": "Congreso derriba 18 vetos y asegura aumentos a empleados",
+        "lead": "Los parlamentarios revirtieron decisiones del Ejecutivo, restableciendo aumentos salariales escalonados para el Judicial y el MPU, además de flexibilizar reglas para el primer empleo juvenil."
+      },
+      "en": {
+        "titulo": "Congress overturns 18 vetoes, secures staff raises",
+        "lead": "Lawmakers reversed Executive decisions, restoring staggered salary increases for the Judiciary and Public Prosecutor's Office, while easing rules for youth's first job."
+      }
+    },
+    "atualizacao_de": "2fca01cc-d256-4ce5-ab2f-2c52bb5f4652"
+  },
+  {
     "id": "8513114b-6700-4d01-b1fd-36546341cab0",
     "titulo": "Indústria automotiva mexicana teme prejuízos com novos tarifas da UE",
     "lead": "A indústria automotiva do México alerta que os recentes aranceles da União Europeia podem reduzir suas exportações, ameaçando empregos e investimentos no setor e comprometer a competitividade global.",
