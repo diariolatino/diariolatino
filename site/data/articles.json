@@ -1,5 +1,64 @@
 [
   {
+    "id": "923b5f90-a149-457a-935d-99ba34857914",
+    "titulo": "Receita Federal bate recorde histórico de R$ 253,9 bi",
+    "lead": "A arrecadação federal de novembro atingiu R$ 253,9 bilhões, o maior valor já registrado para o mês desde 1995, impulsionada por petróleo e lucros corporativos.",
+    "categoria": "Economia",
+    "pais": "Brasil",
+    "publicado_em": "2026-12-18T15:33:48.772948+00:00",
+    "fontes": [
+      "Agência Brasil"
+    ],
+    "url_fonte_original": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/arrecadacao-federal-bate-recorde-de-r-2539-bilhoes-em-novembro",
+    "imagem": {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/be/Obras_de_constru%C3%A7%C3%A3o_de_Bras%C3%ADlia_-_Pal%C3%A1cio_da_Alvorada_%281%29.jpg/1280px-Obras_de_constru%C3%A7%C3%A3o_de_Bras%C3%ADlia_-_Pal%C3%A1cio_da_Alvorada_%281%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "fonte": "Wikimedia Commons",
+      "licenca": "Public domain",
+      "licenca_url": "",
+      "nivel_licenca": "sem_restricoes",
+      "tipo_busca": "lugar",
+      "autor": "Wikimedia Commons",
+      "url_pagina": "https://commons.wikimedia.org/wiki/File:Obras_de_constru%C3%A7%C3%A3o_de_Bras%C3%ADlia_-_Pal%C3%A1cio_da_Alvorada_(1).jpg",
+      "entidade": "Brasília",
+      "verificada_em": "2026-12-18",
+      "photographer": "Wikimedia Commons",
+      "photographer_url": "https://commons.wikimedia.org/wiki/File:Obras_de_constru%C3%A7%C3%A3o_de_Bras%C3%ADlia_-_Pal%C3%A1cio_da_Alvorada_(1).jpg",
+      "pexels_url": "https://commons.wikimedia.org/wiki/File:Obras_de_constru%C3%A7%C3%A3o_de_Bras%C3%ADlia_-_Pal%C3%A1cio_da_Alvorada_(1).jpg",
+      "fonte_nome": "Wikimedia Commons",
+      "fonte_url": "https://commons.wikimedia.org/wiki/File:Obras_de_constru%C3%A7%C3%A3o_de_Bras%C3%ADlia_-_Pal%C3%A1cio_da_Alvorada_(1).jpg"
+    },
+    "imagem_busca": {
+      "entidades": [
+        "Receita Federal do Brasil",
+        "Ministério da Fazenda",
+        "Governo Federal do Brasil"
+      ],
+      "lugares": [
+        "Brasília",
+        "Edifício Sede da Receita Federal"
+      ],
+      "palavras_chave": [
+        "Brazil Federal Revenue Service building exterior",
+        "Brazilian government economic data press conference",
+        "Brazil economy financial charts and documents"
+      ]
+    },
+    "imagem_tentativas": 0,
+    "imagem_ultima_tentativa_em": null,
+    "selo_ia": "Conteúdo redigido com auxílio de inteligência artificial, a partir de fontes verificadas",
+    "traducoes": {
+      "es": {
+        "titulo": "Recaudación federal marca récord de 253,9 mil millones",
+        "lead": "La recaudación federal de noviembre alcanzó 253,9 mil millones de reales, el monto más alto para el mes desde 1995, impulsada por el petróleo y las ganancias corporativas."
+      },
+      "en": {
+        "titulo": "Federal revenue sets record at 253.9 billion reais",
+        "lead": "November federal revenue hit 253.9 billion reais, the highest amount for the month since 1995, driven by oil and corporate profits."
+      }
+    },
+    "atualizacao_de": "263989cb-c632-4fdb-afa7-1ef8dafc9bf6"
+  },
+  {
     "id": "75eafae4-4b4c-418f-b5ce-43efed935e00",
     "titulo": "Congresso aprova orçamento de R$ 7,5 trilhões para 2027",
     "lead": "Aprovado em sessão conjunta, o texto fixa salário mínimo em R$ 1.743 e destina R$ 57,4 bilhões a emendas, equilibrando ajuste fiscal e compromissos sociais.",
