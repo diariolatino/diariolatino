@@ -1,5 +1,64 @@
 [
   {
+    "id": "75eafae4-4b4c-418f-b5ce-43efed935e00",
+    "titulo": "Congresso aprova orçamento de R$ 7,5 trilhões para 2027",
+    "lead": "Aprovado em sessão conjunta, o texto fixa salário mínimo em R$ 1.743 e destina R$ 57,4 bilhões a emendas, equilibrando ajuste fiscal e compromissos sociais.",
+    "categoria": "Economia",
+    "pais": "Brasil",
+    "publicado_em": "2026-12-18T09:01:47.635340+00:00",
+    "fontes": [
+      "Agência Brasil"
+    ],
+    "url_fonte_original": "https://agenciabrasil.ebc.com.br/politica/noticia/2026-12/congresso-aprova-orcamento-para-2027-com-despesas-de-r-75-trilhoes",
+    "imagem": {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/69/Congresso_Nacional_Bras%C3%ADlia.jpg/1280px-Congresso_Nacional_Bras%C3%ADlia.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "fonte": "Wikimedia Commons",
+      "licenca": "Public domain",
+      "licenca_url": "",
+      "nivel_licenca": "sem_restricoes",
+      "tipo_busca": "entidade",
+      "autor": "Fbaraglia",
+      "url_pagina": "https://commons.wikimedia.org/wiki/File:Congresso_Nacional_Bras%C3%ADlia.jpg",
+      "entidade": "Congresso Nacional do Brasil",
+      "verificada_em": "2026-12-18",
+      "photographer": "Fbaraglia",
+      "photographer_url": "https://commons.wikimedia.org/wiki/File:Congresso_Nacional_Bras%C3%ADlia.jpg",
+      "pexels_url": "https://commons.wikimedia.org/wiki/File:Congresso_Nacional_Bras%C3%ADlia.jpg",
+      "fonte_nome": "Wikimedia Commons",
+      "fonte_url": "https://commons.wikimedia.org/wiki/File:Congresso_Nacional_Bras%C3%ADlia.jpg"
+    },
+    "imagem_busca": {
+      "entidades": [
+        "Senador Eduardo Braga",
+        "Constituição Federal do Brasil",
+        "Congresso Nacional do Brasil"
+      ],
+      "lugares": [
+        "Palácio do Congresso Nacional",
+        "Brasília"
+      ],
+      "palavras_chave": [
+        "Brazil National Congress building Brasília",
+        "Brazilian parliament session voting",
+        "Government building facade Brasília"
+      ]
+    },
+    "imagem_tentativas": 0,
+    "imagem_ultima_tentativa_em": null,
+    "selo_ia": "Conteúdo redigido com auxílio de inteligência artificial, a partir de fontes verificadas",
+    "traducoes": {
+      "es": {
+        "titulo": "Congreso aprueba presupuesto de 7,5 billones para 2027",
+        "lead": "Aprobado en sesión conjunta, el texto fija el salario mínimo en 1.743 reales y destina 57,4 mil millones a enmiendas, equilibrando ajuste fiscal y metas sociales."
+      },
+      "en": {
+        "titulo": "Congress approves 7.5 trillion budget for 2027",
+        "lead": "Approved in a joint session, the bill sets the minimum wage at 1,743 reais and allocates 57.4 billion to amendments, balancing fiscal adjustment and social goals."
+      }
+    },
+    "atualizacao_de": "7fc5958f-6a4c-4b55-bbf3-44e9b5e9817e"
+  },
+  {
     "id": "f4f8d79c-f9f9-4577-8dfe-9336818fda4b",
     "titulo": "Congresso derruba 18 vetos e garante reajuste a servidores",
     "lead": "Parlamentares reverteram decisões do Executivo, restabelecendo aumentos salariais escalonados para o Judiciário e MPU, além de flexibilizar regras para o primeiro emprego de jovens.",
