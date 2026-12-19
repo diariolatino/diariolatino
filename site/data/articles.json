@@ -1,5 +1,52 @@
 [
   {
+    "id": "66b10368-5f73-402f-8411-4856a8aac8fb",
+    "titulo": "Brasil se torna 30º membro da Carta de Dados Abertos",
+    "lead": "Com a assinatura da Carta Internacional de Dados Abertos, o Brasil consolida seu compromisso com a transparência, tornando-se o 30º país a aderir ao pacto que busca ampliar o acesso e a reutilização de dados públicos.",
+    "categoria": "Política",
+    "pais": "Brasil",
+    "publicado_em": "2026-12-19T21:52:23.412359+00:00",
+    "fontes": [
+      "Agência Brasil"
+    ],
+    "url_fonte_original": "https://agenciabrasil.ebc.com.br/geral/noticia/2026-12/brasil-adere-carta-internacional-de-dados-abertos",
+    "imagem": {
+      "url": "https://images.pexels.com/photos/36953264/pexels-photo-36953264.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
+      "photographer": "Jonathan Borba",
+      "photographer_url": "https://www.pexels.com/@jonathanborba",
+      "fonte_nome": "Pexels",
+      "fonte_url": "https://www.pexels.com/photo/christ-the-redeemer-overlooking-rio-de-janeiro-skyline-36953264/"
+    },
+    "imagem_busca": {
+      "entidades": [
+        "Controladoria-Geral da União",
+        "Secretaria Nacional de Transparência e Acesso à Informação",
+        "Governo Federal do Brasil"
+      ],
+      "lugares": [],
+      "palavras_chave": [
+        "Brasil",
+        "Carta Internacional de Dados Abertos",
+        "Transparência",
+        "Dados Abertos"
+      ]
+    },
+    "imagem_tentativas": 0,
+    "imagem_ultima_tentativa_em": null,
+    "selo_ia": "Conteúdo redigido com auxílio de inteligência artificial, a partir de fontes verificadas",
+    "traducoes": {
+      "es": {
+        "titulo": "Brasil se convierte en 30.º miembro de la Carta de Datos Abiertos",
+        "lead": "Con la firma de la Carta Internacional de Datos Abiertos, Brasil consolida su compromiso con la transparencia, convirtiéndose en el 30.º país en unirse al pacto que busca ampliar el acceso y la reutilización de datos públicos"
+      },
+      "en": {
+        "titulo": "Brazil Joins International Open Data Charter as 30th Member",
+        "lead": "By signing the International Open Data Charter, Brazil strengthens its transparency agenda, becoming the 30th country to join the pact aimed at expanding access to and reuse of public data"
+      }
+    },
+    "atualizacao_de": null
+  },
+  {
     "id": "ef1e936c-cfcf-4d02-993a-c696b00459d2",
     "titulo": "Finep premia anti‑drone da Embraer",
     "lead": "Embraer vence prêmio Finep com sistema portátil de monitoramento anti‑drone, reforçando a defesa nacional e a parceria entre setor privado e fomento público.",
