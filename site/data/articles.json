@@ -1,5 +1,61 @@
 [
   {
+    "id": "a9024e9d-2858-4219-93ca-41d114eff704",
+    "titulo": "Lula alerta: desregulamentação do G20 traz catástrofe",
+    "lead": "Em discurso na sessão plenária do G20 em Miami, o presidente brasileiro Lula advertiu que a proposta de desregulamentação defendida pelos EUA pode reduzir até 7% do PIB global até 2050, afetando sobretudo o Sul Global.",
+    "categoria": "Política",
+    "pais": "Brasil",
+    "publicado_em": "2026-12-19T08:48:05.032215+00:00",
+    "fontes": [
+      "Agência Brasil"
+    ],
+    "url_fonte_original": "https://agenciabrasil.ebc.com.br/internacional/noticia/2026-12/lula-no-g20-apostar-na-desregulamentacao-e-receita-para-catastrofe",
+    "imagem": {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bc/Doral_Golf_Championship_160303-F-XB980-0013.jpg/1280px-Doral_Golf_Championship_160303-F-XB980-0013.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "fonte": "Wikimedia Commons",
+      "licenca": "Public domain",
+      "licenca_url": "",
+      "nivel_licenca": "sem_restricoes",
+      "tipo_busca": "entidade",
+      "autor": "Raymond Sarracino",
+      "url_pagina": "https://commons.wikimedia.org/wiki/File:Doral_Golf_Championship_160303-F-XB980-0013.jpg",
+      "entidade": "Trump National Doral",
+      "verificada_em": "2026-12-19",
+      "photographer": "Raymond Sarracino",
+      "photographer_url": "https://commons.wikimedia.org/wiki/File:Doral_Golf_Championship_160303-F-XB980-0013.jpg",
+      "pexels_url": "https://commons.wikimedia.org/wiki/File:Doral_Golf_Championship_160303-F-XB980-0013.jpg",
+      "fonte_nome": "Wikimedia Commons",
+      "fonte_url": "https://commons.wikimedia.org/wiki/File:Doral_Golf_Championship_160303-F-XB980-0013.jpg"
+    },
+    "imagem_busca": {
+      "entidades": [
+        "Luiz Inácio Lula da Silva",
+        "Trump National Doral",
+        "G20 summit"
+      ],
+      "lugares": [],
+      "palavras_chave": [
+        "Lula G20 Miami 2026",
+        "G20 summit Miami",
+        "international summit leaders"
+      ]
+    },
+    "imagem_tentativas": 0,
+    "imagem_ultima_tentativa_em": null,
+    "selo_ia": "Conteúdo redigido com auxílio de inteligência artificial, a partir de fontes verificadas",
+    "traducoes": {
+      "es": {
+        "titulo": "Lula advierte: desregulación del G20 trae catástrofe",
+        "lead": "En discurso en la sesión plenaria del G20 en Miami, el presidente brasileño Lula advirtió que la propuesta de desregulación defendida por EE. UU. podría reducir hasta un 7 % del PIB global para 2050, afectando sobre todo al Sur Global."
+      },
+      "en": {
+        "titulo": "Lula warns: G20 deregulation spells disaster",
+        "lead": "In a speech at the G20 plenary session in Miami, Brazil's President Lula warned that the deregulation push championed by the United States could shave up to 7% off global GDP by 2050, hitting the Global South hardest."
+      }
+    },
+    "atualizacao_de": null
+  },
+  {
     "id": "555644cb-88c1-4369-9f7d-e9a0db78a55e",
     "titulo": "Déficit externo do Brasil soma US$ 4,4 bi em novembro",
     "lead": "Malha cambial aperta: apesar do superávit comercial recorde, o Brasil fechou novembro com rombo externo de US$ 4,4 bilhões, pressionado por lucros remessados ao exterior.",
