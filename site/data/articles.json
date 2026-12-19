@@ -1,5 +1,61 @@
 [
   {
+    "id": "ef1e936c-cfcf-4d02-993a-c696b00459d2",
+    "titulo": "Finep premia anti‑drone da Embraer",
+    "lead": "Embraer vence prêmio Finep com sistema portátil de monitoramento anti‑drone, reforçando a defesa nacional e a parceria entre setor privado e fomento público.",
+    "categoria": "Segurança",
+    "pais": "Brasil",
+    "publicado_em": "2026-12-19T14:52:10.137893+00:00",
+    "fontes": [
+      "Agência Brasil"
+    ],
+    "url_fonte_original": "https://agenciabrasil.ebc.com.br/geral/noticia/2026-12/finep-premia-pesquisadores-das-empresas-e-da-academia",
+    "imagem": {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3c/Honeywell_NG_FMS.jpg/1280px-Honeywell_NG_FMS.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "fonte": "Wikimedia Commons",
+      "licenca": "CC BY 4.0",
+      "licenca_url": "https://creativecommons.org/licenses/by/4.0",
+      "nivel_licenca": "cc_by",
+      "tipo_busca": "entidade",
+      "autor": "Aarondavis.01",
+      "url_pagina": "https://commons.wikimedia.org/wiki/File:Honeywell_NG_FMS.jpg",
+      "entidade": "Embraer",
+      "verificada_em": "2026-12-19",
+      "photographer": "Aarondavis.01",
+      "photographer_url": "https://commons.wikimedia.org/wiki/File:Honeywell_NG_FMS.jpg",
+      "pexels_url": "https://commons.wikimedia.org/wiki/File:Honeywell_NG_FMS.jpg",
+      "fonte_nome": "Wikimedia Commons",
+      "fonte_url": "https://commons.wikimedia.org/wiki/File:Honeywell_NG_FMS.jpg"
+    },
+    "imagem_busca": {
+      "entidades": [
+        "Embraer",
+        "UFVJM",
+        "Finep"
+      ],
+      "lugares": [
+        "Sesi Lab",
+        "Brasília",
+        "Distrito Federal"
+      ],
+      "palavras_chave": [
+        "Embraer anti-drone",
+        "Finep Innovation Award",
+        "UFVJM laboratory"
+      ]
+    },
+    "imagem_tentativas": 0,
+    "imagem_ultima_tentativa_em": null,
+    "selo_ia": "Conteúdo redigido com auxílio de inteligência artificial, a partir de fontes verificadas",
+    "traducoes": {
+      "es": {
+        "titulo": "Finep premia a Embraer por su sistema anti‑drones",
+        "lead": "Embraer gana el Premio Finep con su sistema portátil de monitoreo anti‑drones, reforzando la defensa nacional y la colaboración entre el sector privado y el fomento público."
+      }
+    },
+    "atualizacao_de": "6ea742d9-017b-448b-8fc7-dcc1f0eacbf4"
+  },
+  {
     "id": "a9024e9d-2858-4219-93ca-41d114eff704",
     "titulo": "Lula alerta: desregulamentação do G20 traz catástrofe",
     "lead": "Em discurso na sessão plenária do G20 em Miami, o presidente brasileiro Lula advertiu que a proposta de desregulamentação defendida pelos EUA pode reduzir até 7% do PIB global até 2050, afetando sobretudo o Sul Global.",
