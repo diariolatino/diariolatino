@@ -1,5 +1,47 @@
 [
   {
+    "id": "b3e99d74-35fa-48ef-830c-624e8f4778ca",
+    "titulo": "Inundações no Equador deixam 74 mortos e cenário desolador",
+    "lead": "Chuvas intensas provocaram enchentes que já contabilizam 74 vítimas no Equador, gerando destruição de infraestrutura e forçando milhares a buscar abrigo em abrigos temporários.",
+    "categoria": "Sociedade",
+    "pais": "Equador",
+    "publicado_em": "2026-12-20T19:46:07.311627+00:00",
+    "fontes": [
+      "GDELT"
+    ],
+    "url_fonte_original": "https://confirmado.net/inundaciones-manta-el-nino-drama-familias-damnificadas/",
+    "imagem": {
+      "url": "https://images.pexels.com/photos/14000674/pexels-photo-14000674.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
+      "photographer": "Franklin Peña Gutierrez",
+      "photographer_url": "https://www.pexels.com/@franklin-pena-gutierrez-337911674",
+      "fonte_nome": "Pexels",
+      "fonte_url": "https://www.pexels.com/photo/damaged-house-due-to-typhoon-14000674/"
+    },
+    "imagem_busca": {
+      "entidades": [],
+      "lugares": [],
+      "palavras_chave": [
+        "Ecuador flood destruction",
+        "Ecuador river overflow",
+        "Ecuador flood victims"
+      ]
+    },
+    "imagem_tentativas": 0,
+    "imagem_ultima_tentativa_em": null,
+    "selo_ia": "Conteúdo redigido com auxílio de inteligência artificial, a partir de fontes verificadas",
+    "traducoes": {
+      "es": {
+        "titulo": "Inundaciones en Ecuador dejan 74 muertos y panorama desolador",
+        "lead": "Lluvias intensas provocaron inundaciones que ya contabilizan 74 víctimas en Ecuador, generando destrucción de infraestructura y obligando a miles a buscar refugio en albergues temporales."
+      },
+      "en": {
+        "titulo": "Ecuador floods leave 74 dead and bleak outlook",
+        "lead": "Intense rains triggered floods that have already claimed 74 victims in Ecuador, causing infrastructure destruction and forcing thousands to seek shelter in temporary camps."
+      }
+    },
+    "atualizacao_de": null
+  },
+  {
     "id": "d5d62530-bc2e-48ad-81a3-b24dbc3642c6",
     "titulo": "Chuva forte mata 24 no Paraguai em 11 dias",
     "lead": "Em menos de duas semanas, fortes chuvas ligadas ao fenômeno El Niño deixaram 24 mortos em várias regiões do Paraguai, ampliando a crise humanitária provocada por alagamentos.",

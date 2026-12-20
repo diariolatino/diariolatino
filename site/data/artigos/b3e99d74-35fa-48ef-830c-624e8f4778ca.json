@@ -1,0 +1,45 @@
+{
+  "id": "b3e99d74-35fa-48ef-830c-624e8f4778ca",
+  "titulo": "Inundações no Equador deixam 74 mortos e cenário desolador",
+  "lead": "Chuvas intensas provocaram enchentes que já contabilizam 74 vítimas no Equador, gerando destruição de infraestrutura e forçando milhares a buscar abrigo em abrigos temporários.",
+  "corpo": "Setenta e quatro vidas perdidas marcam o saldo mais sombrio da temporada de chuvas no Equador. As águas transbordaram rios principais, arrastando casas, veículos e estradas nas regiões mais vulneráveis. Moradores de comunidades ribanas foram surpreendidos por correntes rápidas que invadiram bairros residenciais, obrigando famílias a abandonar tudo em poucas horas.\n\nAutoridades locais declararam estado de emergência e mobilizaram equipes de defesa civil, bombeiros e a força pública para resgatar pessoas isoladas e distribuir suprimentos de emergência. Abrigos improvisados foram instalados em escolas e ginásios, onde milhares de deslocados aguardam avaliação de danos e apoio humanitário.\n\nEspecialistas apontam que a combinação de chuvas intensas, degradação de áreas verdes e ocupação desordenada de zonas de risco ampliou a vulnerabilidade das populações. Enquanto os serviços de água e energia foram interrompidos em várias localidades, a logística de ajuda enfrenta desafios nas áreas de acesso difícil, onde estradas foram completamente submersas.\n\nO governo nacional prometeu recursos adicionais para a reconstrução de infraestrutura crítica, como pontes e sistemas de drenagem, e reforçou a necessidade de planos de mitigação mais robustos. Organizações não‑governamentais já estão atuando no campo, oferecendo kits de higiene, alimentos não perecíveis e apoio psicológico às famílias enlutadas.\n\nA população aguarda respostas concretas, enquanto as águas ainda recuam lentamente, deixando um rastro de destruição que demandará meses, senão anos, para ser superado.",
+  "categoria": "Sociedade",
+  "pais": "Equador",
+  "publicado_em": "2026-12-20T19:46:07.311627+00:00",
+  "fontes": [
+    "GDELT"
+  ],
+  "url_fonte_original": "https://confirmado.net/inundaciones-manta-el-nino-drama-familias-damnificadas/",
+  "imagem": {
+    "url": "https://images.pexels.com/photos/14000674/pexels-photo-14000674.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
+    "photographer": "Franklin Peña Gutierrez",
+    "photographer_url": "https://www.pexels.com/@franklin-pena-gutierrez-337911674",
+    "fonte_nome": "Pexels",
+    "fonte_url": "https://www.pexels.com/photo/damaged-house-due-to-typhoon-14000674/"
+  },
+  "imagem_busca": {
+    "entidades": [],
+    "lugares": [],
+    "palavras_chave": [
+      "Ecuador flood destruction",
+      "Ecuador river overflow",
+      "Ecuador flood victims"
+    ]
+  },
+  "imagem_tentativas": 0,
+  "imagem_ultima_tentativa_em": null,
+  "selo_ia": "Conteúdo redigido com auxílio de inteligência artificial, a partir de fontes verificadas",
+  "traducoes": {
+    "es": {
+      "titulo": "Inundaciones en Ecuador dejan 74 muertos y panorama desolador",
+      "lead": "Lluvias intensas provocaron inundaciones que ya contabilizan 74 víctimas en Ecuador, generando destrucción de infraestructura y obligando a miles a buscar refugio en albergues temporales.",
+      "corpo": "Setenta y cuatro vidas perdidas marcan el saldo más sombrío de la temporada de lluvias en Ecuador. Las aguas desbordaron ríos principales, arrastrando casas, vehículos y carreteras en las regiones más vulnerables. Habitantes de comunidades ribereñas fueron sorprendidos por corrientes rápidas que invadieron barrios residenciales, obligando a familias a abandonar todo en pocas horas.\n\nAutoridades locales declararon estado de emergencia y movilizaron equipos de defensa civil, bomberos y la fuerza pública para rescatar a personas aisladas y distribuir suministros de emergencia. Refugios improvisados fueron instalados en escuelas y gimnasios, donde miles de desplazados esperan evaluación de daños y apoyo humanitario.\n\nExpertos señalan que la combinación de lluvias intensas, degradación de áreas verdes y ocupación desordenada de zonas de riesgo aumentó la vulnerabilidad de la población. Mientras los servicios de agua y energía fueron interrumpidos en varias localidades, la logística de ayuda enfrenta desafíos en áreas de difícil acceso, donde las carreteras quedaron completamente sumergidas.\n\nEl gobierno nacional prometió recursos adicionales para la reconstrucción de infraestructura crítica, como puentes y sistemas de drenaje, y reforzó la necesidad de planes de mitigación más robustos. Organizaciones no gubernamentales ya están actuando en el terreno, ofreciendo kits de higiene, alimentos no perecibles y apoyo psicológico a las familias afligidas.\n\nLa población espera respuestas concretas, mientras las aguas aún retroceden lentamente, dejando un rastro de destrucción que demandará meses, si no años, para superarse."
+    },
+    "en": {
+      "titulo": "Ecuador floods leave 74 dead and bleak outlook",
+      "lead": "Intense rains triggered floods that have already claimed 74 victims in Ecuador, causing infrastructure destruction and forcing thousands to seek shelter in temporary camps.",
+      "corpo": "Seventy‑four lives lost mark the darkest toll of the rainy season in Ecuador. Rivers burst their banks, sweeping away homes, vehicles and roads in the most vulnerable regions. Residents of riverside communities were caught off guard by fast‑moving currents that flooded residential neighborhoods, forcing families to abandon everything within hours.\n\nLocal authorities declared a state of emergency and mobilised civil‑defence units, firefighters and police forces to rescue isolated people and distribute emergency supplies. Makeshift shelters were set up in schools and gymnasiums, where thousands of displaced persons await damage assessments and humanitarian aid.\n\nExperts point out that the mix of heavy rainfall, loss of green areas and uncontrolled settlement in risk zones amplified population vulnerability. While water and electricity services were cut in several localities, aid logistics face hurdles in hard‑to‑reach areas where roads are completely submerged.\n\nThe national government pledged additional funds for rebuilding critical infrastructure such as bridges and drainage systems, and stressed the need for stronger mitigation plans. Non‑governmental organisations are already on the ground, providing hygiene kits, non‑perishable food and psychological support to grieving families.\n\nPeople await concrete answers as the waters recede slowly, leaving a trail of devastation that will take months, if not years, to overcome."
+    }
+  },
+  "atualizacao_de": null
+}
