@@ -1,5 +1,65 @@
 [
   {
+    "id": "5f3401d2-897f-4246-b64b-02075dbf5c68",
+    "titulo": "Nicaragua retira poder do Exército em crise de saúde de Ortega",
+    "lead": "Em meio a rumores sobre a saúde do presidente Daniel Ortega, o governo nicaraguense decretou a redução das atribuições do Exército, gerando dúvidas sobre a sucessão e o futuro do regime.",
+    "categoria": "Política",
+    "pais": "Nicaragua",
+    "publicado_em": "2026-12-20T05:29:39.963533+00:00",
+    "fontes": [
+      "GDELT"
+    ],
+    "url_fonte_original": "https://www.infobae.com/nicaragua/2026/12/19/el-regimen-de-nicaragua-le-quita-poder-al-ejercito-en-medio-de-la-incertidumbre-por-la-salud-del-dictador-daniel-ortega/",
+    "imagem": {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/21/Managua_1956.jpg/1280px-Managua_1956.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "fonte": "Wikimedia Commons",
+      "licenca": "Public domain",
+      "licenca_url": "",
+      "nivel_licenca": "sem_restricoes",
+      "tipo_busca": "lugar",
+      "autor": "US Army Map Service",
+      "url_pagina": "https://commons.wikimedia.org/wiki/File:Managua_1956.jpg",
+      "entidade": "Managua",
+      "verificada_em": "2026-12-20",
+      "photographer": "US Army Map Service",
+      "photographer_url": "https://commons.wikimedia.org/wiki/File:Managua_1956.jpg",
+      "pexels_url": "https://commons.wikimedia.org/wiki/File:Managua_1956.jpg",
+      "fonte_nome": "Wikimedia Commons",
+      "fonte_url": "https://commons.wikimedia.org/wiki/File:Managua_1956.jpg"
+    },
+    "imagem_busca": {
+      "entidades": [
+        "Daniel Ortega",
+        "Exército de Nicaragua",
+        "Presidência da Nicarágua",
+        "Palácio Nacional da Nicarágua"
+      ],
+      "lugares": [
+        "Palácio da Presidência, Managua",
+        "Managua"
+      ],
+      "palavras_chave": [
+        "Nicaragua Daniel Ortega health",
+        "Nicaragua army headquarters",
+        "Nicaragua government building"
+      ]
+    },
+    "imagem_tentativas": 0,
+    "imagem_ultima_tentativa_em": null,
+    "selo_ia": "Conteúdo redigido com auxílio de inteligência artificial, a partir de fontes verificadas",
+    "traducoes": {
+      "es": {
+        "titulo": "Nicaragua quita poder al Ejército en crisis de salud de Ortega",
+        "lead": "En medio de rumores sobre la salud del presidente Daniel Ortega, el gobierno nicaragüense decretó la reducción de las atribuciones del Ejército, generando dudas sobre la sucesión y el futuro del régimen."
+      },
+      "en": {
+        "titulo": "Nicaragua strips army of power amid Ortega health crisis",
+        "lead": "Amid rumors about President Daniel Ortega's health, the Nicaraguan government decreed a reduction of the army's duties, raising doubts about succession and the regime's future."
+      }
+    },
+    "atualizacao_de": null
+  },
+  {
     "id": "2b48db6f-d8c5-4eaa-8cc7-6302cc5fb956",
     "titulo": "Trump pressiona Cuba com ameaça de intervenção militar",
     "lead": "O presidente dos EUA, Donald Trump, elevou a pressão sobre Cuba, combinando negociações cruzadas e a possibilidade de ação militar, gerando preocupação nos círculos políticos latino‑americanos.",
