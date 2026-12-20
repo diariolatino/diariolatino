@@ -1,5 +1,64 @@
 [
   {
+    "id": "2b48db6f-d8c5-4eaa-8cc7-6302cc5fb956",
+    "titulo": "Trump pressiona Cuba com ameaça de intervenção militar",
+    "lead": "O presidente dos EUA, Donald Trump, elevou a pressão sobre Cuba, combinando negociações cruzadas e a possibilidade de ação militar, gerando preocupação nos círculos políticos latino‑americanos.",
+    "categoria": "Política",
+    "pais": "Cuba",
+    "publicado_em": "2026-12-20T00:18:55.412605+00:00",
+    "fontes": [
+      "GDELT"
+    ],
+    "url_fonte_original": "https://www.infobae.com/def/2026/12/19/cuba-en-la-mira-de-trump-maxima-presion-negociaciones-cruzadas-y-la-amenaza-de-una-intervencion-militar/",
+    "imagem": {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5e/Reuni%C3%B3n_con_Presidente_de_Cuba._-_29993748567.jpg/1280px-Reuni%C3%B3n_con_Presidente_de_Cuba._-_29993748567.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "fonte": "Wikimedia Commons",
+      "licenca": "CC0",
+      "licenca_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "nivel_licenca": "sem_restricoes",
+      "tipo_busca": "entidade",
+      "autor": "Fotos Presidencia El Salvador",
+      "url_pagina": "https://commons.wikimedia.org/wiki/File:Reuni%C3%B3n_con_Presidente_de_Cuba._-_29993748567.jpg",
+      "entidade": "Presidente de Cuba",
+      "verificada_em": "2026-12-20",
+      "photographer": "Fotos Presidencia El Salvador",
+      "photographer_url": "https://commons.wikimedia.org/wiki/File:Reuni%C3%B3n_con_Presidente_de_Cuba._-_29993748567.jpg",
+      "pexels_url": "https://commons.wikimedia.org/wiki/File:Reuni%C3%B3n_con_Presidente_de_Cuba._-_29993748567.jpg",
+      "fonte_nome": "Wikimedia Commons",
+      "fonte_url": "https://commons.wikimedia.org/wiki/File:Reuni%C3%B3n_con_Presidente_de_Cuba._-_29993748567.jpg"
+    },
+    "imagem_busca": {
+      "entidades": [
+        "Donald Trump",
+        "Casa Blanca",
+        "Palacio de la Revolución",
+        "Presidente de Cuba"
+      ],
+      "lugares": [
+        "Casa Blanca, Washington D.C.",
+        "La Habana, Cuba"
+      ],
+      "palavras_chave": [
+        "Trump Cuba pressure",
+        "Cuban presidential palace"
+      ]
+    },
+    "imagem_tentativas": 0,
+    "imagem_ultima_tentativa_em": null,
+    "selo_ia": "Conteúdo redigido com auxílio de inteligência artificial, a partir de fontes verificadas",
+    "traducoes": {
+      "es": {
+        "titulo": "Trump presiona a Cuba con amenaza de intervención militar",
+        "lead": "El presidente de EE. UU., Donald Trump, intensificó la presión sobre Cuba, combinando negociaciones cruzadas y la posibilidad de acción militar, generando preocupación en los círculos políticos latinoamericanos."
+      },
+      "en": {
+        "titulo": "Trump Presses Cuba with Threat of Military Intervention",
+        "lead": "U.S. President Donald Trump has heightened pressure on Cuba, pairing cross‑border negotiations with the possibility of military action, sparking concern across Latin American political circles."
+      }
+    },
+    "atualizacao_de": null
+  },
+  {
     "id": "66b10368-5f73-402f-8411-4856a8aac8fb",
     "titulo": "Brasil se torna 30º membro da Carta de Dados Abertos",
     "lead": "Com a assinatura da Carta Internacional de Dados Abertos, o Brasil consolida seu compromisso com a transparência, tornando-se o 30º país a aderir ao pacto que busca ampliar o acesso e a reutilização de dados públicos.",
