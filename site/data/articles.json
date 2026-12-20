@@ -1,5 +1,66 @@
 [
   {
+    "id": "e071b1bd-a34e-489b-9a32-63c0bb1e14ef",
+    "titulo": "Setor produtivo celebra adiamento da reforma tributária",
+    "lead": "Confederações da indústria, comércio, agricultura e transporte elogiaram a decisão do governo de postergar a entrada em vigor da nova tributação para março de 2027, reduzindo riscos para empresas.",
+    "categoria": "Economia",
+    "pais": "Brasil",
+    "publicado_em": "2026-12-20T11:02:06.591795+00:00",
+    "fontes": [
+      "Agência Brasil"
+    ],
+    "url_fonte_original": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/setor-produtivo-elogia-adiamento-da-reforma-tributaria-pelo-governo",
+    "imagem": {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d0/Pr%C3%A9dio_do_STF_ap%C3%B3s_atos_de_vandalismo_do_dia_8_de_janeiro._-_52675237321.jpg/1280px-Pr%C3%A9dio_do_STF_ap%C3%B3s_atos_de_vandalismo_do_dia_8_de_janeiro._-_52675237321.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "fonte": "Wikimedia Commons",
+      "licenca": "Public domain",
+      "licenca_url": "",
+      "nivel_licenca": "sem_restricoes",
+      "tipo_busca": "entidade",
+      "autor": "Supremo Tribunal Federal STF",
+      "url_pagina": "https://commons.wikimedia.org/wiki/File:Pr%C3%A9dio_do_STF_ap%C3%B3s_atos_de_vandalismo_do_dia_8_de_janeiro._-_52675237321.jpg",
+      "entidade": "Supremo Tribunal Federal (STF)",
+      "verificada_em": "2026-12-20",
+      "photographer": "Supremo Tribunal Federal STF",
+      "photographer_url": "https://commons.wikimedia.org/wiki/File:Pr%C3%A9dio_do_STF_ap%C3%B3s_atos_de_vandalismo_do_dia_8_de_janeiro._-_52675237321.jpg",
+      "pexels_url": "https://commons.wikimedia.org/wiki/File:Pr%C3%A9dio_do_STF_ap%C3%B3s_atos_de_vandalismo_do_dia_8_de_janeiro._-_52675237321.jpg",
+      "fonte_nome": "Wikimedia Commons",
+      "fonte_url": "https://commons.wikimedia.org/wiki/File:Pr%C3%A9dio_do_STF_ap%C3%B3s_atos_de_vandalismo_do_dia_8_de_janeiro._-_52675237321.jpg"
+    },
+    "imagem_busca": {
+      "entidades": [
+        "Confederação Nacional da Indústria (CNI)",
+        "Ministério da Fazenda (Brasil)",
+        "Supremo Tribunal Federal (STF)",
+        "Palácio do Planalto"
+      ],
+      "lugares": [
+        "Ministério da Fazenda, Brasília",
+        "Supremo Tribunal Federal, Brasília",
+        "Palácio do Planalto, Brasília"
+      ],
+      "palavras_chave": [
+        "Brazil tax reform meeting",
+        "Brazil Ministry of Finance building",
+        "Brazil industry confederation CNI"
+      ]
+    },
+    "imagem_tentativas": 0,
+    "imagem_ultima_tentativa_em": null,
+    "selo_ia": "Conteúdo redigido com auxílio de inteligência artificial, a partir de fontes verificadas",
+    "traducoes": {
+      "es": {
+        "titulo": "Sector productivo celebra aplazamiento de la reforma tributaria",
+        "lead": "Confederaciones de la industria, comercio, agricultura y transporte elogiaron la decisión del gobierno de postergar la entrada en vigor de la nueva tributación para marzo de 2027, reduciendo riesgos para las empresas."
+      },
+      "en": {
+        "titulo": "Productive sector welcomes tax reform postponement",
+        "lead": "Industry, commerce, agriculture and transport confederations praised the government's decision to push back the start of the new tax regime to March 2027, lowering risks for companies."
+      }
+    },
+    "atualizacao_de": null
+  },
+  {
     "id": "5f3401d2-897f-4246-b64b-02075dbf5c68",
     "titulo": "Nicaragua retira poder do Exército em crise de saúde de Ortega",
     "lead": "Em meio a rumores sobre a saúde do presidente Daniel Ortega, o governo nicaraguense decretou a redução das atribuições do Exército, gerando dúvidas sobre a sucessão e o futuro do regime.",
