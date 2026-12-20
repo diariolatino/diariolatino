@@ -1,5 +1,51 @@
 [
   {
+    "id": "d5d62530-bc2e-48ad-81a3-b24dbc3642c6",
+    "titulo": "Chuva forte mata 24 no Paraguai em 11 dias",
+    "lead": "Em menos de duas semanas, fortes chuvas ligadas ao fenômeno El Niño deixaram 24 mortos em várias regiões do Paraguai, ampliando a crise humanitária provocada por alagamentos.",
+    "categoria": "Sociedade",
+    "pais": "Paraguai",
+    "publicado_em": "2026-12-20T15:58:44.268604+00:00",
+    "fontes": [
+      "GDELT"
+    ],
+    "url_fonte_original": "https://www.eldiario.com.ar/2026/12/20/paraguay-24-muertos-en-once-dias-por-las-lluvias-y-el-nino/",
+    "imagem": {
+      "url": "https://images.pexels.com/photos/34959205/pexels-photo-34959205.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
+      "photographer": "Long Bà Mùi",
+      "photographer_url": "https://www.pexels.com/@long-ba-mui-1130557677",
+      "fonte_nome": "Pexels",
+      "fonte_url": "https://www.pexels.com/photo/rescue-worker-navigating-flooded-streets-at-night-34959205/"
+    },
+    "imagem_busca": {
+      "entidades": [
+        "Ministerio de Obras Públicas y Comunicaciones del Paraguay",
+        "Cruz Roja Paraguaya",
+        "Gobierno de Paraguay"
+      ],
+      "lugares": [],
+      "palavras_chave": [
+        "Paraguay flood victims",
+        "Paraguay heavy rain 2024",
+        "Paraguay El Niño flooding"
+      ]
+    },
+    "imagem_tentativas": 0,
+    "imagem_ultima_tentativa_em": null,
+    "selo_ia": "Conteúdo redigido com auxílio de inteligência artificial, a partir de fontes verificadas",
+    "traducoes": {
+      "es": {
+        "titulo": "Lluvias intensas dejan 24 muertos en Paraguay en 11 días",
+        "lead": "En menos de dos semanas, fuertes lluvias vinculadas al fenómeno El Niño dejaron 24 fallecidos en distintas regiones de Paraguay, agravando la crisis humanitaria provocada por las inundaciones."
+      },
+      "en": {
+        "titulo": "Heavy rains kill 24 in Paraguay over 11 days",
+        "lead": "In less than two weeks, intense rains linked to the El Niño phenomenon have claimed 24 lives across various regions of Paraguay, deepening the humanitarian crisis caused by flooding."
+      }
+    },
+    "atualizacao_de": null
+  },
+  {
     "id": "e071b1bd-a34e-489b-9a32-63c0bb1e14ef",
     "titulo": "Setor produtivo celebra adiamento da reforma tributária",
     "lead": "Confederações da indústria, comércio, agricultura e transporte elogiaram a decisão do governo de postergar a entrada em vigor da nova tributação para março de 2027, reduzindo riscos para empresas.",
