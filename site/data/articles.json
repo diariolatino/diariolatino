@@ -1,5 +1,61 @@
 [
   {
+    "id": "3dd83666-9730-45a8-a0cb-3d8c0a35f585",
+    "titulo": "Zapatistas se unem a mães mexicanas em marcha pelos desaparecidos",
+    "lead": "Em um gesto raro, o Exército Zapatista de Libertação Nacional caminhou ao lado das mães buscadoras, reforçando a luta contra a impunidade pelos milhares de desaparecidos no México.",
+    "categoria": "Sociedade",
+    "pais": "México",
+    "publicado_em": "2026-12-20T22:59:39.290744+00:00",
+    "fontes": [
+      "GDELT"
+    ],
+    "url_fonte_original": "https://www.telemundo.com/noticias/noticias-telemundo/internacional/zapatistas-y-madres-buscadoras-marchan-en-mexico-rcna615610",
+    "imagem": {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2a/044670-011_Jard%C3%ADn_del_Z%C3%B3calo_Plaza_de_la_Constituci%C3%B3n_%2833327100492%29.jpg/1280px-044670-011_Jard%C3%ADn_del_Z%C3%B3calo_Plaza_de_la_Constituci%C3%B3n_%2833327100492%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "fonte": "Wikimedia Commons",
+      "licenca": "CC0",
+      "licenca_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "nivel_licenca": "sem_restricoes",
+      "tipo_busca": "entidade",
+      "autor": "Gobierno CDMX",
+      "url_pagina": "https://commons.wikimedia.org/wiki/File:044670-011_Jard%C3%ADn_del_Z%C3%B3calo_Plaza_de_la_Constituci%C3%B3n_(33327100492).jpg",
+      "entidade": "Plaza de la Constitución (Zócalo)",
+      "verificada_em": "2026-12-20",
+      "photographer": "Gobierno CDMX",
+      "photographer_url": "https://commons.wikimedia.org/wiki/File:044670-011_Jard%C3%ADn_del_Z%C3%B3calo_Plaza_de_la_Constituci%C3%B3n_(33327100492).jpg",
+      "pexels_url": "https://commons.wikimedia.org/wiki/File:044670-011_Jard%C3%ADn_del_Z%C3%B3calo_Plaza_de_la_Constituci%C3%B3n_(33327100492).jpg",
+      "fonte_nome": "Wikimedia Commons",
+      "fonte_url": "https://commons.wikimedia.org/wiki/File:044670-011_Jard%C3%ADn_del_Z%C3%B3calo_Plaza_de_la_Constituci%C3%B3n_(33327100492).jpg"
+    },
+    "imagem_busca": {
+      "entidades": [
+        "Exército Zapatista de Libertação Nacional",
+        "Mães Buscadoras de Desaparecidos",
+        "Plaza de la Constitución (Zócalo)"
+      ],
+      "lugares": [],
+      "palavras_chave": [
+        "Zapatista mothers march Mexico",
+        "Mexican mothers of disappeared protest",
+        "Zapatista movement demonstration"
+      ]
+    },
+    "imagem_tentativas": 0,
+    "imagem_ultima_tentativa_em": null,
+    "selo_ia": "Conteúdo redigido com auxílio de inteligência artificial, a partir de fontes verificadas",
+    "traducoes": {
+      "es": {
+        "titulo": "Zapatistas se unen a madres mexicanas en marcha por desaparecidos",
+        "lead": "En un gesto raro, el Ejército Zapatista de Liberación Nacional caminó junto a las madres buscadoras, reforzando la lucha contra la impunidad por los miles de desaparecidos en México."
+      },
+      "en": {
+        "titulo": "Zapatistas Join Mexican Mothers in March for the Disappeared",
+        "lead": "In a rare move, the Zapatista Army of National Liberation marched alongside the mothers searching for the disappeared, bolstering the fight against impunity for Mexico's missing thousands."
+      }
+    },
+    "atualizacao_de": null
+  },
+  {
     "id": "b3e99d74-35fa-48ef-830c-624e8f4778ca",
     "titulo": "Inundações no Equador deixam 74 mortos e cenário desolador",
     "lead": "Chuvas intensas provocaram enchentes que já contabilizam 74 vítimas no Equador, gerando destruição de infraestrutura e forçando milhares a buscar abrigo em abrigos temporários.",
