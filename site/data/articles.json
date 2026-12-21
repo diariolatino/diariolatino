@@ -1,5 +1,65 @@
 [
   {
+    "id": "4f90637c-c126-4a26-89df-036eab274085",
+    "titulo": "Fachin cria colegiado que pode suspender precatórios",
+    "lead": "O novo órgão, Câmara de Conformidade de Precatórios, tem poder de bloquear pagamentos e promete economizar ao menos R$ 15 bilhões no próximo ano, mas enfrenta contestação da OAB.",
+    "categoria": "Economia",
+    "pais": "Brasil",
+    "publicado_em": "2026-12-21T01:45:51.830079+00:00",
+    "fontes": [
+      "Agência Brasil"
+    ],
+    "url_fonte_original": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/fachin-cria-colegiado-com-poder-de-suspender-pagamento-de-precatorios",
+    "imagem": {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/26/2024-08-19_CNJ_e_TJPA_detalham_A%C3%A7%C3%A3o_para_Meninas_e_Mulheres_no_Maraj%C3%B3%2C_01.jpg/1280px-2024-08-19_CNJ_e_TJPA_detalham_A%C3%A7%C3%A3o_para_Meninas_e_Mulheres_no_Maraj%C3%B3%2C_01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "fonte": "Wikimedia Commons",
+      "licenca": "Public domain",
+      "licenca_url": "",
+      "nivel_licenca": "sem_restricoes",
+      "tipo_busca": "entidade",
+      "autor": "Tribunal de Justiça do Estado do Pará",
+      "url_pagina": "https://commons.wikimedia.org/wiki/File:2024-08-19_CNJ_e_TJPA_detalham_A%C3%A7%C3%A3o_para_Meninas_e_Mulheres_no_Maraj%C3%B3,_01.jpg",
+      "entidade": "Conselho Nacional de Justiça (CNJ)",
+      "verificada_em": "2026-12-21",
+      "photographer": "Tribunal de Justiça do Estado do Pará",
+      "photographer_url": "https://commons.wikimedia.org/wiki/File:2024-08-19_CNJ_e_TJPA_detalham_A%C3%A7%C3%A3o_para_Meninas_e_Mulheres_no_Maraj%C3%B3,_01.jpg",
+      "pexels_url": "https://commons.wikimedia.org/wiki/File:2024-08-19_CNJ_e_TJPA_detalham_A%C3%A7%C3%A3o_para_Meninas_e_Mulheres_no_Maraj%C3%B3,_01.jpg",
+      "fonte_nome": "Wikimedia Commons",
+      "fonte_url": "https://commons.wikimedia.org/wiki/File:2024-08-19_CNJ_e_TJPA_detalham_A%C3%A7%C3%A3o_para_Meninas_e_Mulheres_no_Maraj%C3%B3,_01.jpg"
+    },
+    "imagem_busca": {
+      "entidades": [
+        "Edson Fachin",
+        "Conselho Nacional de Justiça (CNJ)",
+        "Supremo Tribunal Federal (STF)",
+        "Ordem dos Advogados do Brasil (OAB)"
+      ],
+      "lugares": [
+        "Palácio da Justiça, Brasília",
+        "Supremo Tribunal Federal, Brasília"
+      ],
+      "palavras_chave": [
+        "Edson Fachin Supreme Court Brazil",
+        "CNJ meeting room Brazil",
+        "Brazil government building Brasília"
+      ]
+    },
+    "imagem_tentativas": 0,
+    "imagem_ultima_tentativa_em": null,
+    "selo_ia": "Conteúdo redigido com auxílio de inteligência artificial, a partir de fontes verificadas",
+    "traducoes": {
+      "es": {
+        "titulo": "Fachin crea colegiado que puede suspender precatorios",
+        "lead": "El nuevo órgano, Cámara de Conformidad de Precatórios, tiene poder para bloquear pagos y promete ahorrar al menos 15 mil millones de reales el próximo año, pero enfrenta la impugnación de la OAB."
+      },
+      "en": {
+        "titulo": "Fachin creates panel that can suspend precatories",
+        "lead": "The new body, Precatories Compliance Chamber, can block payments and promises to save at least R$ 15 billion next year, but faces a challenge from the OAB."
+      }
+    },
+    "atualizacao_de": null
+  },
+  {
     "id": "3dd83666-9730-45a8-a0cb-3d8c0a35f585",
     "titulo": "Zapatistas se unem a mães mexicanas em marcha pelos desaparecidos",
     "lead": "Em um gesto raro, o Exército Zapatista de Libertação Nacional caminhou ao lado das mães buscadoras, reforçando a luta contra a impunidade pelos milhares de desaparecidos no México.",
