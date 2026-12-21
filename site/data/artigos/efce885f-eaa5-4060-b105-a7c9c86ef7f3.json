@@ -1,0 +1,59 @@
+{
+  "id": "efce885f-eaa5-4060-b105-a7c9c86ef7f3",
+  "titulo": "Coronavírus mortal reaparece na China após dez anos",
+  "lead": "Autoridades de saúde chinesas confirmaram um caso fatal de coronavírus, a primeira ocorrência mortal em dez anos, reacendendo temores de surtos e exigindo vigilância internacional.",
+  "corpo": "Um caso fatal foi registrado, marcando o primeiro óbito por coronavírus na China em uma década. A notícia chegou ao público por meio de agências de monitoramento de eventos globais, que destacaram a gravidade de um vírus que já causou epidemias no passado.\n\nAs autoridades sanitárias chinesas abriram uma investigação para identificar a origem do paciente e avaliar a possibilidade de transmissão comunitária. Embora os detalhes clínicos ainda não tenham sido divulgados, a confirmação de mortalidade eleva a atenção dos organismos internacionais de saúde, que acompanham de perto quaisquer sinais de renascimento de patógenos antigos.\n\nEspecialistas lembram que a China enfrentou epidemias como a SARS em 2002‑2003, e que o controle rigoroso de biossegurança foi reforçado desde então. O retorno de um coronavírus letal, mesmo que isolado, reacende debates sobre a necessidade de vigilância contínua, investimento em pesquisa de vacinas e preparação de sistemas de resposta rápida.\n\nPara a comunidade global, o episódio serve de alerta: a ausência de casos por longos períodos não elimina o risco de reaparecimento. A cooperação entre laboratórios, a troca de informações e o monitoramento de surtos emergentes permanecem essenciais para prevenir uma nova crise sanitária que poderia se espalhar rapidamente pela América Latina e demais regiões.",
+  "categoria": "Sociedade",
+  "pais": "América Latina",
+  "publicado_em": "2026-12-21T23:56:26.371918+00:00",
+  "fontes": [
+    "GDELT"
+  ],
+  "url_fonte_original": "https://www.radiosantafe.com/2026/12/21/reaparece-en-china-un-mortal-coronavirus-tras-una-decada-sin-casos/",
+  "imagem": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4d/SARS-CoV-2_%28CDC-23313%29.png/1280px-SARS-CoV-2_%28CDC-23313%29.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "fonte": "Wikimedia Commons",
+    "licenca": "Public domain",
+    "licenca_url": "",
+    "nivel_licenca": "sem_restricoes",
+    "tipo_busca": "entidade",
+    "autor": "CDC/ Alissa Eckert, MS; Dan Higgins, MAM",
+    "url_pagina": "https://commons.wikimedia.org/wiki/File:SARS-CoV-2_(CDC-23313).png",
+    "entidade": "China CDC",
+    "verificada_em": "2026-12-21",
+    "photographer": "CDC/ Alissa Eckert, MS; Dan Higgins, MAM",
+    "photographer_url": "https://commons.wikimedia.org/wiki/File:SARS-CoV-2_(CDC-23313).png",
+    "pexels_url": "https://commons.wikimedia.org/wiki/File:SARS-CoV-2_(CDC-23313).png",
+    "fonte_nome": "Wikimedia Commons",
+    "fonte_url": "https://commons.wikimedia.org/wiki/File:SARS-CoV-2_(CDC-23313).png"
+  },
+  "imagem_busca": {
+    "entidades": [
+      "China CDC",
+      "Instituto de Virologia de Wuhan",
+      "Universidade de Pequim"
+    ],
+    "lugares": [],
+    "palavras_chave": [
+      "China coronavirus case",
+      "Chinese health officials laboratory",
+      "Beijing disease control center"
+    ]
+  },
+  "imagem_tentativas": 0,
+  "imagem_ultima_tentativa_em": null,
+  "selo_ia": "Conteúdo redigido com auxílio de inteligência artificial, a partir de fontes verificadas",
+  "traducoes": {
+    "es": {
+      "titulo": "Coronavirus mortal reaparece en China tras diez años",
+      "lead": "Autoridades de salud chinas confirmaron un caso fatal de coronavirus, la primera ocurrencia mortal en diez años, reavivando temores de brotes y exigiendo vigilancia internacional.",
+      "corpo": "Un caso fatal fue registrado, marcando el primer óbito por coronavirus en China en una década. La noticia llegó al público a través de agencias de monitoreo de eventos globales, que destacaron la gravedad de un virus que ya causó epidemias en el pasado.\n\nLas autoridades sanitarias chinas iniciaron una investigación para identificar el origen del paciente y evaluar la posibilidad de transmisión comunitaria. Aunque los detalles clínicos aún no se han divulgado, la confirmación de mortalidad eleva la atención de organismos internacionales de salud, que siguen de cerca cualquier señal de renacimiento de patógenos antiguos.\n\nExpertos recuerdan que China enfrentó epidemias como el SARS en 2002‑2003, y que el control riguroso de bioseguridad se ha reforzado desde entonces. El retorno de un coronavirus letal, aunque aislado, reaviva el debate sobre la necesidad de vigilancia continua, inversión en investigación de vacunas y preparación de sistemas de respuesta rápida.\n\nPara la comunidad global, el episodio sirve de alerta: la ausencia de casos por largos períodos no elimina el riesgo de reaparecimiento. La cooperación entre laboratorios, el intercambio de información y el monitoreo de brotes emergentes siguen siendo esenciales para prevenir una nueva crisis sanitaria que podría propagarse rápidamente por América Latina y otras regiones."
+    },
+    "en": {
+      "titulo": "Deadly coronavirus resurfaces in China after ten years",
+      "lead": "Chinese health authorities confirmed a fatal coronavirus case, the first lethal occurrence in ten years, reigniting outbreak fears and demanding international vigilance.",
+      "corpo": "A fatal case was recorded, marking the first coronavirus death in China in a decade. The news reached the public through global event monitoring agencies, which highlighted the seriousness of a virus that has previously caused epidemics.\n\nChinese health officials have launched an investigation to identify the patient’s source and assess the possibility of community transmission. While clinical details remain undisclosed, the confirmation of mortality raises the attention of international health bodies, which are closely watching any signs of an old pathogen’s resurgence.\n\nExperts recall that China faced epidemics such as SARS in 2002‑2003, and that strict biosafety controls have been reinforced since then. The return of a lethal coronavirus, even if isolated, revives debates on the need for continuous surveillance, vaccine research investment, and rapid response system preparedness.\n\nFor the global community, the episode serves as a warning: a long period without cases does not eliminate the risk of reappearance. Cooperation among laboratories, information sharing, and monitoring of emerging outbreaks remain essential to prevent a new health crisis that could quickly spread across Latin America and other regions."
+    }
+  },
+  "atualizacao_de": null
+}

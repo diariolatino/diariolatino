@@ -1,5 +1,61 @@
 [
   {
+    "id": "efce885f-eaa5-4060-b105-a7c9c86ef7f3",
+    "titulo": "Coronavírus mortal reaparece na China após dez anos",
+    "lead": "Autoridades de saúde chinesas confirmaram um caso fatal de coronavírus, a primeira ocorrência mortal em dez anos, reacendendo temores de surtos e exigindo vigilância internacional.",
+    "categoria": "Sociedade",
+    "pais": "América Latina",
+    "publicado_em": "2026-12-21T23:56:26.371918+00:00",
+    "fontes": [
+      "GDELT"
+    ],
+    "url_fonte_original": "https://www.radiosantafe.com/2026/12/21/reaparece-en-china-un-mortal-coronavirus-tras-una-decada-sin-casos/",
+    "imagem": {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4d/SARS-CoV-2_%28CDC-23313%29.png/1280px-SARS-CoV-2_%28CDC-23313%29.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "fonte": "Wikimedia Commons",
+      "licenca": "Public domain",
+      "licenca_url": "",
+      "nivel_licenca": "sem_restricoes",
+      "tipo_busca": "entidade",
+      "autor": "CDC/ Alissa Eckert, MS; Dan Higgins, MAM",
+      "url_pagina": "https://commons.wikimedia.org/wiki/File:SARS-CoV-2_(CDC-23313).png",
+      "entidade": "China CDC",
+      "verificada_em": "2026-12-21",
+      "photographer": "CDC/ Alissa Eckert, MS; Dan Higgins, MAM",
+      "photographer_url": "https://commons.wikimedia.org/wiki/File:SARS-CoV-2_(CDC-23313).png",
+      "pexels_url": "https://commons.wikimedia.org/wiki/File:SARS-CoV-2_(CDC-23313).png",
+      "fonte_nome": "Wikimedia Commons",
+      "fonte_url": "https://commons.wikimedia.org/wiki/File:SARS-CoV-2_(CDC-23313).png"
+    },
+    "imagem_busca": {
+      "entidades": [
+        "China CDC",
+        "Instituto de Virologia de Wuhan",
+        "Universidade de Pequim"
+      ],
+      "lugares": [],
+      "palavras_chave": [
+        "China coronavirus case",
+        "Chinese health officials laboratory",
+        "Beijing disease control center"
+      ]
+    },
+    "imagem_tentativas": 0,
+    "imagem_ultima_tentativa_em": null,
+    "selo_ia": "Conteúdo redigido com auxílio de inteligência artificial, a partir de fontes verificadas",
+    "traducoes": {
+      "es": {
+        "titulo": "Coronavirus mortal reaparece en China tras diez años",
+        "lead": "Autoridades de salud chinas confirmaron un caso fatal de coronavirus, la primera ocurrencia mortal en diez años, reavivando temores de brotes y exigiendo vigilancia internacional."
+      },
+      "en": {
+        "titulo": "Deadly coronavirus resurfaces in China after ten years",
+        "lead": "Chinese health authorities confirmed a fatal coronavirus case, the first lethal occurrence in ten years, reigniting outbreak fears and demanding international vigilance."
+      }
+    },
+    "atualizacao_de": null
+  },
+  {
     "id": "457b4368-0118-4e39-8ae9-e9395f2bffd5",
     "titulo": "Atualização: Governo estende testes da reforma tributária até março",
     "lead": "O Ministério da Fazenda aceitou o pedido das confederações setoriais e vai submeter ao STF um acordo que prorroga o período de testes da reforma tributária até 1º de março de 2027, dando mais tempo de adaptação às empresas.",
