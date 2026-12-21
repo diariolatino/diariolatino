@@ -1,5 +1,57 @@
 [
   {
+    "id": "457b4368-0118-4e39-8ae9-e9395f2bffd5",
+    "titulo": "Atualização: Governo estende testes da reforma tributária até março",
+    "lead": "O Ministério da Fazenda aceitou o pedido das confederações setoriais e vai submeter ao STF um acordo que prorroga o período de testes da reforma tributária até 1º de março de 2027, dando mais tempo de adaptação às empresas.",
+    "categoria": "Política",
+    "pais": "Brasil",
+    "publicado_em": "2026-12-21T17:41:57.119040+00:00",
+    "fontes": [
+      "Agência Brasil"
+    ],
+    "url_fonte_original": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/governo-aceita-aumentar-periodo-de-testes-da-reforma-tributaria",
+    "imagem": {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7b/Pr%C3%A9dio_do_Supremo_Tribunal_Federal_%28Brasilia%29.jpg/1280px-Pr%C3%A9dio_do_Supremo_Tribunal_Federal_%28Brasilia%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "fonte": "Wikimedia Commons",
+      "licenca": "Public domain",
+      "licenca_url": "",
+      "nivel_licenca": "sem_restricoes",
+      "tipo_busca": "entidade",
+      "autor": "Alex Pereira",
+      "url_pagina": "https://commons.wikimedia.org/wiki/File:Pr%C3%A9dio_do_Supremo_Tribunal_Federal_(Brasilia).jpg",
+      "entidade": "Supremo Tribunal Federal",
+      "verificada_em": "2026-12-21",
+      "photographer": "Alex Pereira",
+      "photographer_url": "https://commons.wikimedia.org/wiki/File:Pr%C3%A9dio_do_Supremo_Tribunal_Federal_(Brasilia).jpg",
+      "pexels_url": "https://commons.wikimedia.org/wiki/File:Pr%C3%A9dio_do_Supremo_Tribunal_Federal_(Brasilia).jpg",
+      "fonte_nome": "Wikimedia Commons",
+      "fonte_url": "https://commons.wikimedia.org/wiki/File:Pr%C3%A9dio_do_Supremo_Tribunal_Federal_(Brasilia).jpg"
+    },
+    "imagem_busca": {
+      "entidades": [
+        "Ministério da Fazenda",
+        "Comitê Gestor do IBS",
+        "Supremo Tribunal Federal"
+      ],
+      "lugares": [],
+      "palavras_chave": [
+        "Brazil tax reform test period extension",
+        "Brazil Ministry of Finance building",
+        "Brazil Supreme Court"
+      ]
+    },
+    "imagem_tentativas": 0,
+    "imagem_ultima_tentativa_em": null,
+    "selo_ia": "Conteúdo redigido com auxílio de inteligência artificial, a partir de fontes verificadas",
+    "traducoes": {
+      "es": {
+        "titulo": "Actualización: Gobierno extiende pruebas de la reforma tributaria hasta marzo",
+        "lead": "El Ministerio de Hacienda aceptó la solicitud de las confederaciones sectoriales y presentará al STF un acuerdo que prolonga el periodo de pruebas de la reforma tributaria hasta el 1 de marzo de 2027, brindando más tiempo de adaptación a las empresas."
+      }
+    },
+    "atualizacao_de": "e071b1bd-a34e-489b-9a32-63c0bb1e14ef"
+  },
+  {
     "id": "200abe52-5148-4c08-864d-b78e20455fc2",
     "titulo": "ONU entrará em 2027 sem secretário-geral eleito",
     "lead": "A falta de um candidato visível para suceder António Guterres deixa a Organização das Nações Unidas sem liderança definida para iniciar 2027, o que pode afetar decisões críticas para a América Latina e o resto do mundo.",
