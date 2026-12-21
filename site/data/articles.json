@@ -1,5 +1,54 @@
 [
   {
+    "id": "200abe52-5148-4c08-864d-b78e20455fc2",
+    "titulo": "ONU entrará em 2027 sem secretário-geral eleito",
+    "lead": "A falta de um candidato visível para suceder António Guterres deixa a Organização das Nações Unidas sem liderança definida para iniciar 2027, o que pode afetar decisões críticas para a América Latina e o resto do mundo.",
+    "categoria": "Política",
+    "pais": "América Latina",
+    "publicado_em": "2026-12-21T08:04:22.307476+00:00",
+    "fontes": [
+      "GDELT"
+    ],
+    "url_fonte_original": "https://hoy.com.do/el-mundo/secretaria-general-onu-iniciara-2027-titular-vista_1112462.html",
+    "imagem": {
+      "url": "https://images.pexels.com/photos/7103091/pexels-photo-7103091.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
+      "photographer": "Edmond Dantès",
+      "photographer_url": "https://www.pexels.com/@edmond-dantes",
+      "fonte_nome": "Pexels",
+      "fonte_url": "https://www.pexels.com/photo/white-boxes-on-the-table-near-american-flag-7103091/"
+    },
+    "imagem_busca": {
+      "entidades": [
+        "Secretário-geral da ONU",
+        "Assembleia Geral da ONU",
+        "Sede da ONU em Nova York"
+      ],
+      "lugares": [
+        "Sede da ONU, Nova York",
+        "Nova York"
+      ],
+      "palavras_chave": [
+        "United Nations Secretary-General election",
+        "UN headquarters New York",
+        "UN General Assembly meeting"
+      ]
+    },
+    "imagem_tentativas": 0,
+    "imagem_ultima_tentativa_em": null,
+    "selo_ia": "Conteúdo redigido com auxílio de inteligência artificial, a partir de fontes verificadas",
+    "traducoes": {
+      "es": {
+        "titulo": "ONU iniciará 2027 sin secretario general electo",
+        "lead": "La falta de un candidato visible para suceder a António Guterres deja a la Organización de las Naciones Unidas sin liderazgo definido para iniciar 2027, lo que podría afectar decisiones críticas para América Latina y el resto del mundo."
+      },
+      "en": {
+        "titulo": "UN to start 2027 without elected secretary-general",
+        "lead": "The lack of a visible candidate to succeed António Guterres leaves the United Nations without defined leadership to begin 2027, which could affect critical decisions for Latin America and the rest of the world."
+      }
+    },
+    "atualizacao_de": null
+  },
+  {
     "id": "4f90637c-c126-4a26-89df-036eab274085",
     "titulo": "Fachin cria colegiado que pode suspender precatórios",
     "lead": "O novo órgão, Câmara de Conformidade de Precatórios, tem poder de bloquear pagamentos e promete economizar ao menos R$ 15 bilhões no próximo ano, mas enfrenta contestação da OAB.",
