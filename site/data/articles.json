@@ -1,5 +1,51 @@
 [
   {
+    "id": "664db0be-f8e2-4a40-9f3f-8c6b0a1cbb53",
+    "titulo": "EUA iniciam exercícios militares perto de Cuba",
+    "lead": "Os Estados Unidos começaram exercícios militares nas proximidades cubanas, intensificando as tensões já existentes entre Washington e Havana e gerando preocupação nos países vizinhos do Caribe.",
+    "categoria": "Segurança",
+    "pais": "Cuba",
+    "publicado_em": "2026-12-22T19:34:50.710188+00:00",
+    "fontes": [
+      "GDELT"
+    ],
+    "url_fonte_original": "https://www.entornointeligente.com/estados-unidos-realiza-ejercicios-militares-cerca-de-cuba-en-medio-de-tensiones/",
+    "imagem": {
+      "url": "https://images.pexels.com/photos/10286627/pexels-photo-10286627.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
+      "photographer": "Eli Hunter",
+      "photographer_url": "https://www.pexels.com/@eli-hunter-1405325",
+      "fonte_nome": "Pexels",
+      "fonte_url": "https://www.pexels.com/photo/sikorsky-sh-60-seahawk-on-a-naval-ship-10286627/"
+    },
+    "imagem_busca": {
+      "entidades": [
+        "Navio de guerra dos EUA",
+        "Base naval de Guantánamo",
+        "Departamento de Defesa dos EUA"
+      ],
+      "lugares": [],
+      "palavras_chave": [
+        "United States naval exercise near Cuba",
+        "US warships Caribbean",
+        "military drills Cuba"
+      ]
+    },
+    "imagem_tentativas": 0,
+    "imagem_ultima_tentativa_em": null,
+    "selo_ia": "Conteúdo redigido com auxílio de inteligência artificial, a partir de fontes verificadas",
+    "traducoes": {
+      "es": {
+        "titulo": "EE.UU. inician ejercicios militares cerca de Cuba",
+        "lead": "Estados Unidos comenzó ejercicios militares cerca de la isla, intensificando las tensiones ya existentes entre Washington y La Habana y generando preocupación en los países vecinos del Caribe."
+      },
+      "en": {
+        "titulo": "US launches military drills near Cuba",
+        "lead": "The United States has begun military exercises near Cuba, heightening already existing tensions between Washington and Havana and raising concerns among neighboring Caribbean nations."
+      }
+    },
+    "atualizacao_de": null
+  },
+  {
     "id": "71af2ebf-7b58-4118-925a-3d3a8cb73db0",
     "titulo": "Polícia civil e Gaeco desmantelam rede do PCC em SP",
     "lead": "A Operação Pegasus, com 21 mandados, foi deflagrada nesta terça-feira para interromper o tráfico de drogas e a lavagem de dinheiro do Primeiro Comando da Capital na capital e região metropolitana de São Paulo.",
