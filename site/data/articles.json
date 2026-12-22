@@ -1,5 +1,47 @@
 [
   {
+    "id": "71af2ebf-7b58-4118-925a-3d3a8cb73db0",
+    "titulo": "Polícia civil e Gaeco desmantelam rede do PCC em SP",
+    "lead": "A Operação Pegasus, com 21 mandados, foi deflagrada nesta terça-feira para interromper o tráfico de drogas e a lavagem de dinheiro do Primeiro Comando da Capital na capital e região metropolitana de São Paulo.",
+    "categoria": "Segurança",
+    "pais": "Brasil",
+    "publicado_em": "2026-12-22T12:18:58.126515+00:00",
+    "fontes": [
+      "Agência Brasil"
+    ],
+    "url_fonte_original": "https://agenciabrasil.ebc.com.br/geral/noticia/2026-12/policia-civil-e-gaeco-fazem-operacao-contra-pcc-em-sao-paulo",
+    "imagem": {
+      "url": "https://images.pexels.com/photos/31656581/pexels-photo-31656581.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
+      "photographer": "Cristiano Silva",
+      "photographer_url": "https://www.pexels.com/@cristianossilva",
+      "fonte_nome": "Pexels",
+      "fonte_url": "https://www.pexels.com/photo/mounted-police-on-patrol-in-sao-paulo-street-31656581/"
+    },
+    "imagem_busca": {
+      "entidades": [
+        "Delegacia da Polícia Civil de São Paulo",
+        "Gaeco (Grupo de Atuação Especial de Combate ao Crime Organizado)",
+        "Prédio da Secretaria de Segurança Pública de São Paulo"
+      ],
+      "lugares": [],
+      "palavras_chave": [
+        "São Paulo police operation Pegasus",
+        "PCC drug trafficking bust São Paulo",
+        "Gaeco headquarters São Paulo"
+      ]
+    },
+    "imagem_tentativas": 0,
+    "imagem_ultima_tentativa_em": null,
+    "selo_ia": "Conteúdo redigido com auxílio de inteligência artificial, a partir de fontes verificadas",
+    "traducoes": {
+      "es": {
+        "titulo": "Policía civil y Gaeco desmantelan red del PCC en SP",
+        "lead": "La Operación Pegasus, con 21 órdenes, se lanzó este martes para frenar el tráfico de drogas y el lavado de dinero del Primer Comando de la Capital en la capital y zona metropolitana de São Paulo."
+      }
+    },
+    "atualizacao_de": null
+  },
+  {
     "id": "a99173ad-02e2-4131-82ec-fffd06ced4bb",
     "titulo": "Derrames tóxicos de mina contaminam rio principal de Santiago",
     "lead": "Águas do rio que atravessa a capital chilena foram envenenadas por derrames de resíduos de uma mina, gerando alerta de saúde pública e preocupação regional sobre a segurança ambiental dos projetos de mineração.",
