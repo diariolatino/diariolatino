@@ -1,5 +1,55 @@
 [
   {
+    "id": "b79303a2-2539-41c5-8798-0e73bb9cd01c",
+    "titulo": "Paraguai declara catástrofe climática nacional",
+    "lead": "Pedro Alliana mobiliza Forças Armadas para resgates após inundações generalizadas causadas pelo El Niño mais intenso já registrado.",
+    "categoria": "Ciência & Ambiente",
+    "pais": "Paraguai",
+    "publicado_em": "2026-12-23T22:43:44.856715+00:00",
+    "fontes": [
+      "Agência Brasil"
+    ],
+    "url_fonte_original": "https://agenciabrasil.ebc.com.br/internacional/noticia/2026-12/paraguai-declara-catastrofe-climatica-em-todo-o-pais",
+    "imagem": {
+      "url": "https://images.pexels.com/photos/38597450/pexels-photo-38597450.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
+      "photographer": "Juan Moccagatta",
+      "photographer_url": "https://www.pexels.com/@juan-moccagatta-2159466094",
+      "fonte_nome": "Pexels",
+      "fonte_url": "https://www.pexels.com/photo/fire-truck-navigating-flooded-streets-in-argentina-38597450/"
+    },
+    "imagem_busca": {
+      "entidades": [
+        "Rio Paraguai",
+        "Ponte San Ignacio de Loyola",
+        "Presidência do Paraguai"
+      ],
+      "lugares": [
+        "Assunção",
+        "Fátima do Sul",
+        "Chaco Paraguayo"
+      ],
+      "palavras_chave": [
+        "Paraguay flooding streets Assunção",
+        "South America river flood rescue boat",
+        "flooded city street heavy rain"
+      ]
+    },
+    "imagem_tentativas": 0,
+    "imagem_ultima_tentativa_em": null,
+    "selo_ia": "Conteúdo redigido com auxílio de inteligência artificial, a partir de fontes verificadas",
+    "traducoes": {
+      "es": {
+        "titulo": "Paraguay declara catástrofe climática nacional",
+        "lead": "Pedro Alliana moviliza Fuerzas Armadas para rescates tras inundaciones generalizadas causadas por el fenómeno de El Niño más intenso registrado."
+      },
+      "en": {
+        "titulo": "Paraguay declares national climate catastrophe",
+        "lead": "Pedro Alliana mobilizes Armed Forces for rescues after widespread floods caused by the most intense El Niño on record."
+      }
+    },
+    "atualizacao_de": null
+  },
+  {
     "id": "9c185d09-0d7c-4373-ace6-fb6e418df1d6",
     "titulo": "México exige investigação sobre morte de migrante no ICE",
     "lead": "O governo mexicano cobrou uma apuração rigorosa após a morte de um cidadão sob custódia do ICE em Tennessee, reacendendo o debate sobre o tratamento de migrantes nos EUA.",
