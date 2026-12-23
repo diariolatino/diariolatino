@@ -1,5 +1,62 @@
 [
   {
+    "id": "5d242b7e-b399-4680-b89a-d46e5abab025",
+    "titulo": "Casa três andares desaba em Franco da Rocha; adolescente salva",
+    "lead": "Uma casa de três andares desabou na madrugada de 23 de dezembro em Franco da Rocha, na Grande São Paulo, e uma adolescente de 17 anos foi a única pessoa encontrada viva até agora.",
+    "categoria": "Segurança",
+    "pais": "Brasil",
+    "publicado_em": "2026-12-23T11:05:24.332639+00:00",
+    "fontes": [
+      "Agência Brasil"
+    ],
+    "url_fonte_original": "https://agenciabrasil.ebc.com.br/geral/noticia/2026-12/casa-de-tres-andares-desaba-na-grande-sao-paulo",
+    "imagem": {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/43/SAMU_Olinda_-_192_%2815173687680%29.jpg/1280px-SAMU_Olinda_-_192_%2815173687680%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "fonte": "Wikimedia Commons",
+      "licenca": "CC BY 2.0",
+      "licenca_url": "https://creativecommons.org/licenses/by/2.0",
+      "nivel_licenca": "cc_by",
+      "tipo_busca": "entidade",
+      "autor": "Prefeitura de Olinda",
+      "url_pagina": "https://commons.wikimedia.org/wiki/File:SAMU_Olinda_-_192_(15173687680).jpg",
+      "entidade": "Serviço de Atendimento Móvel de Urgência (Samu)",
+      "verificada_em": "2026-12-23",
+      "photographer": "Prefeitura de Olinda",
+      "photographer_url": "https://commons.wikimedia.org/wiki/File:SAMU_Olinda_-_192_(15173687680).jpg",
+      "pexels_url": "https://commons.wikimedia.org/wiki/File:SAMU_Olinda_-_192_(15173687680).jpg",
+      "fonte_nome": "Wikimedia Commons",
+      "fonte_url": "https://commons.wikimedia.org/wiki/File:SAMU_Olinda_-_192_(15173687680).jpg"
+    },
+    "imagem_busca": {
+      "entidades": [
+        "Casa desabada no Jardim Cruzeiro",
+        "Equipe de bombeiros com cães farejadores",
+        "Serviço de Atendimento Móvel de Urgência (Samu)",
+        "Prefeitura de Franco da Rocha"
+      ],
+      "lugares": [],
+      "palavras_chave": [
+        "Franco da Rocha house collapse",
+        "Brazil flood rescue",
+        "firefighters with search dogs Brazil"
+      ]
+    },
+    "imagem_tentativas": 0,
+    "imagem_ultima_tentativa_em": null,
+    "selo_ia": "Conteúdo redigido com auxílio de inteligência artificial, a partir de fontes verificadas",
+    "traducoes": {
+      "es": {
+        "titulo": "Casa de tres pisos se derrumba en Franco da Rocha; adolescente salva",
+        "lead": "Una casa de tres pisos colapsó en la madrugada del 23 de diciembre en Franco da Rocha, en la Gran São Paulo, y una adolescente de 17 años fue la única encontrada con vida hasta el momento."
+      },
+      "en": {
+        "titulo": "Three‑Story House Collapses in Franco da Rocha; Teen Survives",
+        "lead": "A three‑story house collapsed in the early hours of December 23 in Franco da Rocha, Greater São Paulo, and a 17‑year‑old teenager was the only person found alive so far."
+      }
+    },
+    "atualizacao_de": null
+  },
+  {
     "id": "fab9c3e4-06be-4b66-b724-9d6594929961",
     "titulo": "Brasil aceita embaixador dos EUA e restabelece visto de diplomata",
     "lead": "Nesta terça (22), o governo brasileiro concedeu o agrément ao embaixador americano Daniel Perez e restaurou o visto diplomático da embaixadora Maria Luiza Viotti, sinalizando a normalização das relações bilaterais.",
