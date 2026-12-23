@@ -1,5 +1,64 @@
 [
   {
+    "id": "9c185d09-0d7c-4373-ace6-fb6e418df1d6",
+    "titulo": "México exige investigação sobre morte de migrante no ICE",
+    "lead": "O governo mexicano cobrou uma apuração rigorosa após a morte de um cidadão sob custódia do ICE em Tennessee, reacendendo o debate sobre o tratamento de migrantes nos EUA.",
+    "categoria": "Segurança",
+    "pais": "México",
+    "publicado_em": "2026-12-23T18:04:23.917996+00:00",
+    "fontes": [
+      "GDELT"
+    ],
+    "url_fonte_original": "https://latinopinionbaltimore.com/mexico-exige-investigar-la-muerte-de-un-migrante-bajo-custodia-del-ice-en-tennessee/",
+    "imagem": {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/aa/Tennessee_population_density_2020.png/1280px-Tennessee_population_density_2020.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "fonte": "Wikimedia Commons",
+      "licenca": "CC0",
+      "licenca_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "nivel_licenca": "sem_restricoes",
+      "tipo_busca": "lugar",
+      "autor": "Crossover1370",
+      "url_pagina": "https://commons.wikimedia.org/wiki/File:Tennessee_population_density_2020.png",
+      "entidade": "Tennessee",
+      "verificada_em": "2026-12-23",
+      "photographer": "Crossover1370",
+      "photographer_url": "https://commons.wikimedia.org/wiki/File:Tennessee_population_density_2020.png",
+      "pexels_url": "https://commons.wikimedia.org/wiki/File:Tennessee_population_density_2020.png",
+      "fonte_nome": "Wikimedia Commons",
+      "fonte_url": "https://commons.wikimedia.org/wiki/File:Tennessee_population_density_2020.png"
+    },
+    "imagem_busca": {
+      "entidades": [
+        "Departamento de Imigração e Alfândega dos EUA (ICE)",
+        "Embaixada do México nos EUA",
+        "Governo dos Estados Unidos"
+      ],
+      "lugares": [
+        "Tennessee",
+        "Estados Unidos"
+      ],
+      "palavras_chave": [
+        "Mexican flag and US embassy in Mexico City",
+        "ICE detention center exterior United States",
+        "US Mexican border security"
+      ]
+    },
+    "imagem_tentativas": 0,
+    "imagem_ultima_tentativa_em": null,
+    "selo_ia": "Conteúdo redigido com auxílio de inteligência artificial, a partir de fontes verificadas",
+    "traducoes": {
+      "es": {
+        "titulo": "México exige investigación sobre muerte de migrante en ICE",
+        "lead": "El gobierno mexicano exigió una investigación rigurosa tras la muerte de un ciudadano bajo custodia del ICE en Tennessee, reavivando el debate sobre el trato a migrantes en EE.UU."
+      },
+      "en": {
+        "titulo": "Mexico demands probe into migrant death in ICE custody",
+        "lead": "The Mexican government demanded a thorough investigation after a citizen died in ICE custody in Tennessee, reigniting debate over migrant treatment in the US."
+      }
+    },
+    "atualizacao_de": null
+  },
+  {
     "id": "5d242b7e-b399-4680-b89a-d46e5abab025",
     "titulo": "Casa três andares desaba em Franco da Rocha; adolescente salva",
     "lead": "Uma casa de três andares desabou na madrugada de 23 de dezembro em Franco da Rocha, na Grande São Paulo, e uma adolescente de 17 anos foi a única pessoa encontrada viva até agora.",
