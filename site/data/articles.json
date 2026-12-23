@@ -1,5 +1,65 @@
 [
   {
+    "id": "09e2411f-731a-498d-b7c7-e41560b71bc0",
+    "titulo": "Perú abre puertos a Bolívia para ruta comercial a Ásia",
+    "lead": "O governo peruano propôs usar seus portos do Pacífico para facilitar exportações bolivianas, criando uma nova conexão marítima que pode encurtar o caminho da Bolívia até os mercados asiáticos.",
+    "categoria": "Economia",
+    "pais": "Perú",
+    "publicado_em": "2026-12-23T00:00:19.222336+00:00",
+    "fontes": [
+      "GDELT"
+    ],
+    "url_fonte_original": "https://eju.tv/2026/12/peru-ofrece-sus-puertos-a-bolivia-para-impulsar-el-comercio-exterior-y-abrir-una-ruta-hacia-asia/",
+    "imagem": {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fb/Carta_do_porto_de_Callao_e_da_costa_vizinha%2C_Leipzig%2C_1751%2C_vol._IX%2C_XXV.jpg/1280px-Carta_do_porto_de_Callao_e_da_costa_vizinha%2C_Leipzig%2C_1751%2C_vol._IX%2C_XXV.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "fonte": "Wikimedia Commons",
+      "licenca": "Public domain",
+      "licenca_url": "",
+      "nivel_licenca": "sem_restricoes",
+      "tipo_busca": "entidade",
+      "autor": "Unknown engraver Unknown engraver",
+      "url_pagina": "https://commons.wikimedia.org/wiki/File:Carta_do_porto_de_Callao_e_da_costa_vizinha,_Leipzig,_1751,_vol._IX,_XXV.jpg",
+      "entidade": "Porto de Callao",
+      "verificada_em": "2026-12-23",
+      "photographer": "Unknown engraver Unknown engraver",
+      "photographer_url": "https://commons.wikimedia.org/wiki/File:Carta_do_porto_de_Callao_e_da_costa_vizinha,_Leipzig,_1751,_vol._IX,_XXV.jpg",
+      "pexels_url": "https://commons.wikimedia.org/wiki/File:Carta_do_porto_de_Callao_e_da_costa_vizinha,_Leipzig,_1751,_vol._IX,_XXV.jpg",
+      "fonte_nome": "Wikimedia Commons",
+      "fonte_url": "https://commons.wikimedia.org/wiki/File:Carta_do_porto_de_Callao_e_da_costa_vizinha,_Leipzig,_1751,_vol._IX,_XXV.jpg"
+    },
+    "imagem_busca": {
+      "entidades": [
+        "Porto de Callao",
+        "Presidente do Peru",
+        "Presidente da Bolívia"
+      ],
+      "lugares": [
+        "Porto de Callao",
+        "Lima",
+        "La Paz"
+      ],
+      "palavras_chave": [
+        "Peru Bolivia trade port access",
+        "Peru Pacific ports",
+        "Bolivia landlocked trade route"
+      ]
+    },
+    "imagem_tentativas": 0,
+    "imagem_ultima_tentativa_em": null,
+    "selo_ia": "Conteúdo redigido com auxílio de inteligência artificial, a partir de fontes verificadas",
+    "traducoes": {
+      "es": {
+        "titulo": "Perú abre puertos a Bolivia para ruta comercial a Asia",
+        "lead": "El gobierno peruano propuso usar sus puertos del Pacífico para facilitar exportaciones bolivianas, creando una nueva conexión marítima que puede acortar el camino de Bolivia hacia los mercados asiáticos."
+      },
+      "en": {
+        "titulo": "Peru Opens Ports to Bolivia for Asian Trade Route",
+        "lead": "The Peruvian government has proposed using its Pacific ports to facilitate Bolivian exports, creating a new maritime link that could shorten Bolivia's path to Asian markets."
+      }
+    },
+    "atualizacao_de": null
+  },
+  {
     "id": "664db0be-f8e2-4a40-9f3f-8c6b0a1cbb53",
     "titulo": "EUA iniciam exercícios militares perto de Cuba",
     "lead": "Os Estados Unidos começaram exercícios militares nas proximidades cubanas, intensificando as tensões já existentes entre Washington e Havana e gerando preocupação nos países vizinhos do Caribe.",
