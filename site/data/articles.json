@@ -1,5 +1,63 @@
 [
   {
+    "id": "0b8dda4e-9fc7-4e30-b51b-688331212cf5",
+    "titulo": "Lula confirma 18 ministros e amplia base para 2027",
+    "lead": "Novos anúncios incluem Camilo Santana na Casa Civil e Gleisi Hoffmann na pasta social. A estratégia busca blindar o governo contra um Congresso mais hostil a partir de janeiro.",
+    "categoria": "Política",
+    "pais": "Brasil",
+    "publicado_em": "2026-12-24T03:02:42.257110+00:00",
+    "fontes": [
+      "Agência Brasil"
+    ],
+    "url_fonte_original": "https://agenciabrasil.ebc.com.br/politica/noticia/2026-12/camilo-santana-assume-casa-civil-lula-anuncia-mais-nove-ministros",
+    "imagem": {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/33/Anuncio_Rio2016.jpg/1280px-Anuncio_Rio2016.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "fonte": "Wikimedia Commons",
+      "licenca": "CC BY 3.0 br",
+      "licenca_url": "https://creativecommons.org/licenses/by/3.0/br/deed.en",
+      "nivel_licenca": "cc_by",
+      "tipo_busca": "entidade",
+      "autor": "Ricardo Stuckert (Presidency of the Republic)",
+      "url_pagina": "https://commons.wikimedia.org/wiki/File:Anuncio_Rio2016.jpg",
+      "entidade": "Luiz Inácio Lula da Silva",
+      "verificada_em": "2026-12-24",
+      "photographer": "Ricardo Stuckert (Presidency of the Republic)",
+      "photographer_url": "https://commons.wikimedia.org/wiki/File:Anuncio_Rio2016.jpg",
+      "pexels_url": "https://commons.wikimedia.org/wiki/File:Anuncio_Rio2016.jpg",
+      "fonte_nome": "Wikimedia Commons",
+      "fonte_url": "https://commons.wikimedia.org/wiki/File:Anuncio_Rio2016.jpg"
+    },
+    "imagem_busca": {
+      "entidades": [
+        "Palácio do Planalto",
+        "Luiz Inácio Lula da Silva"
+      ],
+      "lugares": [
+        "Palácio do Planalto",
+        "Brasília"
+      ],
+      "palavras_chave": [
+        "Brazil Planalto Palace government announcement",
+        "Brazilian president cabinet meeting",
+        "Brazil politics government officials"
+      ]
+    },
+    "imagem_tentativas": 0,
+    "imagem_ultima_tentativa_em": null,
+    "selo_ia": "Conteúdo redigido com auxílio de inteligência artificial, a partir de fontes verificadas",
+    "traducoes": {
+      "es": {
+        "titulo": "Lula confirma 18 ministros y amplía base para 2027",
+        "lead": "Nuevos anuncios incluyen a Camilo Santana en Casa Civil y a Gleisi Hoffmann en la cartera social. La estrategia busca blindar al gobierno ante un Congreso más hostil a partir de enero."
+      },
+      "en": {
+        "titulo": "Lula confirms 18 ministers, expands base for 2027",
+        "lead": "New announcements include Camilo Santana at the Chief of Staff office and Gleisi Hoffmann in the social ministry. The strategy aims to shield the government from a more hostile Congress starting in January."
+      }
+    },
+    "atualizacao_de": null
+  },
+  {
     "id": "b79303a2-2539-41c5-8798-0e73bb9cd01c",
     "titulo": "Paraguai declara catástrofe climática nacional",
     "lead": "Pedro Alliana mobiliza Forças Armadas para resgates após inundações generalizadas causadas pelo El Niño mais intenso já registrado.",
