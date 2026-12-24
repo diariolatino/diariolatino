@@ -1,0 +1,51 @@
+{
+  "id": "a1cf7246-e989-4563-903a-076b9c35e780",
+  "titulo": "EUA revoga vistos de 20 políticos guatemaltecos",
+  "lead": "O governo dos Estados Unidos retirou os vistos de quatro candidatos à presidência e de outros dezesseis políticos guatemaltecos, medida que pode influenciar a corrida eleitoral no país centro‑americano.",
+  "corpo": "Vinte políticos guatemaltecos perderam, de repente, o direito de entrar nos EUA. A decisão, anunciada pelo Departamento de Estado dos Estados Unidos, abrange quatro candidatos que concorrem à presidência e dezesseis demais figuras ligadas à política nacional. Não foram divulgados detalhes sobre os critérios que motivaram a revogação, mas a medida chegou em um momento de intensas disputas internas, com as eleições presidenciais previstas para 2023.\n\nA ação do governo americano pode alterar o cenário de alianças e estratégias de campanha, já que a impossibilidade de viajar ao exterior impede a participação em eventos diplomáticos e de arrecadação de recursos no exterior. Analistas regionais apontam que a medida pode ser vista como um alerta sobre questões de integridade ou de políticas externas, embora nenhum motivo específico tenha sido oficialmente comunicado.\n\nOrganizações de direitos humanos e partidos de oposição já se manifestaram, pedindo transparência e questionando se a medida respeita os princípios de soberania nacional. Enquanto isso, a Embaixada dos Estados Unidos em Cidade da Guatemala permanece em silêncio sobre eventuais processos de recurso por parte dos afetados.\n\nO impacto imediato se concentra nas campanhas dos candidatos, que terão de reavaliar suas agendas de viagem e buscar apoio interno. Observadores internacionais monitoram a situação, pois qualquer mudança no quadro de candidatos pode reverberar nas relações comerciais e de cooperação entre Guatemala e Estados Unidos nos próximos meses.",
+  "categoria": "Política",
+  "pais": "Guatemala",
+  "publicado_em": "2026-12-24T21:47:52.121196+00:00",
+  "fontes": [
+    "GDELT"
+  ],
+  "url_fonte_original": "https://www.biobiochile.cl/noticias/internacional/eeuu/2026/12/24/eeuu-retira-la-visa-a-cuatro-candidatos-presidenciales-y-a-otros-16-politicos-en-guatemala.shtml",
+  "imagem": {
+    "url": "https://images.pexels.com/photos/8061992/pexels-photo-8061992.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
+    "photographer": "Borys Zaitsev",
+    "photographer_url": "https://www.pexels.com/@mrborys",
+    "fonte_nome": "Pexels",
+    "fonte_url": "https://www.pexels.com/photo/close-up-shot-of-passports-and-bills-8061992/"
+  },
+  "imagem_busca": {
+    "entidades": [
+      "Embaixada dos Estados Unidos em Cidade da Guatemala",
+      "Congresso da Guatemala"
+    ],
+    "lugares": [
+      "Embaixada dos Estados Unidos, Cidade da Guatemala",
+      "Cidade da Guatemala"
+    ],
+    "palavras_chave": [
+      "Guatemala US visa revocation",
+      "Guatemala politicians US embassy",
+      "Guatemala political rally"
+    ]
+  },
+  "imagem_tentativas": 0,
+  "imagem_ultima_tentativa_em": null,
+  "selo_ia": "Conteúdo redigido com auxílio de inteligência artificial, a partir de fontes verificadas",
+  "traducoes": {
+    "es": {
+      "titulo": "EEUU revoca visas de 20 políticos guatemaltecos",
+      "lead": "El gobierno de los Estados Unidos retiró las visas de cuatro candidatos a la presidencia y de otros dieciséis políticos guatemaltecos, medida que podría influir en la contienda electoral del país centroamericano.",
+      "corpo": "Veinte políticos guatemaltecos perdieron, de repente, el derecho a entrar en EE. UU. La decisión, anunciada por el Departamento de Estado estadounidense, abarca a cuatro candidatos que compiten por la presidencia y a dieciséis figuras más vinculadas a la política nacional. No se divulgaron detalles sobre los criterios que motivaron la revocación, pero la medida llegó en un momento de intensas disputas internas, con elecciones presidenciales previstas para 2023.\n\nLa acción del gobierno americano puede alterar el escenario de alianzas y estrategias de campaña, ya que la imposibilidad de viajar al exterior impide la participación en eventos diplomáticos y de recaudación de fondos en el exterior. Analistas regionales señalan que la medida podría interpretarse como una alerta sobre cuestiones de integridad o de políticas externas, aunque no se ha comunicado oficialmente ningún motivo específico.\n\nOrganizaciones de derechos humanos y partidos de oposición ya se han manifestado, pidiendo transparencia y cuestionando si la medida respeta los principios de soberanía nacional. Mientras tanto, la Embajada de EE. UU. en Ciudad de Guatemala permanece en silencio sobre posibles procesos de recurso por parte de los afectados.\n\nEl impacto inmediato se concentra en las campañas de los candidatos, que tendrán que reevaluar sus agendas de viaje y buscar apoyo interno. Observadores internacionales monitorean la situación, pues cualquier cambio en el cuadro de candidatos podría repercutir en las relaciones comerciales y de cooperación entre Guatemala y EE. UU. en los próximos meses."
+    },
+    "en": {
+      "titulo": "US revokes visas of 20 Guatemalan politicians",
+      "lead": "The United States government withdrew the visas of four presidential candidates and another sixteen Guatemalan politicians, a move that could affect the electoral race in the Central American nation.",
+      "corpo": "Twenty Guatemalan politicians suddenly lost their right to enter the United States. The decision, announced by the U.S. State Department, includes four candidates running for president and sixteen other figures tied to national politics. No details were released about the criteria that prompted the revocation, but the measure arrived amid intense internal disputes, with presidential elections slated for 2023.\n\nThe American action could reshape alliance patterns and campaign strategies, as the inability to travel abroad blocks participation in diplomatic events and overseas fundraising. Regional analysts note the measure may be seen as a warning on integrity or foreign‑policy issues, although no specific reason has been officially stated.\n\nHuman‑rights groups and opposition parties have already spoken out, demanding transparency and questioning whether the step respects national sovereignty. Meanwhile, the U.S. Embassy in Guatemala City remains silent on any appeal processes by those affected.\n\nThe immediate impact focuses on the candidates' campaigns, which will have to reassess travel plans and seek domestic support. International observers are watching the situation, as any shift in the candidate lineup could reverberate in trade and cooperation ties between Guatemala and the United States in the coming months."
+    }
+  },
+  "atualizacao_de": null
+}

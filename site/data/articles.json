@@ -1,5 +1,53 @@
 [
   {
+    "id": "a1cf7246-e989-4563-903a-076b9c35e780",
+    "titulo": "EUA revoga vistos de 20 políticos guatemaltecos",
+    "lead": "O governo dos Estados Unidos retirou os vistos de quatro candidatos à presidência e de outros dezesseis políticos guatemaltecos, medida que pode influenciar a corrida eleitoral no país centro‑americano.",
+    "categoria": "Política",
+    "pais": "Guatemala",
+    "publicado_em": "2026-12-24T21:47:52.121196+00:00",
+    "fontes": [
+      "GDELT"
+    ],
+    "url_fonte_original": "https://www.biobiochile.cl/noticias/internacional/eeuu/2026/12/24/eeuu-retira-la-visa-a-cuatro-candidatos-presidenciales-y-a-otros-16-politicos-en-guatemala.shtml",
+    "imagem": {
+      "url": "https://images.pexels.com/photos/8061992/pexels-photo-8061992.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
+      "photographer": "Borys Zaitsev",
+      "photographer_url": "https://www.pexels.com/@mrborys",
+      "fonte_nome": "Pexels",
+      "fonte_url": "https://www.pexels.com/photo/close-up-shot-of-passports-and-bills-8061992/"
+    },
+    "imagem_busca": {
+      "entidades": [
+        "Embaixada dos Estados Unidos em Cidade da Guatemala",
+        "Congresso da Guatemala"
+      ],
+      "lugares": [
+        "Embaixada dos Estados Unidos, Cidade da Guatemala",
+        "Cidade da Guatemala"
+      ],
+      "palavras_chave": [
+        "Guatemala US visa revocation",
+        "Guatemala politicians US embassy",
+        "Guatemala political rally"
+      ]
+    },
+    "imagem_tentativas": 0,
+    "imagem_ultima_tentativa_em": null,
+    "selo_ia": "Conteúdo redigido com auxílio de inteligência artificial, a partir de fontes verificadas",
+    "traducoes": {
+      "es": {
+        "titulo": "EEUU revoca visas de 20 políticos guatemaltecos",
+        "lead": "El gobierno de los Estados Unidos retiró las visas de cuatro candidatos a la presidencia y de otros dieciséis políticos guatemaltecos, medida que podría influir en la contienda electoral del país centroamericano."
+      },
+      "en": {
+        "titulo": "US revokes visas of 20 Guatemalan politicians",
+        "lead": "The United States government withdrew the visas of four presidential candidates and another sixteen Guatemalan politicians, a move that could affect the electoral race in the Central American nation."
+      }
+    },
+    "atualizacao_de": null
+  },
+  {
     "id": "a19423a4-c008-4e77-a9a6-db3bae1e37e7",
     "titulo": "Catherine Pollard assume interinato na ONU",
     "lead": "A diplomata da Guiana Francesa assume o comando interino da ONU após a saída de Guterres, marcando um momento de transição institucional.",
