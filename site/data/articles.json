@@ -1,5 +1,54 @@
 [
   {
+    "id": "a19423a4-c008-4e77-a9a6-db3bae1e37e7",
+    "titulo": "Catherine Pollard assume interinato na ONU",
+    "lead": "A diplomata da Guiana Francesa assume o comando interino da ONU após a saída de Guterres, marcando um momento de transição institucional.",
+    "categoria": "Política",
+    "pais": "América Latina",
+    "publicado_em": "2026-12-24T16:58:23.652074+00:00",
+    "fontes": [
+      "GDELT"
+    ],
+    "url_fonte_original": "https://www.14ymedio.com/internacional/guyanesa-sera-catherine-pollard-secretaria_1_1134825.html",
+    "imagem": {
+      "url": "https://images.pexels.com/photos/16380789/pexels-photo-16380789.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
+      "photographer": "Sam Jotham Sutharson",
+      "photographer_url": "https://www.pexels.com/@jothamsutharson",
+      "fonte_nome": "Pexels",
+      "fonte_url": "https://www.pexels.com/photo/skyscrapers-on-sea-coast-of-manhattan-16380789/"
+    },
+    "imagem_busca": {
+      "entidades": [
+        "Catherine Pollard",
+        "Secretaria Geral da ONU",
+        "Sede das Nações Unidas"
+      ],
+      "lugares": [
+        "Sede das Nações Unidas",
+        "Nova York"
+      ],
+      "palavras_chave": [
+        "United Nations headquarters New York aerial view",
+        "UN General Assembly hall with flags",
+        "Diplomatic meeting at international organization"
+      ]
+    },
+    "imagem_tentativas": 0,
+    "imagem_ultima_tentativa_em": null,
+    "selo_ia": "Conteúdo redigido com auxílio de inteligência artificial, a partir de fontes verificadas",
+    "traducoes": {
+      "es": {
+        "titulo": "Catherine Pollard asume interinato en la ONU",
+        "lead": "La diplomática de Guayana Francesa asume el mando interino de la ONU tras la salida de Guterres, marcando un momento de transición institucional."
+      },
+      "en": {
+        "titulo": "Catherine Pollard takes over UN interim role",
+        "lead": "The diplomat from French Guiana assumes interim command of the UN following Guterres' departure, marking an institutional transition moment."
+      }
+    },
+    "atualizacao_de": null
+  },
+  {
     "id": "4d28fb25-a686-4cec-a2fc-5ff2eafe30e7",
     "titulo": "Moraes reduz pena de mais 50 condenados do 8 de Janeiro",
     "lead": "Ministro do STF despachou novos recálculos que beneficiam 220 réus dos atos golpistas, aplicando a Lei da Dosimetria aprovada recentemente pelo plenário.",
