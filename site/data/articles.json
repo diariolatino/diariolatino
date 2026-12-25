@@ -1,5 +1,53 @@
 [
   {
+    "id": "8e94daff-d6e1-48fe-9e3f-fde0199d10b2",
+    "titulo": "ONU alerta: El Niño atinge pico e ameaça verão argentino",
+    "lead": "A Organização das Nações Unidas avisou que o fenómeno El Niño está quase em sua máxima intensidade, o que pode trazer condições climáticas extremas ao verão da Argentina, afetando população e agricultura.",
+    "categoria": "Ciência & Ambiente",
+    "pais": "Argentina",
+    "publicado_em": "2026-12-25T08:29:52.066076+00:00",
+    "fontes": [
+      "GDELT"
+    ],
+    "url_fonte_original": "https://eleconomista.com.ar/actualidad/el-nino-acerca-su-maxima-potencia-advertencia-onu-pone-alerta-verano-argentino-n100823",
+    "imagem": {
+      "url": "https://images.pexels.com/photos/30596216/pexels-photo-30596216.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
+      "photographer": "Zelch Csaba",
+      "photographer_url": "https://www.pexels.com/@zelch",
+      "fonte_nome": "Pexels",
+      "fonte_url": "https://www.pexels.com/photo/satellite-view-of-earth-highlighting-south-america-30596216/"
+    },
+    "imagem_busca": {
+      "entidades": [
+        "Organização das Nações Unidas",
+        "Instituto Nacional de Meteorologia da Argentina"
+      ],
+      "lugares": [
+        "Buenos Aires",
+        "Argentina"
+      ],
+      "palavras_chave": [
+        "Argentina El Niño summer 2024",
+        "UN climate warning",
+        "South America weather pattern"
+      ]
+    },
+    "imagem_tentativas": 0,
+    "imagem_ultima_tentativa_em": null,
+    "selo_ia": "Conteúdo redigido com auxílio de inteligência artificial, a partir de fontes verificadas",
+    "traducoes": {
+      "es": {
+        "titulo": "ONU alerta: El Niño alcanza su pico y amenaza el verano argentino",
+        "lead": "La Organización de las Naciones Unidas advirtió que el fenómeno El Niño está casi en su máxima intensidad, lo que podría traer condiciones climáticas extremas al verano de Argentina, afectando a la población y la agricultura."
+      },
+      "en": {
+        "titulo": "UN warns: El Niño peaks, threatens Argentine summer",
+        "lead": "The United Nations warned that the El Niño phenomenon is nearing its maximum intensity, which could bring extreme weather conditions to Argentina's summer, affecting the population and agriculture."
+      }
+    },
+    "atualizacao_de": null
+  },
+  {
     "id": "a9fe5cf2-76d4-420e-a8bf-b7d8fc9de208",
     "titulo": "Suspeito de ataques em Brasília é preso com fuzil",
     "lead": "Um integrante de grupo investigado foi detido em Diadema carregando fuzil e explosivos, supostamente para executar atentados contra autoridades na capital federal antes da posse presidencial.",

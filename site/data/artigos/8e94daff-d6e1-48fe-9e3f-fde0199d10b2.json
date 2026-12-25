@@ -1,0 +1,51 @@
+{
+  "id": "8e94daff-d6e1-48fe-9e3f-fde0199d10b2",
+  "titulo": "ONU alerta: El Niño atinge pico e ameaça verão argentino",
+  "lead": "A Organização das Nações Unidas avisou que o fenómeno El Niño está quase em sua máxima intensidade, o que pode trazer condições climáticas extremas ao verão da Argentina, afetando população e agricultura.",
+  "corpo": "Com a temperatura da superfície do Pacífico equatorial subindo a níveis inéditos, o El Niño se aproxima de seu ápice, de acordo com o alerta emitido pela ONU. O organismo internacional destacou que a fase mais forte do fenômeno pode coincidir com os meses de calor intenso na Argentina, ampliando riscos de ondas de calor, chuvas intensas e possíveis inundações.\n\nEspecialistas apontam que a combinação de calor extremo e precipitação irregular pode pressionar a produção agrícola, sobretudo nas regiões produtoras de soja e milho, além de elevar a demanda por energia elétrica. As autoridades argentinas já monitoram a situação e preparam planos de contingência para setores vulneráveis, como saúde pública e abastecimento de água.\n\nA ONU ressaltou a necessidade de cooperação regional para compartilhar dados meteorológicos e estratégias de mitigação, reforçando que eventos climáticos como o El Niño têm impactos transfronteiriços na América do Sul. Enquanto isso, a população é incentivada a adotar medidas preventivas, como evitar exposição prolongada ao sol nos horários de pico e acompanhar as orientações dos serviços de meteorologia.\n\nEmbora ainda não haja previsões definitivas sobre a duração exata do pico, o alerta serve como um chamado à ação para governos, agricultores e cidadãos, buscando reduzir possíveis danos e garantir a resiliência das comunidades durante o verão que se aproxima.",
+  "categoria": "Ciência & Ambiente",
+  "pais": "Argentina",
+  "publicado_em": "2026-12-25T08:29:52.066076+00:00",
+  "fontes": [
+    "GDELT"
+  ],
+  "url_fonte_original": "https://eleconomista.com.ar/actualidad/el-nino-acerca-su-maxima-potencia-advertencia-onu-pone-alerta-verano-argentino-n100823",
+  "imagem": {
+    "url": "https://images.pexels.com/photos/30596216/pexels-photo-30596216.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
+    "photographer": "Zelch Csaba",
+    "photographer_url": "https://www.pexels.com/@zelch",
+    "fonte_nome": "Pexels",
+    "fonte_url": "https://www.pexels.com/photo/satellite-view-of-earth-highlighting-south-america-30596216/"
+  },
+  "imagem_busca": {
+    "entidades": [
+      "Organização das Nações Unidas",
+      "Instituto Nacional de Meteorologia da Argentina"
+    ],
+    "lugares": [
+      "Buenos Aires",
+      "Argentina"
+    ],
+    "palavras_chave": [
+      "Argentina El Niño summer 2024",
+      "UN climate warning",
+      "South America weather pattern"
+    ]
+  },
+  "imagem_tentativas": 0,
+  "imagem_ultima_tentativa_em": null,
+  "selo_ia": "Conteúdo redigido com auxílio de inteligência artificial, a partir de fontes verificadas",
+  "traducoes": {
+    "es": {
+      "titulo": "ONU alerta: El Niño alcanza su pico y amenaza el verano argentino",
+      "lead": "La Organización de las Naciones Unidas advirtió que el fenómeno El Niño está casi en su máxima intensidad, lo que podría traer condiciones climáticas extremas al verano de Argentina, afectando a la población y la agricultura.",
+      "corpo": "Con la temperatura de la superficie del Pacífico ecuatorial alcanzando niveles sin precedentes, el El Niño se acerca a su punto máximo, según el aviso emitido por la ONU. El organismo internacional destacó que la fase más fuerte del fenómeno podría coincidir con los meses de calor intenso en Argentina, aumentando los riesgos de olas de calor, lluvias intensas y posibles inundaciones.\n\nLos expertos señalan que la combinación de calor extremo y precipitación irregular puede presionar la producción agrícola, especialmente en las regiones productoras de soja y maíz, además de elevar la demanda de energía eléctrica. Las autoridades argentinas ya están monitoreando la situación y preparando planes de contingencia para sectores vulnerables, como la salud pública y el suministro de agua.\n\nLa ONU subrayó la necesidad de cooperación regional para compartir datos meteorológicos y estrategias de mitigación, reforzando que eventos climáticos como el El Niño tienen impactos transfronterizos en América del Sur. Mientras tanto, se insta a la población a adoptar medidas preventivas, como evitar la exposición prolongada al sol en las horas pico y seguir las orientaciones de los servicios meteorológicos.\n\nAunque aún no hay pronósticos definitivos sobre la duración exacta del pico, la alerta sirve como un llamado a la acción para gobiernos, agricultores y ciudadanos, buscando reducir posibles daños y garantizar la resiliencia de las comunidades durante el verano que se avecina."
+    },
+    "en": {
+      "titulo": "UN warns: El Niño peaks, threatens Argentine summer",
+      "lead": "The United Nations warned that the El Niño phenomenon is nearing its maximum intensity, which could bring extreme weather conditions to Argentina's summer, affecting the population and agriculture.",
+      "corpo": "With the equatorial Pacific sea surface temperature soaring to unprecedented levels, El Niño is nearing its apex, according to the warning issued by the UN. The international body highlighted that the strongest phase of the phenomenon could coincide with the hot summer months in Argentina, amplifying risks of heat waves, heavy rains, and possible flooding.\n\nExperts note that the mix of extreme heat and irregular precipitation could strain agricultural output, especially in soy and corn‑producing regions, and increase electricity demand. Argentine authorities are already monitoring the situation and preparing contingency plans for vulnerable sectors such as public health and water supply.\n\nThe UN emphasized the need for regional cooperation to share meteorological data and mitigation strategies, underscoring that climate events like El Niño have cross‑border impacts across South America. Meanwhile, citizens are urged to take preventive measures, like avoiding prolonged sun exposure during peak hours and following guidance from weather services.\n\nWhile definitive forecasts on the exact duration of the peak are still pending, the warning serves as a call to action for governments, farmers and citizens alike, aiming to lessen potential damage and ensure community resilience during the approaching summer."
+    }
+  },
+  "atualizacao_de": null
+}
