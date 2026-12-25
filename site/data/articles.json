@@ -1,5 +1,55 @@
 [
   {
+    "id": "3ab4cf3b-6d57-4a99-a90d-4af92017ffd6",
+    "titulo": "Trump pode autorizar ataque a Cuba em semanas",
+    "lead": "O presidente dos EUA mudou o tom e sugeriu que uma decisão sobre intervenção militar em Cuba pode sair nas próximas semanas, elevando a tensão na região.",
+    "categoria": "Mundo",
+    "pais": "Cuba",
+    "publicado_em": "2026-12-25T21:03:45.511427+00:00",
+    "fontes": [
+      "GDELT"
+    ],
+    "url_fonte_original": "https://www.menorca.info/actualidad/internacional/2026/12/24/2776731/trump-decidira-proximas-semanas-necesaria-intervencion-militar-cuba.html",
+    "imagem": {
+      "url": "https://images.pexels.com/photos/19300773/pexels-photo-19300773.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
+      "photographer": "Mehmet Turgut  Kirkgoz",
+      "photographer_url": "https://www.pexels.com/@tkirkgoz",
+      "fonte_nome": "Pexels",
+      "fonte_url": "https://www.pexels.com/photo/rickshaw-and-vintage-cars-in-town-19300773/"
+    },
+    "imagem_busca": {
+      "entidades": [
+        "Cuba",
+        "Estados Unidos",
+        "Caribe"
+      ],
+      "lugares": [
+        "Havana",
+        "Caribe",
+        "América Latina"
+      ],
+      "palavras_chave": [
+        "Cuba Havana old city street",
+        "Cuba flag and US flag",
+        "military base aerial view"
+      ]
+    },
+    "imagem_tentativas": 0,
+    "imagem_ultima_tentativa_em": null,
+    "selo_ia": "Conteúdo redigido com auxílio de inteligência artificial, a partir de fontes verificadas",
+    "traducoes": {
+      "es": {
+        "titulo": "Trump podría autorizar ataque a Cuba en semanas",
+        "lead": "El presidente de EE.UU. cambió el tono y sugirió que una decisión sobre intervención militar en Cuba podría salir en las próximas semanas, elevando la tensión en la región."
+      },
+      "en": {
+        "titulo": "Trump may authorize Cuba attack within weeks",
+        "lead": "The US president shifted tone, suggesting a decision on military intervention in Cuba could come within weeks, raising regional tensions."
+      }
+    },
+    "atualizacao_de": "f0ef3c41-f8af-46f2-98e0-ddf564fb1911"
+  },
+  {
     "id": "543b87d1-cdaf-4262-9c27-3d97e9891ae7",
     "titulo": "Salário mínimo de 2027 será de R$ 1.743",
     "lead": "Presidência oficializou o novo piso salarial, que representa um ganho real de 7,5% para trabalhadores e beneficiários de aposentadorias.",

@@ -1,0 +1,53 @@
+{
+  "id": "3ab4cf3b-6d57-4a99-a90d-4af92017ffd6",
+  "titulo": "Trump pode autorizar ataque a Cuba em semanas",
+  "lead": "O presidente dos EUA mudou o tom e sugeriu que uma decisão sobre intervenção militar em Cuba pode sair nas próximas semanas, elevando a tensão na região.",
+  "corpo": "A incerteza sobre o futuro da ilha caribenha aumentou após a mais recente declaração de Donald Trump. Ao contrário de afirmações anteriores que descartavam um ataque iminente, o mandatário norte-americano indicou que a avaliação da necessidade de uma ação militar será concluída em breve.\n\nSegundo a informação, a decisão final sobre se a intervenção é necessária ocorrerá nas próximas semanas. Essa mudança de postura retira a garantia de uma pausa nas tensões e coloca a comunidade internacional em estado de alerta.\n\nPara a América Latina, a possibilidade de um conflito no Caribe representa um risco geopolítico direto, podendo afetar rotas de navegação, fluxos migratórios e a estabilidade econômica dos vizinhos de Cuba. A região observa com cautela os próximos passos da administração dos EUA.",
+  "categoria": "Mundo",
+  "pais": "Cuba",
+  "publicado_em": "2026-12-25T21:03:45.511427+00:00",
+  "fontes": [
+    "GDELT"
+  ],
+  "url_fonte_original": "https://www.menorca.info/actualidad/internacional/2026/12/24/2776731/trump-decidira-proximas-semanas-necesaria-intervencion-militar-cuba.html",
+  "imagem": {
+    "url": "https://images.pexels.com/photos/19300773/pexels-photo-19300773.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
+    "photographer": "Mehmet Turgut  Kirkgoz",
+    "photographer_url": "https://www.pexels.com/@tkirkgoz",
+    "fonte_nome": "Pexels",
+    "fonte_url": "https://www.pexels.com/photo/rickshaw-and-vintage-cars-in-town-19300773/"
+  },
+  "imagem_busca": {
+    "entidades": [
+      "Cuba",
+      "Estados Unidos",
+      "Caribe"
+    ],
+    "lugares": [
+      "Havana",
+      "Caribe",
+      "América Latina"
+    ],
+    "palavras_chave": [
+      "Cuba Havana old city street",
+      "Cuba flag and US flag",
+      "military base aerial view"
+    ]
+  },
+  "imagem_tentativas": 0,
+  "imagem_ultima_tentativa_em": null,
+  "selo_ia": "Conteúdo redigido com auxílio de inteligência artificial, a partir de fontes verificadas",
+  "traducoes": {
+    "es": {
+      "titulo": "Trump podría autorizar ataque a Cuba en semanas",
+      "lead": "El presidente de EE.UU. cambió el tono y sugirió que una decisión sobre intervención militar en Cuba podría salir en las próximas semanas, elevando la tensión en la región.",
+      "corpo": "La incertidumbre sobre el futuro de la isla caribeña aumentó tras la más reciente declaración de Donald Trump. A diferencia de afirmaciones anteriores que descartaban un ataque inminente, el mandatario estadounidense indicó que la evaluación de la necesidad de una acción militar se concluirá pronto.\n\nSegún la información, la decisión final sobre si la intervención es necesaria ocurrirá en las próximas semanas. Este cambio de postura retira la garantía de una pausa en las tensiones y coloca a la comunidad internacional en estado de alerta.\n\nPara América Latina, la posibilidad de un conflicto en el Caribe representa un riesgo geopolítico directo, pudiendo afectar rutas de navegación, flujos migratorios y la estabilidad económica de los vecinos de Cuba. La región observa con cautela los próximos pasos de la administración de EE.UU."
+    },
+    "en": {
+      "titulo": "Trump may authorize Cuba attack within weeks",
+      "lead": "The US president shifted tone, suggesting a decision on military intervention in Cuba could come within weeks, raising regional tensions.",
+      "corpo": "Uncertainty about the Caribbean island's future grew after Donald Trump's latest statement. Unlike previous remarks that ruled out an imminent attack, the US president indicated that the assessment of whether military action is needed will be concluded soon.\n\nAccording to the report, the final decision on whether intervention is necessary will be made in the coming weeks. This shift in stance removes the guarantee of a pause in tensions and puts the international community on alert.\n\nFor Latin America, the possibility of a conflict in the Caribbean represents a direct geopolitical risk, potentially affecting shipping routes, migration flows, and the economic stability of Cuba's neighbors. The region is watching the next steps of the US administration with caution."
+    }
+  },
+  "atualizacao_de": "f0ef3c41-f8af-46f2-98e0-ddf564fb1911"
+}
