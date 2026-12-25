@@ -1,5 +1,62 @@
 [
   {
+    "id": "a9fe5cf2-76d4-420e-a8bf-b7d8fc9de208",
+    "titulo": "Suspeito de ataques em Brasília é preso com fuzil",
+    "lead": "Um integrante de grupo investigado foi detido em Diadema carregando fuzil e explosivos, supostamente para executar atentados contra autoridades na capital federal antes da posse presidencial.",
+    "categoria": "Segurança",
+    "pais": "Brasil",
+    "publicado_em": "2026-12-25T02:02:34.255086+00:00",
+    "fontes": [
+      "Agência Brasil"
+    ],
+    "url_fonte_original": "https://agenciabrasil.ebc.com.br/geral/noticia/2026-12/suspeito-de-planejar-ataques-em-brasilia-e-preso-com-fuzil-e-explosivo",
+    "imagem": {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/84/Palacio_do_Planalto.jpeg/1280px-Palacio_do_Planalto.jpeg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "fonte": "Wikimedia Commons",
+      "licenca": "Public domain",
+      "licenca_url": "",
+      "nivel_licenca": "sem_restricoes",
+      "tipo_busca": "entidade",
+      "autor": "Annemariebr at English Wikipedia",
+      "url_pagina": "https://commons.wikimedia.org/wiki/File:Palacio_do_Planalto.jpeg",
+      "entidade": "Palácio do Planalto",
+      "verificada_em": "2026-12-25",
+      "photographer": "Annemariebr at English Wikipedia",
+      "photographer_url": "https://commons.wikimedia.org/wiki/File:Palacio_do_Planalto.jpeg",
+      "pexels_url": "https://commons.wikimedia.org/wiki/File:Palacio_do_Planalto.jpeg",
+      "fonte_nome": "Wikimedia Commons",
+      "fonte_url": "https://commons.wikimedia.org/wiki/File:Palacio_do_Planalto.jpeg"
+    },
+    "imagem_busca": {
+      "entidades": [
+        "Polícia Civil do Distrito Federal",
+        "Polícia Federal",
+        "Supremo Tribunal Federal",
+        "Palácio do Planalto"
+      ],
+      "lugares": [],
+      "palavras_chave": [
+        "Diadema police arrest rifle explosive",
+        "Brazil police operation",
+        "Brasília security inauguration"
+      ]
+    },
+    "imagem_tentativas": 0,
+    "imagem_ultima_tentativa_em": null,
+    "selo_ia": "Conteúdo redigido com auxílio de inteligência artificial, a partir de fontes verificadas",
+    "traducoes": {
+      "es": {
+        "titulo": "Presunto atacante en Brasilia detenido con fusil",
+        "lead": "Un integrante de un grupo investigado fue detenido en Diadema portando fusil y explosivos, supuestamente para ejecutar atentados contra autoridades en la capital federal antes de la toma de posesión presidencial."
+      },
+      "en": {
+        "titulo": "Suspect of Brasília attacks arrested with rifle",
+        "lead": "A member of an investigated group was detained in Diadema carrying a rifle and explosives, allegedly to carry out attacks against authorities in the federal capital before the presidential inauguration."
+      }
+    },
+    "atualizacao_de": "44f357ef-b279-45ee-851b-01e4284c2482"
+  },
+  {
     "id": "a1cf7246-e989-4563-903a-076b9c35e780",
     "titulo": "EUA revoga vistos de 20 políticos guatemaltecos",
     "lead": "O governo dos Estados Unidos retirou os vistos de quatro candidatos à presidência e de outros dezesseis políticos guatemaltecos, medida que pode influenciar a corrida eleitoral no país centro‑americano.",
