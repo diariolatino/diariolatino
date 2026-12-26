@@ -1,5 +1,61 @@
 [
   {
+    "id": "62b38d19-2c9a-418f-a101-af650415ecd0",
+    "titulo": "Rio Paraguai bate recorde histórico em Assunção",
+    "lead": "Nível da água supera marca de 1983, elevando risco de alagamentos em bairros baixos da capital paraguaia.",
+    "categoria": "Sociedade",
+    "pais": "Paraguai",
+    "publicado_em": "2026-12-26T00:54:39.340823+00:00",
+    "fontes": [
+      "GDELT"
+    ],
+    "url_fonte_original": "https://www.hoy.com.py/nacionales/2026/12/25/crecida-historica-en-asuncion-el-rio-paraguay-supera-la-marca-de-1983",
+    "imagem": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/8/87/Prefeitura_Municipal_de_Assun%C3%A7%C3%A3o_do_Piau%C3%AD.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "fonte": "Wikimedia Commons",
+      "licenca": "CC0",
+      "licenca_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "nivel_licenca": "sem_restricoes",
+      "tipo_busca": "entidade",
+      "autor": "Brunohbh",
+      "url_pagina": "https://commons.wikimedia.org/wiki/File:Prefeitura_Municipal_de_Assun%C3%A7%C3%A3o_do_Piau%C3%AD.jpg",
+      "entidade": "Assunção",
+      "verificada_em": "2026-12-26",
+      "photographer": "Brunohbh",
+      "photographer_url": "https://commons.wikimedia.org/wiki/File:Prefeitura_Municipal_de_Assun%C3%A7%C3%A3o_do_Piau%C3%AD.jpg",
+      "pexels_url": "https://commons.wikimedia.org/wiki/File:Prefeitura_Municipal_de_Assun%C3%A7%C3%A3o_do_Piau%C3%AD.jpg",
+      "fonte_nome": "Wikimedia Commons",
+      "fonte_url": "https://commons.wikimedia.org/wiki/File:Prefeitura_Municipal_de_Assun%C3%A7%C3%A3o_do_Piau%C3%AD.jpg"
+    },
+    "imagem_busca": {
+      "entidades": [
+        "Rio Paraguai",
+        "Assunção",
+        "Paraguai"
+      ],
+      "lugares": [],
+      "palavras_chave": [
+        "Paraguay Asuncion river flood high water level",
+        "Paraguay river flooding city infrastructure",
+        "South America river flood mud water"
+      ]
+    },
+    "imagem_tentativas": 0,
+    "imagem_ultima_tentativa_em": null,
+    "selo_ia": "Conteúdo redigido com auxílio de inteligência artificial, a partir de fontes verificadas",
+    "traducoes": {
+      "es": {
+        "titulo": "Río Paraguay marca récord histórico en Asunción",
+        "lead": "Nivel del agua supera la marca de 1983, elevando el riesgo de inundaciones en barrios bajos de la capital paraguaya."
+      },
+      "en": {
+        "titulo": "Paraguay River hits historic high in Asuncion",
+        "lead": "Water level surpasses the 1983 mark, raising flood risks in low-lying neighborhoods of the Paraguayan capital."
+      }
+    },
+    "atualizacao_de": null
+  },
+  {
     "id": "3ab4cf3b-6d57-4a99-a90d-4af92017ffd6",
     "titulo": "Trump pode autorizar ataque a Cuba em semanas",
     "lead": "O presidente dos EUA mudou o tom e sugeriu que uma decisão sobre intervenção militar em Cuba pode sair nas próximas semanas, elevando a tensão na região.",

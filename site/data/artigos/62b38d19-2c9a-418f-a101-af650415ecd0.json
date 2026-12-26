@@ -1,0 +1,59 @@
+{
+  "id": "62b38d19-2c9a-418f-a101-af650415ecd0",
+  "titulo": "Rio Paraguai bate recorde histórico em Assunção",
+  "lead": "Nível da água supera marca de 1983, elevando risco de alagamentos em bairros baixos da capital paraguaia.",
+  "corpo": "A água subiu acima do teto histórico. O Rio Paraguai, em seu trecho que corta a capital paraguaia, ultrapassou a cota máxima registrada em 1983, marcando um novo ponto de referência para a cheia no Paraguai.\n\nO fenômeno hidrológico coloca em alerta a população de Assunção, especialmente os moradores de zonas ribeirinhas e bairros de altitude baixa. A superação da marca de quase quatro décadas indica um volume de água sem precedentes recentes, exigindo monitoramento constante das autoridades locais.\n\nA situação reforça a vulnerabilidade da infraestrutura urbana diante de eventos climáticos extremos. Embora não haja relatos imediatos de desabrigados no material fornecido, a elevação histórica do nível do rio é um fator crítico para a segurança pública e a logística local.\n\nO evento ocorre em um contexto de intensificação dos ciclos de chuva na bacia do Prata, que abastece o sistema fluvial. Para o leitor latino-americano, o caso paraguaio serve como exemplo concreto dos impactos locais de mudanças climáticas globais, afetando diretamente a mobilidade e a habitabilidade em grandes centros urbanos da região.",
+  "categoria": "Sociedade",
+  "pais": "Paraguai",
+  "publicado_em": "2026-12-26T00:54:39.340823+00:00",
+  "fontes": [
+    "GDELT"
+  ],
+  "url_fonte_original": "https://www.hoy.com.py/nacionales/2026/12/25/crecida-historica-en-asuncion-el-rio-paraguay-supera-la-marca-de-1983",
+  "imagem": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/8/87/Prefeitura_Municipal_de_Assun%C3%A7%C3%A3o_do_Piau%C3%AD.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "fonte": "Wikimedia Commons",
+    "licenca": "CC0",
+    "licenca_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "nivel_licenca": "sem_restricoes",
+    "tipo_busca": "entidade",
+    "autor": "Brunohbh",
+    "url_pagina": "https://commons.wikimedia.org/wiki/File:Prefeitura_Municipal_de_Assun%C3%A7%C3%A3o_do_Piau%C3%AD.jpg",
+    "entidade": "Assunção",
+    "verificada_em": "2026-12-26",
+    "photographer": "Brunohbh",
+    "photographer_url": "https://commons.wikimedia.org/wiki/File:Prefeitura_Municipal_de_Assun%C3%A7%C3%A3o_do_Piau%C3%AD.jpg",
+    "pexels_url": "https://commons.wikimedia.org/wiki/File:Prefeitura_Municipal_de_Assun%C3%A7%C3%A3o_do_Piau%C3%AD.jpg",
+    "fonte_nome": "Wikimedia Commons",
+    "fonte_url": "https://commons.wikimedia.org/wiki/File:Prefeitura_Municipal_de_Assun%C3%A7%C3%A3o_do_Piau%C3%AD.jpg"
+  },
+  "imagem_busca": {
+    "entidades": [
+      "Rio Paraguai",
+      "Assunção",
+      "Paraguai"
+    ],
+    "lugares": [],
+    "palavras_chave": [
+      "Paraguay Asuncion river flood high water level",
+      "Paraguay river flooding city infrastructure",
+      "South America river flood mud water"
+    ]
+  },
+  "imagem_tentativas": 0,
+  "imagem_ultima_tentativa_em": null,
+  "selo_ia": "Conteúdo redigido com auxílio de inteligência artificial, a partir de fontes verificadas",
+  "traducoes": {
+    "es": {
+      "titulo": "Río Paraguay marca récord histórico en Asunción",
+      "lead": "Nivel del agua supera la marca de 1983, elevando el riesgo de inundaciones en barrios bajos de la capital paraguaya.",
+      "corpo": "El agua subió por encima del techo histórico. El río Paraguay, en su tramo que cruza la capital paraguaya, superó la cota máxima registrada en 1983, marcando un nuevo punto de referencia para la crecida en Paraguay.\n\nEl fenómeno hidrológico pone en alerta a la población de Asunción, especialmente a los residentes de zonas ribereñas y barrios de baja altitud. La superación de la marca de casi cuatro décadas indica un volumen de agua sin precedentes recientes, exigiendo monitoreo constante por parte de las autoridades locales.\n\nLa situación refuerza la vulnerabilidad de la infraestructura urbana frente a eventos climáticos extremos. Aunque no hay reportes inmediatos de desplazados en el material proporcionado, la elevación histórica del nivel del río es un factor crítico para la seguridad pública y la logística local.\n\nEl evento ocurre en un contexto de intensificación de los ciclos de lluvia en la cuenca del Plata, que abastece el sistema fluvial. Para el lector latinoamericano, el caso paraguayo sirve como ejemplo concreto de los impactos locales de los cambios climáticos globales, afectando directamente la movilidad y la habitabilidad en grandes centros urbanos de la región."
+    },
+    "en": {
+      "titulo": "Paraguay River hits historic high in Asuncion",
+      "lead": "Water level surpasses the 1983 mark, raising flood risks in low-lying neighborhoods of the Paraguayan capital.",
+      "corpo": "The water rose above the historical ceiling. The Paraguay River, in the stretch crossing the Paraguayan capital, exceeded the maximum level recorded in 1983, marking a new benchmark for the flood in Paraguay.\n\nThe hydrological phenomenon puts the population of Asuncion on alert, especially residents of riverbank zones and low-altitude neighborhoods. Surpassing the mark of nearly four decades indicates a water volume with no recent precedents, requiring constant monitoring by local authorities.\n\nThe situation reinforces the vulnerability of urban infrastructure to extreme weather events. Although there are no immediate reports of displaced persons in the provided material, the historic rise in river level is a critical factor for public safety and local logistics.\n\nThe event occurs in a context of intensified rainfall cycles in the Plata basin, which supplies the river system. For the Latin American reader, the Paraguayan case serves as a concrete example of the local impacts of global climate change, directly affecting mobility and livability in major urban centers in the region."
+    }
+  },
+  "atualizacao_de": null
+}
