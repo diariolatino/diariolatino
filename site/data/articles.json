@@ -1,5 +1,67 @@
 [
   {
+    "id": "29176bb9-c38d-45b0-ae94-07ab08412e5c",
+    "titulo": "Destróier americano aparece ao largo de Cuba",
+    "lead": "Um destróier da Marinha dos Estados Unidos foi avistado a poucos quilômetros da costa cubana, reacendendo especulações sobre uma possível intervenção militar norte‑americana na ilha.",
+    "categoria": "Política",
+    "pais": "Cuba",
+    "publicado_em": "2026-12-26T18:35:22.132343+00:00",
+    "fontes": [
+      "GDELT"
+    ],
+    "url_fonte_original": "https://www.mundiario.com/internacional/buque-guerra-ee-uu-aparece-frente-cuba-mientras-crece-temor-ataque-militar-trump/20261226033529460649.html",
+    "imagem": {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/74/Starboard_quarter_view_of_the_Brazilian_Navy_replenishment_oiler_Almirante_Gastao_Motta_rendezvous_with_the_US_Navy_destroyer_USS_Comte_de_Grasse_%28DD-974%29_during_the_joint_exercise_-_DPLA_-_5a6288c3ded6319284ad1a73ff187010.jpeg/1280px-thumbnail.jpeg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "fonte": "Wikimedia Commons",
+      "licenca": "Public domain",
+      "licenca_url": "",
+      "nivel_licenca": "sem_restricoes",
+      "tipo_busca": "entidade",
+      "autor": "Department of Defense. American Forces Information Service. Defense Visual Information Center. 1994",
+      "url_pagina": "https://commons.wikimedia.org/wiki/File:Starboard_quarter_view_of_the_Brazilian_Navy_replenishment_oiler_Almirante_Gastao_Motta_rendezvous_with_the_US_Navy_destroyer_USS_Comte_de_Grasse_(DD-974)_during_the_joint_exercise_-_DPLA_-_5a6288c3ded6319284ad1a73ff187010.jpeg",
+      "entidade": "US Navy destroyer",
+      "verificada_em": "2026-12-26",
+      "photographer": "Department of Defense. American Forces Information Service. Defense Visual Information Center. 1994",
+      "photographer_url": "https://commons.wikimedia.org/wiki/File:Starboard_quarter_view_of_the_Brazilian_Navy_replenishment_oiler_Almirante_Gastao_Motta_rendezvous_with_the_US_Navy_destroyer_USS_Comte_de_Grasse_(DD-974)_during_the_joint_exercise_-_DPLA_-_5a6288c3ded6319284ad1a73ff187010.jpeg",
+      "pexels_url": "https://commons.wikimedia.org/wiki/File:Starboard_quarter_view_of_the_Brazilian_Navy_replenishment_oiler_Almirante_Gastao_Motta_rendezvous_with_the_US_Navy_destroyer_USS_Comte_de_Grasse_(DD-974)_during_the_joint_exercise_-_DPLA_-_5a6288c3ded6319284ad1a73ff187010.jpeg",
+      "fonte_nome": "Wikimedia Commons",
+      "fonte_url": "https://commons.wikimedia.org/wiki/File:Starboard_quarter_view_of_the_Brazilian_Navy_replenishment_oiler_Almirante_Gastao_Motta_rendezvous_with_the_US_Navy_destroyer_USS_Comte_de_Grasse_(DD-974)_during_the_joint_exercise_-_DPLA_-_5a6288c3ded6319284ad1a73ff187010.jpeg"
+    },
+    "imagem_busca": {
+      "entidades": [
+        "US Navy destroyer",
+        "US Navy",
+        "Cuban Navy"
+      ],
+      "lugares": [
+        "Caribbean Sea off Havana",
+        "Havana",
+        "Cuba"
+      ],
+      "palavras_chave": [
+        "US Navy destroyer near Cuba",
+        "Cuban coast US warship",
+        "Havana harbor US naval vessel"
+      ]
+    },
+    "imagem_tentativas": 0,
+    "imagem_ultima_tentativa_em": null,
+    "selo_ia": "Conteúdo redigido com auxílio de inteligência artificial, a partir de fontes verificadas",
+    "traducoes": {
+      "es": {
+        "titulo": "Destructor estadounidense aparece frente a Cuba",
+        "lead": "Un destructor de la Marina de EE. UU fue avistado a pocos kilómetros de la costa cubana, reavivando las sospechas de una posible intervención militar norteamericana en la isla.",
+        "es": "Política"
+      },
+      "en": {
+        "titulo": "US destroyer appears off Cuba",
+        "lead": "A United States Navy destroyer was sighted a few kilometres off Cuba’s coast, reigniting speculation about a possible U.S. military intervention on the island again.",
+        "en": "Política"
+      }
+    },
+    "atualizacao_de": null
+  },
+  {
     "id": "87026d35-0ce1-42f1-a255-cbcaf4b258cb",
     "titulo": "Diabetes avança com novas tecnologias e apoio do SUS",
     "lead": "Novas tecnologias de monitoramento e tratamento estão sendo integradas ao Sistema Único de Saúde, ampliando o acesso de pacientes diabéticos a cuidados avançados e reduzindo complicações no Brasil.",
