@@ -1,5 +1,54 @@
 [
   {
+    "id": "87026d35-0ce1-42f1-a255-cbcaf4b258cb",
+    "titulo": "Diabetes avança com novas tecnologias e apoio do SUS",
+    "lead": "Novas tecnologias de monitoramento e tratamento estão sendo integradas ao Sistema Único de Saúde, ampliando o acesso de pacientes diabéticos a cuidados avançados e reduzindo complicações no Brasil.",
+    "categoria": "Sociedade",
+    "pais": "Brasil",
+    "publicado_em": "2026-12-26T13:55:32.760235+00:00",
+    "fontes": [
+      "GDELT"
+    ],
+    "url_fonte_original": "https://tvbrasil.ebc.com.br/reporter-brasil/2026/12/tratamento-do-diabetes-avanca-com-novas-tecnologias-e-apoio-do-sus",
+    "imagem": {
+      "url": "https://images.pexels.com/photos/6942172/pexels-photo-6942172.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
+      "photographer": "Nataliya Vaitkevich",
+      "photographer_url": "https://www.pexels.com/@n-voitkevich",
+      "fonte_nome": "Pexels",
+      "fonte_url": "https://www.pexels.com/photo/sugar-cubes-beside-tape-measure-near-dices-with-letter-on-a-pink-surface-6942172/"
+    },
+    "imagem_busca": {
+      "entidades": [
+        "SUS (Sistema Único de Saúde)",
+        "Ministério da Saúde"
+      ],
+      "lugares": [
+        "Brasília"
+      ],
+      "palavras_chave": [
+        "Brazil diabetes technology program",
+        "SUS health clinic Brazil",
+        "Brazilian diabetic patient monitoring"
+      ]
+    },
+    "imagem_tentativas": 0,
+    "imagem_ultima_tentativa_em": null,
+    "selo_ia": "Conteúdo redigido com auxílio de inteligência artificial, a partir de fontes verificadas",
+    "traducoes": {
+      "es": {
+        "titulo": "Diabetes avanza con nuevas tecnologías y apoyo del SUS",
+        "lead": "Nuevas tecnologías de monitoreo y tratamiento se integran al Sistema Único de Salud, ampliando el acceso de pacientes diabéticos a cuidados avanzados y reduciendo complicaciones en Brasil.",
+        "cuerpo": "Millones de brasileños que viven con diabetes ahora cuentan con dispositivos digitales que miden la glucemia en tiempo real y aplicaciones que envían datos directamente a los profesionales de salud. La iniciativa, divulgada por el programa Repórter Brasil de TV Brasil, destaca que el SUS está financiando la adquisición de estos equipos en las unidades básicas de salud, permitiendo que el tratamiento de alta tecnología llegue a regiones antes desatendidas.\n\nLa asociación involucra laboratorios nacionales e internacionales que adaptaron sus productos a las normas regulatorias brasileñas, garantizando seguridad y eficacia. Los pacientes reportan mayor autonomía, pues pueden ajustar dosis de insulina basándose en información precisa, evitando hospitalizaciones por hipoglucemia o hiperglucemia.\n\nEspecialistas del Ministerio de Salud subrayan que la medida forma parte de un plan más amplio de modernización de la atención primaria, que incluye capacitación de profesionales e integración de historiales electrónicos. El objetivo es reducir la carga económica de la diabetes, que representa uno de los mayores costos del sistema público de salud.\n\nAdemás de la tecnología, el SUS ha ampliado campañas de prevención, educación alimentaria y práctica de actividad física, reforzando la importancia de un manejo integral de la enfermedad. El programa piloto, iniciado en algunas capitales, ya muestra una disminución en las tasas de complicaciones crónicas, como retinopatía y nefropatía, según datos preliminares.\n\nCon la expansión prevista a todo el país en los próximos años, se espera que la combinación de innovación tecnológica y apoyo estatal transforme el panorama de la diabetes en Brasil, ofreciendo a los pacientes una calidad de vida antes inimaginable."
+      },
+      "en": {
+        "titulo": "Diabetes Advances with New Technologies and SUS Support",
+        "lead": "New monitoring and treatment technologies are being integrated into the Unified Health System, expanding diabetic patients' access to advanced care and reducing complications in Brazil.",
+        "cuerpo": "Millions of Brazilians living with diabetes now have digital devices that measure blood glucose in real time and apps that send data directly to health professionals. The initiative, reported by Repórter Brasil on TV Brasil, highlights that SUS is funding the purchase of these devices in primary health units, allowing high‑tech treatment to reach previously underserved regions.\n\nThe partnership involves national and international labs that have adapted their products to Brazilian regulatory standards, ensuring safety and efficacy. Patients report greater autonomy, as they can adjust insulin doses based on precise information, avoiding hospitalizations for hypoglycemia or hyperglycemia.\n\nMinistry of Health experts stress that the measure is part of a broader plan to modernize primary care, including professional training and electronic health‑record integration. The goal is to reduce diabetes’ economic burden, which is one of the public health system’s biggest costs.\n\nBeyond technology, SUS has expanded prevention campaigns, nutritional education and physical‑activity promotion, reinforcing the need for comprehensive disease management. The pilot program, launched in several capitals, already shows a drop in chronic complication rates such as retinopathy and nephropathy, according to preliminary data.\n\nWith nationwide rollout expected in the coming years, the combination of technological innovation and state support is poised to transform Brazil’s diabetes landscape, offering patients a quality of life once unimaginable."
+      }
+    },
+    "atualizacao_de": null
+  },
+  {
     "id": "9bf1e2ce-8e5a-4330-ab79-d438207e00a5",
     "titulo": "Chile processa Anglo American por derrame tóxico em rios",
     "lead": "O governo chileno entrou com ação judicial contra a mineradora Anglo American após a liberação de resíduos tóxicos em dois rios, gerando alerta sanitário e risco à saúde de comunidades ribeirinhas.",
