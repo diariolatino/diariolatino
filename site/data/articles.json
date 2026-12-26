@@ -1,5 +1,61 @@
 [
   {
+    "id": "9bf1e2ce-8e5a-4330-ab79-d438207e00a5",
+    "titulo": "Chile processa Anglo American por derrame tóxico em rios",
+    "lead": "O governo chileno entrou com ação judicial contra a mineradora Anglo American após a liberação de resíduos tóxicos em dois rios, gerando alerta sanitário e risco à saúde de comunidades ribeirinhas.",
+    "categoria": "Ciência & Ambiente",
+    "pais": "Chile",
+    "publicado_em": "2026-12-26T06:55:19.193050+00:00",
+    "fontes": [
+      "GDELT"
+    ],
+    "url_fonte_original": "https://www.eleconomista.com.mx/internacionales/chile-querella-minera-anglo-american-derrame-toxico-dos-rios-20261225-850748.html",
+    "imagem": {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1e/Anglo_American_Club_Z%C3%BCrich_in_1899.jpg/1280px-Anglo_American_Club_Z%C3%BCrich_in_1899.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "fonte": "Wikimedia Commons",
+      "licenca": "Public domain",
+      "licenca_url": "",
+      "nivel_licenca": "sem_restricoes",
+      "tipo_busca": "entidade",
+      "autor": "J. Frey",
+      "url_pagina": "https://commons.wikimedia.org/wiki/File:Anglo_American_Club_Z%C3%BCrich_in_1899.jpg",
+      "entidade": "Anglo American",
+      "verificada_em": "2026-12-26",
+      "photographer": "J. Frey",
+      "photographer_url": "https://commons.wikimedia.org/wiki/File:Anglo_American_Club_Z%C3%BCrich_in_1899.jpg",
+      "pexels_url": "https://commons.wikimedia.org/wiki/File:Anglo_American_Club_Z%C3%BCrich_in_1899.jpg",
+      "fonte_nome": "Wikimedia Commons",
+      "fonte_url": "https://commons.wikimedia.org/wiki/File:Anglo_American_Club_Z%C3%BCrich_in_1899.jpg"
+    },
+    "imagem_busca": {
+      "entidades": [
+        "Anglo American",
+        "Ministério do Meio Ambiente do Chile",
+        "Tribunal de Justiça de Santiago"
+      ],
+      "lugares": [],
+      "palavras_chave": [
+        "Chile Anglo American spill",
+        "Chile river pollution",
+        "Anglo American mining Chile"
+      ]
+    },
+    "imagem_tentativas": 0,
+    "imagem_ultima_tentativa_em": null,
+    "selo_ia": "Conteúdo redigido com auxílio de inteligência artificial, a partir de fontes verificadas",
+    "traducoes": {
+      "es": {
+        "titulo": "Chile demanda a Anglo American por derrame tóxico en ríos",
+        "lead": "El gobierno chileno presentó una demanda judicial contra la minera Anglo American tras la liberación de residuos tóxicos en dos ríos, generando alerta sanitaria y riesgo para comunidades ribereñas."
+      },
+      "en": {
+        "titulo": "Chile sues Anglo American over toxic river spill",
+        "lead": "The Chilean government filed a lawsuit against miner Anglo American after toxic waste was released into two rivers, triggering a health alert and endangering riverside communities."
+      }
+    },
+    "atualizacao_de": null
+  },
+  {
     "id": "62b38d19-2c9a-418f-a101-af650415ecd0",
     "titulo": "Rio Paraguai bate recorde histórico em Assunção",
     "lead": "Nível da água supera marca de 1983, elevando risco de alagamentos em bairros baixos da capital paraguaia.",

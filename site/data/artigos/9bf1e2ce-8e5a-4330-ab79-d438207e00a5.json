@@ -1,0 +1,59 @@
+{
+  "id": "9bf1e2ce-8e5a-4330-ab79-d438207e00a5",
+  "titulo": "Chile processa Anglo American por derrame tóxico em rios",
+  "lead": "O governo chileno entrou com ação judicial contra a mineradora Anglo American após a liberação de resíduos tóxicos em dois rios, gerando alerta sanitário e risco à saúde de comunidades ribeirinhas.",
+  "corpo": "Milhares de litros de resíduos químicos foram despejados nos leitos de dois rios chilenos, provocando um alerta sanitário que culminou na decisão do Estado de processar a Anglo American.\n\nO Ministério do Meio Ambiente, por meio da Procuradoria do Estado, apresentou a queixa formal ao Tribunal de Justiça de Santiago, citando violações da Lei de Proteção Ambiental e exigindo reparação integral dos danos causados.\n\nAutoridades apontam que a contaminação ameaça o abastecimento de água potável de centenas de moradores que dependem dos rios para consumo, agricultura e pesca, além de colocar em risco a biodiversidade local.\n\nA Anglo American ainda não se pronunciou oficialmente sobre o caso, mas representantes da empresa afirmam que irão cooperar com as investigações e que os procedimentos de mitigação já estavam em curso.\n\nO episódio reacende o debate sobre a regulação da mineração no Chile, país que responde por cerca de um terço da produção mundial de cobre, e sobre a necessidade de mecanismos mais rigorosos para prevenir acidentes ambientais que afetam populações vulneráveis.",
+  "categoria": "Ciência & Ambiente",
+  "pais": "Chile",
+  "publicado_em": "2026-12-26T06:55:19.193050+00:00",
+  "fontes": [
+    "GDELT"
+  ],
+  "url_fonte_original": "https://www.eleconomista.com.mx/internacionales/chile-querella-minera-anglo-american-derrame-toxico-dos-rios-20261225-850748.html",
+  "imagem": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1e/Anglo_American_Club_Z%C3%BCrich_in_1899.jpg/1280px-Anglo_American_Club_Z%C3%BCrich_in_1899.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "fonte": "Wikimedia Commons",
+    "licenca": "Public domain",
+    "licenca_url": "",
+    "nivel_licenca": "sem_restricoes",
+    "tipo_busca": "entidade",
+    "autor": "J. Frey",
+    "url_pagina": "https://commons.wikimedia.org/wiki/File:Anglo_American_Club_Z%C3%BCrich_in_1899.jpg",
+    "entidade": "Anglo American",
+    "verificada_em": "2026-12-26",
+    "photographer": "J. Frey",
+    "photographer_url": "https://commons.wikimedia.org/wiki/File:Anglo_American_Club_Z%C3%BCrich_in_1899.jpg",
+    "pexels_url": "https://commons.wikimedia.org/wiki/File:Anglo_American_Club_Z%C3%BCrich_in_1899.jpg",
+    "fonte_nome": "Wikimedia Commons",
+    "fonte_url": "https://commons.wikimedia.org/wiki/File:Anglo_American_Club_Z%C3%BCrich_in_1899.jpg"
+  },
+  "imagem_busca": {
+    "entidades": [
+      "Anglo American",
+      "Ministério do Meio Ambiente do Chile",
+      "Tribunal de Justiça de Santiago"
+    ],
+    "lugares": [],
+    "palavras_chave": [
+      "Chile Anglo American spill",
+      "Chile river pollution",
+      "Anglo American mining Chile"
+    ]
+  },
+  "imagem_tentativas": 0,
+  "imagem_ultima_tentativa_em": null,
+  "selo_ia": "Conteúdo redigido com auxílio de inteligência artificial, a partir de fontes verificadas",
+  "traducoes": {
+    "es": {
+      "titulo": "Chile demanda a Anglo American por derrame tóxico en ríos",
+      "lead": "El gobierno chileno presentó una demanda judicial contra la minera Anglo American tras la liberación de residuos tóxicos en dos ríos, generando alerta sanitaria y riesgo para comunidades ribereñas.",
+      "corpo": "Miles de litros de residuos químicos fueron vertidos en los cauces de dos ríos chilenos, provocando una alerta sanitaria que llevó al Estado a decidir procesar a Anglo American.\n\nEl Ministerio del Medio Ambiente, a través de la Fiscalía del Estado, presentó la denuncia formal ante el Tribunal de Justicia de Santiago, citando violaciones a la Ley de Protección Ambiental y exigiendo la reparación total de los daños.\n\nLas autoridades señalan que la contaminación amenaza el suministro de agua potable de cientos de habitantes que dependen de los ríos para consumo, agricultura y pesca, además de poner en riesgo la biodiversidad local.\n\nAnglo American aún no ha emitido un pronunciamiento oficial, pero sus representantes afirman que cooperarán con las investigaciones y que ya estaban en marcha los procedimientos de mitigación.\n\nEl episodio reaviva el debate sobre la regulación de la minería en Chile, país que aporta alrededor de un tercio de la producción mundial de cobre, y sobre la necesidad de mecanismos más estrictos para prevenir accidentes ambientales que afecten a poblaciones vulnerables."
+    },
+    "en": {
+      "titulo": "Chile sues Anglo American over toxic river spill",
+      "lead": "The Chilean government filed a lawsuit against miner Anglo American after toxic waste was released into two rivers, triggering a health alert and endangering riverside communities.",
+      "corpo": "Thousands of liters of chemical waste were dumped into the beds of two Chilean rivers, prompting a health alert that led the state to decide to prosecute Anglo American.\n\nThe Ministry of the Environment, through the State Attorney's Office, filed a formal complaint with the Santiago Court of Justice, citing violations of the Environmental Protection Law and demanding full restitution for the damage caused.\n\nAuthorities warn that the contamination threatens the drinking water supply of hundreds of residents who rely on the rivers for consumption, agriculture and fishing, and also endangers local biodiversity.\n\nAnglo American has not yet issued an official statement, but company representatives say they will cooperate with investigations and that mitigation procedures were already underway.\n\nThe incident revives the debate over mining regulation in Chile, a country that accounts for about one‑third of global copper production, and underscores the need for stricter mechanisms to prevent environmental accidents that affect vulnerable populations."
+    }
+  },
+  "atualizacao_de": null
+}
