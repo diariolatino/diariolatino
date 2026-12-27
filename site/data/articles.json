@@ -1,5 +1,53 @@
 [
   {
+    "id": "75864336-1a9e-4860-8c95-5ea59e5950d0",
+    "titulo": "México rejeita intervenção militar em Cuba",
+    "lead": "O governo mexicano afirmou que não aceitará nenhuma ação militar contra Cuba, reforçando o princípio de não intervenção que orienta sua política externa e alertando sobre riscos de escalada regional.",
+    "categoria": "Política",
+    "pais": "México",
+    "publicado_em": "2026-12-27T19:20:35.447740+00:00",
+    "fontes": [
+      "GDELT"
+    ],
+    "url_fonte_original": "https://emisorasunidas.com/internacionales/2026/12/27/mexico-rechaza-cualquier-intervencion-militar-en-cuba/",
+    "imagem": {
+      "url": "https://images.pexels.com/photos/39296825/pexels-photo-39296825.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
+      "photographer": "omerovic cetinkaya",
+      "photographer_url": "https://www.pexels.com/@omerovic-cetinkaya-2018604611",
+      "fonte_nome": "Pexels",
+      "fonte_url": "https://www.pexels.com/photo/historic-stalinist-architecture-in-moscow-39296825/"
+    },
+    "imagem_busca": {
+      "entidades": [
+        "Secretaria de Relaciones Exteriores de México",
+        "Cuba"
+      ],
+      "lugares": [
+        "Cidade do México",
+        "Havana"
+      ],
+      "palavras_chave": [
+        "Mexico foreign ministry statement Cuba",
+        "Mexico diplomatic meeting",
+        "Mexico flag"
+      ]
+    },
+    "imagem_tentativas": 0,
+    "imagem_ultima_tentativa_em": null,
+    "selo_ia": "Conteúdo redigido com auxílio de inteligência artificial, a partir de fontes verificadas",
+    "traducoes": {
+      "es": {
+        "titulo": "México rechaza intervención militar en Cuba",
+        "lead": "El gobierno mexicano declaró que no aceptará ninguna acción militar contra Cuba, reforzando el principio de no intervención que guía su política exterior y advirtiendo sobre riesgos de escalada regional."
+      },
+      "en": {
+        "titulo": "Mexico rejects military intervention in Cuba",
+        "lead": "The Mexican government stated it will not accept any military action against Cuba, reinforcing the non‑intervention principle that guides its foreign policy and warning of regional escalation risks."
+      }
+    },
+    "atualizacao_de": "664db0be-f8e2-4a40-9f3f-8c6b0a1cbb53"
+  },
+  {
     "id": "6fe9b82b-1054-4312-9475-0ea5b1b641ce",
     "titulo": "Banco do Brasil cria crédito emergencial para chuvas em MS",
     "lead": "Banco do Brasil anunciou pacote emergencial com ajuda humanitária, crédito especial, prorrogação de financiamentos e doação de R$100 mil para apoiar famílias, empresas, produtores e municípios afetados pelas fortes chuvas de Natal em Mato Grosso do Sul.",
