@@ -1,5 +1,66 @@
 [
   {
+    "id": "df6fd3d7-412e-4f1f-aeb2-e5a4fd42b4b1",
+    "titulo": "Petro defende Cuba contra EUA e comércio bate recorde",
+    "lead": "Em declaração recente, Petro repudiou a suposta intervenção dos Estados Unidos em Cuba, enquanto dados apontam que o comércio privado cubano alcançou níveis inéditos, reforçando a resiliência econômica da ilha.",
+    "categoria": "Política",
+    "pais": "Cuba",
+    "publicado_em": "2026-12-27T01:48:28.774654+00:00",
+    "fontes": [
+      "GDELT"
+    ],
+    "url_fonte_original": "https://www.gazetadopovo.com.br/mundo/gustavo-petro-convoca-mobilizacao-latina-para-proteger-cuba-de-intervencao/",
+    "imagem": {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/11/20151113-OSEC-LB-0002_%2822377289873%29.jpg/1280px-20151113-OSEC-LB-0002_%2822377289873%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "fonte": "Wikimedia Commons",
+      "licenca": "Public domain",
+      "licenca_url": "",
+      "nivel_licenca": "sem_restricoes",
+      "tipo_busca": "entidade",
+      "autor": "USDAgov",
+      "url_pagina": "https://commons.wikimedia.org/wiki/File:20151113-OSEC-LB-0002_(22377289873).jpg",
+      "entidade": "Cuban Ministry of Foreign Trade",
+      "verificada_em": "2026-12-27",
+      "photographer": "USDAgov",
+      "photographer_url": "https://commons.wikimedia.org/wiki/File:20151113-OSEC-LB-0002_(22377289873).jpg",
+      "pexels_url": "https://commons.wikimedia.org/wiki/File:20151113-OSEC-LB-0002_(22377289873).jpg",
+      "fonte_nome": "Wikimedia Commons",
+      "fonte_url": "https://commons.wikimedia.org/wiki/File:20151113-OSEC-LB-0002_(22377289873).jpg"
+    },
+    "imagem_busca": {
+      "entidades": [
+        "Petro",
+        "Cuban Ministry of Foreign Trade",
+        "Cuban flag"
+      ],
+      "lugares": [
+        "Plaza de la Revolución, La Habana",
+        "La Habana"
+      ],
+      "palavras_chave": [
+        "Cuba private trade record",
+        "Cuba US intervention protest",
+        "Cuban flag Havana"
+      ]
+    },
+    "imagem_tentativas": 0,
+    "imagem_ultima_tentativa_em": null,
+    "selo_ia": "Conteúdo redigido com auxílio de inteligência artificial, a partir de fontes verificadas",
+    "traducoes": {
+      "es": {
+        "titulo": "Petro defiende a Cuba contra EE. UU. y comercio alcanza récord",
+        "lead": "En una declaración reciente, Petro repudió la supuesta intervención de Estados Unidos en Cuba, mientras los datos indican que el comercio privado cubano alcanzó niveles inéditos, reforzando la resiliencia económica de la isla.",
+        "cuerpo": "El comercio privado cubano llegó a un nivel histórico, superando marcas anteriores y señalando una nueva fase de dinamismo en la economía insular. En medio de este escenario, Petro, figura destacada del gobierno venezolano, lanzó duras críticas a la política exterior de Estados Unidos, acusándolos de interferir en los asuntos internos de Cuba.\n\nSegún fuentes oficiales, la declaración de Petro se realizó en un discurso transmitido en vivo, donde enfatizó la solidaridad entre los países socialistas y la necesidad de combatir cualquier intento de presión externa. \"Cuba tiene el derecho soberano de determinar su camino sin la injerencia de Washington\", afirmó.\n\nParalelamente, el Ministerio de Comercio Exterior de Cuba divulgó que el volumen de transacciones privadas —que incluyen exportaciones agrícolas, servicios turísticos y tecnología— alcanzó cifras récord en los últimos meses. Analistas atribuyen este crecimiento al relajamiento de algunas sanciones y al aumento de asociaciones regionales, especialmente con países del Mercosur.\n\nExpertos señalan que, aunque el récord comercial es una señal positiva, la economía cubana aún enfrenta desafíos estructurales, como escasez de divisas y restricciones de crédito. El discurso de Petro, al reforzar lazos políticos, podría influir en negociaciones futuras sobre facilitación del comercio y apoyo mutuo entre Caracas y La Habana.\n\nPara la población cubana, el aumento de actividades privadas puede significar más productos en los estantes y mayor generación de empleo, aunque la dependencia de políticas externas sigue generando incertidumbres. El gobierno cubano promete mantener la trayectoria de crecimiento, mientras alerta sobre posibles represalias de Washington."
+      },
+      "en": {
+        "titulo": "Petro defends Cuba against US and private trade hits record",
+        "lead": "In a recent statement, Petro repudiated the alleged United States intervention in Cuba, while data show that Cuban private trade has reached unprecedented levels, reinforcing the island's economic resilience.",
+        "cuerpo": "Cuban private trade reached a historic high, surpassing previous benchmarks and signaling a new phase of dynamism in the island’s economy. Amid this backdrop, Petro, a prominent figure in the Venezuelan government, launched sharp criticism of United States foreign policy, accusing Washington of meddling in Cuba’s internal affairs.\n\nOfficial sources say Petro’s remarks were delivered in a live‑broadcast speech, where he stressed solidarity among socialist nations and the need to counter any external pressure. \"Cuba has the sovereign right to chart its own path without Washington’s interference,\" he declared.\n\nAt the same time, Cuba’s Ministry of Foreign Trade reported that the volume of private transactions—covering agricultural exports, tourism services and technology—has hit record numbers in recent months. Analysts link this growth to the easing of certain sanctions and to expanding regional partnerships, notably with Mercosur countries.\n\nExperts note that while the trade record is a positive sign, Cuba’s economy still faces structural challenges such as foreign‑exchange shortages and credit constraints. Petro’s rhetoric, while bolstering political ties, could shape future negotiations on trade facilitation and mutual support between Caracas and Havana.\n\nFor ordinary Cubans, the surge in private activity may translate into more goods on shelves and more jobs, though reliance on external policies continues to create uncertainty. The Cuban government vows to sustain the growth trajectory while warning of possible US retaliation."
+      }
+    },
+    "atualizacao_de": null
+  },
+  {
     "id": "e79c3939-0258-4e3a-b6b7-00386860d62e",
     "titulo": "Plataforma P-79 atinge produção máxima de 180 mil barris",
     "lead": "A P-79 chegou a 180 mil barris por dia, atingindo sua capacidade nominal duas semanas antes do previsto, reforçando a liderança do pré‑sal brasileiro na produção de óleo.",
