@@ -1,5 +1,64 @@
 [
   {
+    "id": "6fe9b82b-1054-4312-9475-0ea5b1b641ce",
+    "titulo": "Banco do Brasil cria crédito emergencial para chuvas em MS",
+    "lead": "Banco do Brasil anunciou pacote emergencial com ajuda humanitária, crédito especial, prorrogação de financiamentos e doação de R$100 mil para apoiar famílias, empresas, produtores e municípios afetados pelas fortes chuvas de Natal em Mato Grosso do Sul.",
+    "categoria": "Economia",
+    "pais": "Brasil",
+    "publicado_em": "2026-12-27T14:59:45.762862+00:00",
+    "fontes": [
+      "Agência Brasil"
+    ],
+    "url_fonte_original": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/banco-do-brasil-anuncia-pacote-de-apoio-vitimas-das-chuvas-em-ms",
+    "imagem": {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/87/Brazil_Mato_Grosso_do_Sul_Legislative_2023.png/1280px-Brazil_Mato_Grosso_do_Sul_Legislative_2023.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "fonte": "Wikimedia Commons",
+      "licenca": "CC0",
+      "licenca_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "nivel_licenca": "sem_restricoes",
+      "tipo_busca": "lugar",
+      "autor": "Brasilfeliz2",
+      "url_pagina": "https://commons.wikimedia.org/wiki/File:Brazil_Mato_Grosso_do_Sul_Legislative_2023.png",
+      "entidade": "Mato Grosso do Sul",
+      "verificada_em": "2026-12-27",
+      "photographer": "Brasilfeliz2",
+      "photographer_url": "https://commons.wikimedia.org/wiki/File:Brazil_Mato_Grosso_do_Sul_Legislative_2023.png",
+      "pexels_url": "https://commons.wikimedia.org/wiki/File:Brazil_Mato_Grosso_do_Sul_Legislative_2023.png",
+      "fonte_nome": "Wikimedia Commons",
+      "fonte_url": "https://commons.wikimedia.org/wiki/File:Brazil_Mato_Grosso_do_Sul_Legislative_2023.png"
+    },
+    "imagem_busca": {
+      "entidades": [
+        "Banco do Brasil (sede)",
+        "Fundação Banco do Brasil",
+        "Prefeitura de Campo Grande"
+      ],
+      "lugares": [
+        "Campo Grande, Mato Grosso do Sul",
+        "Mato Grosso do Sul"
+      ],
+      "palavras_chave": [
+        "Banco do Brasil headquarters",
+        "Mato Grosso do Sul flood relief",
+        "Banco do Brasil donation"
+      ]
+    },
+    "imagem_tentativas": 0,
+    "imagem_ultima_tentativa_em": null,
+    "selo_ia": "Conteúdo redigido com auxílio de inteligência artificial, a partir de fontes verificadas",
+    "traducoes": {
+      "es": {
+        "titulo": "Banco do Brasil crea crédito emergente para lluvias en MS",
+        "lead": "Banco do Brasil anunció paquete emergente con ayuda humanitaria, crédito especial, prórroga de financiamientos y donación de 100 mil reales para apoyar a familias, empresas, productores y municipios afectados por las intensas lluvias de Navidad en Mato Grosso do Sul."
+      },
+      "en": {
+        "titulo": "Banco do Brasil launches emergency credit for floods in MS",
+        "lead": "Banco do Brasil announced an emergency package with humanitarian aid, special credit, loan extensions and a R$100 k donation to support families, businesses, producers and municipalities hit by heavy Christmas rains in Mato Grosso do Sul."
+      }
+    },
+    "atualizacao_de": null
+  },
+  {
     "id": "b09f3a2c-d415-492e-873b-47dc57afb4da",
     "titulo": "Lula promete fiscalização nacional após incêndio que mata 14 idosos",
     "lead": "O presidente Lula reagiu ao incêndio que deixou 14 mortos em um lar de idosos de Porto Belo (SC) e anunciou medidas para fiscalizar todas as casas de repouso do país.",
