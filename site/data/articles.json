@@ -1,5 +1,61 @@
 [
   {
+    "id": "45248767-8c69-48ff-bac9-94ab96079ef2",
+    "titulo": "Lula confirma presença no Fórum de Davos 2027",
+    "lead": "Em transmissão ao vivo, o presidente Luiz Inácio Lula da Silva anunciou que participará do Fórum Econômico Mundial em Davos, de 18 a 22 de janeiro de 2027, marcando seu retorno ao evento após quase duas décadas.",
+    "categoria": "Política",
+    "pais": "Brasil",
+    "publicado_em": "2026-12-27T23:06:26.044543+00:00",
+    "fontes": [
+      "Agência Brasil"
+    ],
+    "url_fonte_original": "https://agenciabrasil.ebc.com.br/internacional/noticia/2026-12/conheca-o-forum-economico-de-davos-em-que-lula-confirmou-presenca",
+    "imagem": {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f3/World_Economic_Forum_Young_Global_Leaders_Class_of_2026_-_File_Photo.jpg/1280px-World_Economic_Forum_Young_Global_Leaders_Class_of_2026_-_File_Photo.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "fonte": "Wikimedia Commons",
+      "licenca": "CC0",
+      "licenca_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "nivel_licenca": "sem_restricoes",
+      "tipo_busca": "entidade",
+      "autor": "World Economic Forum",
+      "url_pagina": "https://commons.wikimedia.org/wiki/File:World_Economic_Forum_Young_Global_Leaders_Class_of_2026_-_File_Photo.jpg",
+      "entidade": "World Economic Forum",
+      "verificada_em": "2026-12-27",
+      "photographer": "World Economic Forum",
+      "photographer_url": "https://commons.wikimedia.org/wiki/File:World_Economic_Forum_Young_Global_Leaders_Class_of_2026_-_File_Photo.jpg",
+      "pexels_url": "https://commons.wikimedia.org/wiki/File:World_Economic_Forum_Young_Global_Leaders_Class_of_2026_-_File_Photo.jpg",
+      "fonte_nome": "Wikimedia Commons",
+      "fonte_url": "https://commons.wikimedia.org/wiki/File:World_Economic_Forum_Young_Global_Leaders_Class_of_2026_-_File_Photo.jpg"
+    },
+    "imagem_busca": {
+      "entidades": [
+        "Luiz Inácio Lula da Silva",
+        "André Janones",
+        "World Economic Forum"
+      ],
+      "lugares": [],
+      "palavras_chave": [
+        "Brazil President Lula Davos 2027",
+        "World Economic Forum Davos",
+        "International summit"
+      ]
+    },
+    "imagem_tentativas": 0,
+    "imagem_ultima_tentativa_em": null,
+    "selo_ia": "Conteúdo redigido com auxílio de inteligência artificial, a partir de fontes verificadas",
+    "traducoes": {
+      "es": {
+        "titulo": "Lula confirma presencia en el Foro de Davos 2027",
+        "lead": "En transmisión en vivo, el presidente Luiz Inácio Lula da Silva anunció que participará del Foro Económico Mundial en Davos, del 18 al 22 de enero de 2027, marcando su regreso al evento tras casi dos décadas."
+      },
+      "en": {
+        "titulo": "Lula confirms attendance at Davos Forum 2027",
+        "lead": "In a live broadcast, President Luiz Inácio Lula da Silva announced he will attend the World Economic Forum in Davos from January 18‑22, 2027, marking his return to the event after nearly two decades."
+      }
+    },
+    "atualizacao_de": null
+  },
+  {
     "id": "75864336-1a9e-4860-8c95-5ea59e5950d0",
     "titulo": "México rejeita intervenção militar em Cuba",
     "lead": "O governo mexicano afirmou que não aceitará nenhuma ação militar contra Cuba, reforçando o princípio de não intervenção que orienta sua política externa e alertando sobre riscos de escalada regional.",
