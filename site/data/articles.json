@@ -1,5 +1,51 @@
 [
   {
+    "id": "167a209f-8b9e-4dbc-8b7b-43e966f11f3b",
+    "titulo": "EUA enviam 20 aviões cisterna a Flórida para pressionar Cuba",
+    "lead": "Mais de 20 aviões cisterna da Força Aérea dos Estados Unidos partiram para a Flórida, reforçando a estratégia de pressão militar sobre Cuba e sinalizando tensão nas relações bilaterais.",
+    "categoria": "Política",
+    "pais": "Cuba",
+    "publicado_em": "2026-12-28T03:04:53.401529+00:00",
+    "fontes": [
+      "GDELT"
+    ],
+    "url_fonte_original": "https://www.diariovasco.com/internacional/america-latina/mantiene-presion-militar-sobre-cuba-envio-aviones-20261227220303-ntrc.html",
+    "imagem": {
+      "url": "https://images.pexels.com/photos/33333496/pexels-photo-33333496.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
+      "photographer": "Waddle Aero",
+      "photographer_url": "https://www.pexels.com/@waddle-aero-462550815",
+      "fonte_nome": "Pexels",
+      "fonte_url": "https://www.pexels.com/photo/military-aircraft-flying-over-fairfield-california-33333496/"
+    },
+    "imagem_busca": {
+      "entidades": [
+        "Avión cisterna KC-135",
+        "Base Aérea de MacDill",
+        "Pentágono"
+      ],
+      "lugares": [],
+      "palavras_chave": [
+        "US military tanker aircraft Florida",
+        "KC-135 refueling plane MacDill",
+        "Pentagon press conference"
+      ]
+    },
+    "imagem_tentativas": 0,
+    "imagem_ultima_tentativa_em": null,
+    "selo_ia": "Conteúdo redigido com auxílio de inteligência artificial, a partir de fontes verificadas",
+    "traducoes": {
+      "es": {
+        "titulo": "EE UU envían 20 aviones cisterna a Florida para presionar a Cuba",
+        "lead": "Más de 20 aviones cisterna de la Fuerza Aérea de EE UU partieron a Florida, reforzando la estrategia de presión militar sobre Cuba y señalando tensión en las relaciones bilaterales."
+      },
+      "en": {
+        "titulo": "US Sends 20 Tanker Aircraft to Florida to Pressure Cuba",
+        "lead": "Over 20 US Air Force tanker planes flew to Florida, reinforcing Washington's military pressure on Cuba and highlighting growing bilateral tension."
+      }
+    },
+    "atualizacao_de": null
+  },
+  {
     "id": "45248767-8c69-48ff-bac9-94ab96079ef2",
     "titulo": "Lula confirma presença no Fórum de Davos 2027",
     "lead": "Em transmissão ao vivo, o presidente Luiz Inácio Lula da Silva anunciou que participará do Fórum Econômico Mundial em Davos, de 18 a 22 de janeiro de 2027, marcando seu retorno ao evento após quase duas décadas.",
