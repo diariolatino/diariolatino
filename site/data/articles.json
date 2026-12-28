@@ -1,5 +1,66 @@
 [
   {
+    "id": "42d7a261-4c64-4b2d-881c-bc42d882cadc",
+    "titulo": "Contaminação da água aumenta após demissões na Sabesp",
+    "lead": "Um levantamento do Sisagua revelou 238 registros de Escherichia coli em 106 cidades paulistas, apontando queda na qualidade da água ligada à redução de pessoal após a privatização da Sabesp.",
+    "categoria": "Sociedade",
+    "pais": "Brasil",
+    "publicado_em": "2026-12-28T21:19:28.838725+00:00",
+    "fontes": [
+      "Agência Brasil"
+    ],
+    "url_fonte_original": "https://agenciabrasil.ebc.com.br/geral/noticia/2026-12/demissoes-na-sabesp-apos-privatizacao-afetam-qualidade-da-agua",
+    "imagem": {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7a/S%C3%A3o_Jos%C3%A9_dos_Campos_-_55428363820.jpg/1280px-S%C3%A3o_Jos%C3%A9_dos_Campos_-_55428363820.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "fonte": "Wikimedia Commons",
+      "licenca": "CC BY 4.0",
+      "licenca_url": "https://creativecommons.org/licenses/by/4.0",
+      "nivel_licenca": "cc_by",
+      "tipo_busca": "lugar",
+      "autor": "xiquinhosilva",
+      "url_pagina": "https://commons.wikimedia.org/wiki/File:S%C3%A3o_Jos%C3%A9_dos_Campos_-_55428363820.jpg",
+      "entidade": "São José dos Campos, São Paulo",
+      "verificada_em": "2026-12-28",
+      "photographer": "xiquinhosilva",
+      "photographer_url": "https://commons.wikimedia.org/wiki/File:S%C3%A3o_Jos%C3%A9_dos_Campos_-_55428363820.jpg",
+      "pexels_url": "https://commons.wikimedia.org/wiki/File:S%C3%A3o_Jos%C3%A9_dos_Campos_-_55428363820.jpg",
+      "fonte_nome": "Wikimedia Commons",
+      "fonte_url": "https://commons.wikimedia.org/wiki/File:S%C3%A3o_Jos%C3%A9_dos_Campos_-_55428363820.jpg"
+    },
+    "imagem_busca": {
+      "entidades": [
+        "Sabesp headquarters",
+        "Vereadora Marina Bragante",
+        "Sindicato dos Trabalhadores em Água, Esgoto e Meio Ambiente do Estado de São Paulo (Sintaema)",
+        "Ministério da Saúde"
+      ],
+      "lugares": [
+        "São Paulo, sede da Sabesp",
+        "Itapeva, São Paulo",
+        "São José dos Campos, São Paulo"
+      ],
+      "palavras_chave": [
+        "Sabesp water treatment plant São Paulo",
+        "Brazil water contamination E. coli",
+        "Sabesp headquarters São Paulo"
+      ]
+    },
+    "imagem_tentativas": 0,
+    "imagem_ultima_tentativa_em": null,
+    "selo_ia": "Conteúdo redigido com auxílio de inteligência artificial, a partir de fontes verificadas",
+    "traducoes": {
+      "es": {
+        "titulo": "Contaminación del agua aumenta tras despidos en Sabesp",
+        "lead": "Un estudio del Sisagua reveló 238 registros de Escherichia coli en 106 ciudades paulistas, indicando una caída en la calidad del agua vinculada a la reducción de personal tras la privatización de Sabesp."
+      },
+      "en": {
+        "titulo": "Water contamination rises after Sabesp layoffs",
+        "lead": "A Sisagua survey uncovered 238 Escherichia coli records in 106 São Paulo cities, indicating a drop in water quality linked to staff cuts following Sabesp's privatization."
+      }
+    },
+    "atualizacao_de": null
+  },
+  {
     "id": "0758198b-94a2-43d0-9d8f-e172ed6ec425",
     "titulo": "Atualização: Trump afirma ataque dos EUA destruiu base cubana",
     "lead": "Em declaração recente, o ex‑presidente dos EUA, Donald Trump, alegou que um ataque militar americano devastou uma instalação militar e um estaleiro naval em território cubano, intensificando as tensões na região.",
