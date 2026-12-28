@@ -1,5 +1,47 @@
 [
   {
+    "id": "0758198b-94a2-43d0-9d8f-e172ed6ec425",
+    "titulo": "Atualização: Trump afirma ataque dos EUA destruiu base cubana",
+    "lead": "Em declaração recente, o ex‑presidente dos EUA, Donald Trump, alegou que um ataque militar americano devastou uma instalação militar e um estaleiro naval em território cubano, intensificando as tensões na região.",
+    "categoria": "Política",
+    "pais": "Cuba",
+    "publicado_em": "2026-12-28T11:00:23.537681+00:00",
+    "fontes": [
+      "GDELT"
+    ],
+    "url_fonte_original": "https://www.estadao.com.br/internacional/trump-ataque-eua-cuba-npr/",
+    "imagem": {
+      "url": "https://images.pexels.com/photos/15610950/pexels-photo-15610950.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
+      "photographer": "Quang Nguyen Vinh",
+      "photographer_url": "https://www.pexels.com/@quang-nguyen-vinh-222549",
+      "fonte_nome": "Pexels",
+      "fonte_url": "https://www.pexels.com/photo/man-working-on-a-ship-propeller-15610950/"
+    },
+    "imagem_busca": {
+      "entidades": [
+        "Base Naval de Cuba",
+        "Estaleiro Naval de Cuba",
+        "Donald Trump"
+      ],
+      "lugares": [],
+      "palavras_chave": [
+        "Cuba naval shipyard",
+        "Cuban military base attack",
+        "Cuba US military strike"
+      ]
+    },
+    "imagem_tentativas": 0,
+    "imagem_ultima_tentativa_em": null,
+    "selo_ia": "Conteúdo redigido com auxílio de inteligência artificial, a partir de fontes verificadas",
+    "traducoes": {
+      "es": {
+        "titulo": "Actualización: Trump afirma que ataque de EE. UU destruyó base militar en Cuba",
+        "lead": "En una declaración reciente, el ex‑presidente de EE. UU, Donald Trump, alegó que un ataque militar estadounidense devastó una instalación militar y un astillero naval en territorio cubano, intensificando las tensiones en la región."
+      }
+    },
+    "atualizacao_de": "f0ef3c41-f8af-46f2-98e0-ddf564fb1911"
+  },
+  {
     "id": "167a209f-8b9e-4dbc-8b7b-43e966f11f3b",
     "titulo": "EUA enviam 20 aviões cisterna a Flórida para pressionar Cuba",
     "lead": "Mais de 20 aviões cisterna da Força Aérea dos Estados Unidos partiram para a Flórida, reforçando a estratégia de pressão militar sobre Cuba e sinalizando tensão nas relações bilaterais.",

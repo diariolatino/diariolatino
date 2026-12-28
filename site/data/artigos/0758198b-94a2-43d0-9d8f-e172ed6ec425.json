@@ -1,0 +1,44 @@
+{
+  "id": "0758198b-94a2-43d0-9d8f-e172ed6ec425",
+  "titulo": "Atualização: Trump afirma ataque dos EUA destruiu base cubana",
+  "lead": "Em declaração recente, o ex‑presidente dos EUA, Donald Trump, alegou que um ataque militar americano devastou uma instalação militar e um estaleiro naval em território cubano, intensificando as tensões na região.",
+  "corpo": "Um ataque que, segundo Trump, reduziu a uma pilha de destroços a principal base militar e o estaleiro naval de Cuba. O ex‑mandatário dos Estados Unidos fez a afirmação durante entrevista concedida na última semana, sem apresentar provas ou detalhes operacionais. Ele afirmou que as forças americanas haviam atingido alvos estratégicos para \"demonstrar força\" contra o regime de Havana. Essa declaração chega após Trump ter afirmado, meses antes, que não planejava nenhuma ação militar contra a ilha caribenha, sinalizando, na época, uma aparente pausa nas hostilidades históricas entre Washington e Havana. O novo discurso, porém, sugere uma mudança de postura, ainda que ainda não haja confirmação oficial de que um ataque tenha realmente ocorrido. Autoridades cubanas ainda não comentaram publicamente sobre supostos danos, e o Departamento de Defesa dos EUA não divulgou nenhum comunicado que confirme a operação. Analistas de política externa apontam que a fala de Trump pode ser parte de uma estratégia de pressão política, buscando influenciar negociações sobre migração e sanções econômicas que afetam ambos os países. Enquanto isso, a comunidade internacional observa com cautela, temendo que retóricas inflamadas possam escalar para confrontos reais, prejudicando ainda mais a já frágil estabilidade na região caribenha.",
+  "categoria": "Política",
+  "pais": "Cuba",
+  "publicado_em": "2026-12-28T11:00:23.537681+00:00",
+  "fontes": [
+    "GDELT"
+  ],
+  "url_fonte_original": "https://www.estadao.com.br/internacional/trump-ataque-eua-cuba-npr/",
+  "imagem": {
+    "url": "https://images.pexels.com/photos/15610950/pexels-photo-15610950.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
+    "photographer": "Quang Nguyen Vinh",
+    "photographer_url": "https://www.pexels.com/@quang-nguyen-vinh-222549",
+    "fonte_nome": "Pexels",
+    "fonte_url": "https://www.pexels.com/photo/man-working-on-a-ship-propeller-15610950/"
+  },
+  "imagem_busca": {
+    "entidades": [
+      "Base Naval de Cuba",
+      "Estaleiro Naval de Cuba",
+      "Donald Trump"
+    ],
+    "lugares": [],
+    "palavras_chave": [
+      "Cuba naval shipyard",
+      "Cuban military base attack",
+      "Cuba US military strike"
+    ]
+  },
+  "imagem_tentativas": 0,
+  "imagem_ultima_tentativa_em": null,
+  "selo_ia": "Conteúdo redigido com auxílio de inteligência artificial, a partir de fontes verificadas",
+  "traducoes": {
+    "es": {
+      "titulo": "Actualización: Trump afirma que ataque de EE. UU destruyó base militar en Cuba",
+      "lead": "En una declaración reciente, el ex‑presidente de EE. UU, Donald Trump, alegó que un ataque militar estadounidense devastó una instalación militar y un astillero naval en territorio cubano, intensificando las tensiones en la región.",
+      "corpo": "Un ataque que, según Trump, redujo a escombros la principal base militar y el astillero naval de Cuba. El ex‑mandatario de Estados Unidos hizo la afirmación durante una entrevista concedida la semana pasada, sin presentar pruebas ni detalles operativos. Afirmó que las fuerzas estadounidenses habían alcanzado objetivos estratégicos para \"demostrar fuerza\" contra el régimen de La Habana. Esta declaración llega después de que Trump, meses antes, declarara que no planeaba ninguna acción militar contra la isla caribeña, señalando, en ese momento, una aparente pausa en las hostilidades históricas entre Washington y La Habana. Sin embargo, el nuevo discurso sugiere un cambio de postura, aunque aún no hay confirmación oficial de que haya ocurrido un ataque. Las autoridades cubanas no han comentado públicamente sobre supuestos daños, y el Departamento de Defensa de EE. UU no ha divulgado ningún comunicado que confirme la operación. Analistas de política exterior señalan que las palabras de Trump pueden ser parte de una estrategia de presión política, buscando influir en negociaciones sobre migración y sanciones económicas que afectan a ambos países. Mientras tanto, la comunidad internacional observa con cautela, temiendo que retóricas inflamadas puedan escalar a enfrentamientos reales, perjudicando aún más la ya frágil estabilidad en la región caribeña."
+    }
+  },
+  "atualizacao_de": "f0ef3c41-f8af-46f2-98e0-ddf564fb1911"
+}
