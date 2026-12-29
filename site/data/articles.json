@@ -1,5 +1,56 @@
 [
   {
+    "id": "e2c237b2-d781-47dd-9a6c-0bd98b3b782f",
+    "titulo": "Cuba reage a bombardeio dos EUA com protestos em Havana",
+    "lead": "Milhares de cubanos marcharam em Havana após ataques aéreos americanos. O presidente Diáz-Canel nega negociações e compara o incidente à invasão do Iraque.",
+    "categoria": "Mundo",
+    "pais": "Cuba",
+    "publicado_em": "2026-12-29T11:51:34.720755+00:00",
+    "fontes": [
+      "Agência Brasil"
+    ],
+    "url_fonte_original": "https://agenciabrasil.ebc.com.br/internacional/noticia/2026-12/cubanos-fazem-ato-em-havana-contra-ataques-dos-estados-unidos",
+    "imagem": {
+      "url": "https://images.pexels.com/photos/38554541/pexels-photo-38554541.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
+      "photographer": "Sandy Rondón",
+      "photographer_url": "https://www.pexels.com/@sandy-rondon-636255771",
+      "fonte_nome": "Pexels",
+      "fonte_url": "https://www.pexels.com/photo/vibrant-cuban-independence-parade-celebration-38554541/"
+    },
+    "imagem_busca": {
+      "entidades": [
+        "Miguel Diáz-Canel",
+        "Embaixada dos Estados Unidos em Havana",
+        "Praça da Dignidade",
+        "Governo de Cuba"
+      ],
+      "lugares": [
+        "Praça da Dignidade",
+        "Havana",
+        "Cuba"
+      ],
+      "palavras_chave": [
+        "Cuba Havana protest crowd US embassy",
+        "Cuba national flag protest march",
+        "Havana Plaza de la Dignidad demonstration"
+      ]
+    },
+    "imagem_tentativas": 0,
+    "imagem_ultima_tentativa_em": null,
+    "selo_ia": "Conteúdo redigido com auxílio de inteligência artificial, a partir de fontes verificadas",
+    "traducoes": {
+      "es": {
+        "titulo": "Cuba responde a bombardeios de EE.UU. con protestos en La Habana",
+        "lead": "Miles de cubanos marcharon en La Habana tras los ataques aéreos estadounidenses. El presidente Díaz-Canel niega negociaciones y compara el incidente con la invasión de Irak."
+      },
+      "en": {
+        "titulo": "Cuba reacts to US bombing with protests in Havana",
+        "lead": "Thousands of Cubans marched in Havana after US airstrikes. President Díaz-Canel denies negotiations and compares the incident to the Iraq invasion."
+      }
+    },
+    "atualizacao_de": "66b10368-5f73-402f-8411-4856a8aac8fb"
+  },
+  {
     "id": "26b9fd94-8810-4bc4-b99e-b9b85aa63ef7",
     "titulo": "Venezuela cala após ataque de Trump a Cuba",
     "lead": "Caracas mantém silêncio oficial após novas hostilidades verbais de Donald Trump contra Havana. A omissão levanta dúvidas sobre a solidez da aliança regional.",

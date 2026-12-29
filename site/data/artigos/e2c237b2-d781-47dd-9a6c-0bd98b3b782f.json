@@ -1,0 +1,54 @@
+{
+  "id": "e2c237b2-d781-47dd-9a6c-0bd98b3b782f",
+  "titulo": "Cuba reage a bombardeio dos EUA com protestos em Havana",
+  "lead": "Milhares de cubanos marcharam em Havana após ataques aéreos americanos. O presidente Diáz-Canel nega negociações e compara o incidente à invasão do Iraque.",
+  "corpo": "A noite em Havana foi marcada por uma resposta imediata da população cubana aos bombardeios dos Estados Unidos. Milhares de pessoas, incluindo trabalhadores, estudantes e aposentados, ocuparam a Praça da Dignidade e marcharam em direção à embaixada americana, carregando bandeiras e cartazes com a frase \"Aqui ninguém se rende\".\n\nO presidente Miguel Diáz-Canel discursou da tribuna antiimperialista José Martí, onde acusou Washington de violar o direito internacional. Ele negou categoricamente que Cuba tentasse negociar sob coação e comparou os ataques de 2026 à invasão do Iraque em 2003, ressaltando que a ilha não fabrica armas nem representa ameaça militar.\n\nOs ataques, iniciados na madrugada de segunda-feira (28) no horário local, visaram instalações militares, segundo o presidente Donald Trump, que declarou a destruição de \"todas as armas ofensivas\". A escalada ocorre após anos de intensificação do bloqueio econômico, que Cuba atribui à crise humanitária atual.\n\nA reação não se limitou a Cuba. No Brasil, manifestantes queimaram uma bandeira dos EUA em Brasília; em Bogotá, apoiadores levaram imagens de Fidel Castro; e em Paris, a bandeira americana foi incendiada na Praça da República. A ONU e a comunidade internacional observam com preocupação a nova fase de tensão no Caribe.",
+  "categoria": "Mundo",
+  "pais": "Cuba",
+  "publicado_em": "2026-12-29T11:51:34.720755+00:00",
+  "fontes": [
+    "Agência Brasil"
+  ],
+  "url_fonte_original": "https://agenciabrasil.ebc.com.br/internacional/noticia/2026-12/cubanos-fazem-ato-em-havana-contra-ataques-dos-estados-unidos",
+  "imagem": {
+    "url": "https://images.pexels.com/photos/38554541/pexels-photo-38554541.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
+    "photographer": "Sandy Rondón",
+    "photographer_url": "https://www.pexels.com/@sandy-rondon-636255771",
+    "fonte_nome": "Pexels",
+    "fonte_url": "https://www.pexels.com/photo/vibrant-cuban-independence-parade-celebration-38554541/"
+  },
+  "imagem_busca": {
+    "entidades": [
+      "Miguel Diáz-Canel",
+      "Embaixada dos Estados Unidos em Havana",
+      "Praça da Dignidade",
+      "Governo de Cuba"
+    ],
+    "lugares": [
+      "Praça da Dignidade",
+      "Havana",
+      "Cuba"
+    ],
+    "palavras_chave": [
+      "Cuba Havana protest crowd US embassy",
+      "Cuba national flag protest march",
+      "Havana Plaza de la Dignidad demonstration"
+    ]
+  },
+  "imagem_tentativas": 0,
+  "imagem_ultima_tentativa_em": null,
+  "selo_ia": "Conteúdo redigido com auxílio de inteligência artificial, a partir de fontes verificadas",
+  "traducoes": {
+    "es": {
+      "titulo": "Cuba responde a bombardeios de EE.UU. con protestos en La Habana",
+      "lead": "Miles de cubanos marcharon en La Habana tras los ataques aéreos estadounidenses. El presidente Díaz-Canel niega negociaciones y compara el incidente con la invasión de Irak.",
+      "corpo": "La noche en La Habana estuvo marcada por una respuesta inmediata de la población cubana a los bombardeos de Estados Unidos. Miles de personas, incluidos trabajadores, estudiantes y jubilados, ocuparon la Plaza de la Dignidad y marcharon hacia la embajada estadounidense, portando banderas y carteles con la frase \"Aquí nadie se rinde\".\n\nEl presidente Miguel Díaz-Canel discursó desde la tribuna antiimperialista José Martí, donde acusó a Washington de violar el derecho internacional. Negó categóricamente que Cuba intentara negociar bajo coacción y comparó los ataques de 2026 con la invasión de Irak en 2003, señalando que la isla no fabrica armas ni representa una amenaza militar.\n\nLos ataques, iniciados en la madrugada del lunes 28 en hora local, apuntaron a instalaciones militares, según el presidente Donald Trump, quien declaró la destrucción de \"todas las armas ofensivas\". La escalada ocurre tras años de intensificación del bloqueo económico, que Cuba atribuye a la actual crisis humanitaria.\n\nLa reacción no se limitó a Cuba. En Brasil, manifestantes quemaron una bandera de EE.UU. en Brasilia; en Bogotá, los simpatizantes llevaron imágenes de Fidel Castro; y en París, la bandera estadounidense fue incendiada en la Plaza de la República. La ONU y la comunidad internacional observan con preocupación la nueva fase de tensión en el Caribe."
+    },
+    "en": {
+      "titulo": "Cuba reacts to US bombing with protests in Havana",
+      "lead": "Thousands of Cubans marched in Havana after US airstrikes. President Díaz-Canel denies negotiations and compares the incident to the Iraq invasion.",
+      "corpo": "The night in Havana was marked by an immediate response from the Cuban population to the United States' bombings. Thousands of people, including workers, students, and retirees, occupied the Plaza of Dignity and marched toward the US embassy, carrying flags and signs reading \"No one surrenders here.\"\n\nPresident Miguel Díaz-Canel spoke from the José Martí anti-imperialist tribune, accusing Washington of violating international law. He categorically denied that Cuba attempted to negotiate under coercion and compared the 2026 attacks to the 2003 invasion of Iraq, noting that the island does not manufacture weapons nor poses a military threat.\n\nThe attacks, which began early Monday morning local time, targeted military facilities, according to President Donald Trump, who declared that \"all offensive weapons were destroyed.\" The escalation comes after years of intensified economic blockade, which Cuba attributes to the current humanitarian crisis.\n\nThe reaction was not limited to Cuba. In Brazil, protesters burned a US flag in Brasília; in Bogotá, supporters carried images of Fidel Castro; and in Paris, the US flag was set on fire in the Republic Square. The UN and the international community watch with concern the new phase of tension in the Caribbean."
+    }
+  },
+  "atualizacao_de": "66b10368-5f73-402f-8411-4856a8aac8fb"
+}
