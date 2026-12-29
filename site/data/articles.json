@@ -1,5 +1,54 @@
 [
   {
+    "id": "2b493228-b018-4513-84eb-28b2d6e89fd8",
+    "titulo": "El Niño deixa 20 mortos e 4 desaparecidos na Bolívia",
+    "lead": "Chuvas extremas ligadas ao fenômeno climático já mataram 20 pessoas e deixaram 4 desaparecidas na Bolívia, evidenciando a fragilidade da infraestrutura local.",
+    "categoria": "Ciência & Ambiente",
+    "pais": "Bolívia",
+    "publicado_em": "2026-12-29T19:21:48.196338+00:00",
+    "fontes": [
+      "GDELT"
+    ],
+    "url_fonte_original": "https://noticiassin.com/mundo/mundo-general/2026/12/29/bolivia-reporta-20-muertos-y-4-desaparecidos-por-el-nino-2197495/",
+    "imagem": {
+      "url": "https://images.pexels.com/photos/36288963/pexels-photo-36288963.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
+      "photographer": "Juan Moccagatta",
+      "photographer_url": "https://www.pexels.com/@juan-moccagatta-2159466094",
+      "fonte_nome": "Pexels",
+      "fonte_url": "https://www.pexels.com/photo/rescue-team-navigates-flooded-buenos-aires-street-36288963/"
+    },
+    "imagem_busca": {
+      "entidades": [
+        "Comunidades afetadas na Bolívia",
+        "Fenômeno El Niño",
+        "América do Sul"
+      ],
+      "lugares": [
+        "Bolívia",
+        "América do Sul"
+      ],
+      "palavras_chave": [
+        "Bolivia El Nino flooding disaster",
+        "South America extreme weather climate change",
+        "flooded street city rain damage"
+      ]
+    },
+    "imagem_tentativas": 0,
+    "imagem_ultima_tentativa_em": null,
+    "selo_ia": "Conteúdo redigido com auxílio de inteligência artificial, a partir de fontes verificadas",
+    "traducoes": {
+      "es": {
+        "titulo": "El Niño deja 20 muertos y 4 desaparecidos en Bolivia",
+        "lead": "Lluvias extremas ligadas al fenómeno climático ya han matado a 20 personas y dejado 4 desaparecidas en Bolivia, evidenciando la fragilidad de la infraestructura local."
+      },
+      "en": {
+        "titulo": "El Nino leaves 20 dead, 4 missing in Bolivia",
+        "lead": "Extreme rains linked to the climate phenomenon have already killed 20 people and left 4 missing in Bolivia, highlighting local infrastructure fragility."
+      }
+    },
+    "atualizacao_de": null
+  },
+  {
     "id": "e2c237b2-d781-47dd-9a6c-0bd98b3b782f",
     "titulo": "Cuba reage a bombardeio dos EUA com protestos em Havana",
     "lead": "Milhares de cubanos marcharam em Havana após ataques aéreos americanos. O presidente Diáz-Canel nega negociações e compara o incidente à invasão do Iraque.",

@@ -1,0 +1,52 @@
+{
+  "id": "2b493228-b018-4513-84eb-28b2d6e89fd8",
+  "titulo": "El Niño deixa 20 mortos e 4 desaparecidos na Bolívia",
+  "lead": "Chuvas extremas ligadas ao fenômeno climático já mataram 20 pessoas e deixaram 4 desaparecidas na Bolívia, evidenciando a fragilidade da infraestrutura local.",
+  "corpo": "Vinte vidas foram ceifadas e quatro cidadãos seguem desaparecidos na Bolívia, vítimas diretas das chuvas intensas associadas ao fenômeno El Niño. O balanço oficial, divulgado pelas autoridades locais, confirma a gravidade da crise climática que afeta o país andino. \n\nOs alagamentos e deslizamentos de terra provocados pelo excesso de precipitação têm destruído comunidades inteiras, isolando vilarejos e comprometendo o acesso a serviços básicos. A situação exige uma resposta coordenada para resgatar os desaparecidos e oferecer abrigo imediato às populações afetadas. \n\nO El Niño, conhecido por intensificar eventos meteorológicos extremos na América do Sul, volta a colocar em xeque a capacidade de adaptação das nações da região. Para a Bolívia, o episódio representa não apenas uma tragédia humanitária, mas também um alerta sobre a necessidade urgente de investimentos em infraestrutura resiliente e sistemas de alerta precoce. \n\nA comunidade internacional observa os desdobramentos com atenção, reconhecendo que os impactos do clima não respeitam fronteiras e exigem cooperação regional para mitigar perdas futuras. Enquanto isso, a Bolívia concentra esforços no socorro emergencial, buscando recuperar a normalidade em áreas onde a água se tornou tanto a causa da destruição quanto a barreira para a reconstrução.",
+  "categoria": "Ciência & Ambiente",
+  "pais": "Bolívia",
+  "publicado_em": "2026-12-29T19:21:48.196338+00:00",
+  "fontes": [
+    "GDELT"
+  ],
+  "url_fonte_original": "https://noticiassin.com/mundo/mundo-general/2026/12/29/bolivia-reporta-20-muertos-y-4-desaparecidos-por-el-nino-2197495/",
+  "imagem": {
+    "url": "https://images.pexels.com/photos/36288963/pexels-photo-36288963.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
+    "photographer": "Juan Moccagatta",
+    "photographer_url": "https://www.pexels.com/@juan-moccagatta-2159466094",
+    "fonte_nome": "Pexels",
+    "fonte_url": "https://www.pexels.com/photo/rescue-team-navigates-flooded-buenos-aires-street-36288963/"
+  },
+  "imagem_busca": {
+    "entidades": [
+      "Comunidades afetadas na Bolívia",
+      "Fenômeno El Niño",
+      "América do Sul"
+    ],
+    "lugares": [
+      "Bolívia",
+      "América do Sul"
+    ],
+    "palavras_chave": [
+      "Bolivia El Nino flooding disaster",
+      "South America extreme weather climate change",
+      "flooded street city rain damage"
+    ]
+  },
+  "imagem_tentativas": 0,
+  "imagem_ultima_tentativa_em": null,
+  "selo_ia": "Conteúdo redigido com auxílio de inteligência artificial, a partir de fontes verificadas",
+  "traducoes": {
+    "es": {
+      "titulo": "El Niño deja 20 muertos y 4 desaparecidos en Bolivia",
+      "lead": "Lluvias extremas ligadas al fenómeno climático ya han matado a 20 personas y dejado 4 desaparecidas en Bolivia, evidenciando la fragilidad de la infraestructura local.",
+      "corpo": "Vidas veinte fueron arrebatadas y cuatro ciudadanos siguen desaparecidos en Bolivia, víctimas directas de las lluvias intensas asociadas al fenómeno El Niño. El balance oficial, divulgado por las autoridades locales, confirma la gravedad de la crisis climática que afecta al país andino.\n\nLas inundaciones y deslizamientos de tierra provocados por el exceso de precipitación están destruyendo comunidades enteras, aislando aldeas y comprometiendo el acceso a servicios básicos. La situación exige una respuesta coordinada para rescatar a los desaparecidos y ofrecer refugio inmediato a las poblaciones afectadas.\n\nEl Niño, conocido por intensificar eventos meteorológicos extremos en América del Sur, vuelve a poner en entredicho la capacidad de adaptación de las naciones de la región. Para Bolivia, el episodio representa no solo una tragedia humanitaria, sino también una alerta sobre la necesidad urgente de inversiones en infraestructura resiliente y sistemas de alerta temprana.\n\nLa comunidad internacional observa los desarrollos con atención, reconociendo que los impactos del clima no respetan fronteras y exigen cooperación regional para mitigar pérdidas futuras. Mientras tanto, Bolivia concentra esfuerzos en el socorro de emergencia, buscando recuperar la normalidad en áreas donde el agua se ha convertido tanto en la causa de la destrucción como en la barrera para la reconstrucción."
+    },
+    "en": {
+      "titulo": "El Nino leaves 20 dead, 4 missing in Bolivia",
+      "lead": "Extreme rains linked to the climate phenomenon have already killed 20 people and left 4 missing in Bolivia, highlighting local infrastructure fragility.",
+      "corpo": "Twenty lives were claimed and four citizens remain missing in Bolivia, direct victims of the intense rains associated with the El Nino phenomenon. The official balance, released by local authorities, confirms the severity of the climate crisis affecting the Andean country.\n\nFlooding and landslides caused by excessive precipitation are destroying entire communities, isolating villages and compromising access to basic services. The situation demands a coordinated response to rescue the missing and provide immediate shelter to affected populations.\n\nEl Nino, known for intensifying extreme weather events in South America, once again challenges the adaptation capacity of the region's nations. For Bolivia, the episode represents not only a humanitarian tragedy but also a warning about the urgent need for investments in resilient infrastructure and early warning systems.\n\nThe international community watches developments with attention, recognizing that climate impacts do not respect borders and require regional cooperation to mitigate future losses. Meanwhile, Bolivia focuses efforts on emergency relief, seeking to restore normalcy in areas where water has become both the cause of destruction and the barrier to reconstruction."
+    }
+  },
+  "atualizacao_de": null
+}
