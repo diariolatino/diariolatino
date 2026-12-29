@@ -1,5 +1,65 @@
 [
   {
+    "id": "26b9fd94-8810-4bc4-b99e-b9b85aa63ef7",
+    "titulo": "Venezuela cala após ataque de Trump a Cuba",
+    "lead": "Caracas mantém silêncio oficial após novas hostilidades verbais de Donald Trump contra Havana. A omissão levanta dúvidas sobre a solidez da aliança regional.",
+    "categoria": "Mundo",
+    "pais": "Venezuela",
+    "publicado_em": "2026-12-29T03:53:31.586474+00:00",
+    "fontes": [
+      "GDELT"
+    ],
+    "url_fonte_original": "https://www.telemundodallas.com/noticias/cuba/asi-reacciona-el-gobierno-de-venezuela-tras-ataque-de-trump-a-cuba/2621881/",
+    "imagem": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/c/c1/1958._Visita_del_cuerpo_diplom%C3%A1tico_en_el_Palacio_de_Miraflores._En_la_imagen%2C_como_figura_central%2C_Wolfgang_Larr%C3%A1bal%2C_presidente_de_la_Junta_de_Gobierno.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "fonte": "Wikimedia Commons",
+      "licenca": "Public domain",
+      "licenca_url": "",
+      "nivel_licenca": "sem_restricoes",
+      "tipo_busca": "entidade",
+      "autor": "Autor no identificado",
+      "url_pagina": "https://commons.wikimedia.org/wiki/File:1958._Visita_del_cuerpo_diplom%C3%A1tico_en_el_Palacio_de_Miraflores._En_la_imagen,_como_figura_central,_Wolfgang_Larr%C3%A1bal,_presidente_de_la_Junta_de_Gobierno.jpg",
+      "entidade": "Palácio de Miraflores",
+      "verificada_em": "2026-12-29",
+      "photographer": "Autor no identificado",
+      "photographer_url": "https://commons.wikimedia.org/wiki/File:1958._Visita_del_cuerpo_diplom%C3%A1tico_en_el_Palacio_de_Miraflores._En_la_imagen,_como_figura_central,_Wolfgang_Larr%C3%A1bal,_presidente_de_la_Junta_de_Gobierno.jpg",
+      "pexels_url": "https://commons.wikimedia.org/wiki/File:1958._Visita_del_cuerpo_diplom%C3%A1tico_en_el_Palacio_de_Miraflores._En_la_imagen,_como_figura_central,_Wolfgang_Larr%C3%A1bal,_presidente_de_la_Junta_de_Gobierno.jpg",
+      "fonte_nome": "Wikimedia Commons",
+      "fonte_url": "https://commons.wikimedia.org/wiki/File:1958._Visita_del_cuerpo_diplom%C3%A1tico_en_el_Palacio_de_Miraflores._En_la_imagen,_como_figura_central,_Wolfgang_Larr%C3%A1bal,_presidente_de_la_Junta_de_Gobierno.jpg"
+    },
+    "imagem_busca": {
+      "entidades": [
+        "Palácio de Miraflores",
+        "Governo da Venezuela",
+        "Governo de Cuba"
+      ],
+      "lugares": [
+        "Palácio de Miraflores",
+        "Caracas",
+        "Venezuela"
+      ],
+      "palavras_chave": [
+        "Venezuela government building Caracas",
+        "Cuba Havana government building",
+        "Latin America diplomacy meeting"
+      ]
+    },
+    "imagem_tentativas": 0,
+    "imagem_ultima_tentativa_em": null,
+    "selo_ia": "Conteúdo redigido com auxílio de inteligência artificial, a partir de fontes verificadas",
+    "traducoes": {
+      "es": {
+        "titulo": "Venezuela calla tras ataque de Trump a Cuba",
+        "lead": "Caracas mantiene silencio oficial tras nuevas hostilidades verbales de Donald Trump contra La Habana. La omisión levanta dudas sobre la solidez de la alianza regional."
+      },
+      "en": {
+        "titulo": "Venezuela silent after Trump's attack on Cuba",
+        "lead": "Caracas maintains official silence after new verbal hostilities from Donald Trump against Havana. The omission raises doubts about the strength of the regional alliance."
+      }
+    },
+    "atualizacao_de": null
+  },
+  {
     "id": "42d7a261-4c64-4b2d-881c-bc42d882cadc",
     "titulo": "Contaminação da água aumenta após demissões na Sabesp",
     "lead": "Um levantamento do Sisagua revelou 238 registros de Escherichia coli em 106 cidades paulistas, apontando queda na qualidade da água ligada à redução de pessoal após a privatização da Sabesp.",
