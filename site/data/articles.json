@@ -1,5 +1,63 @@
 [
   {
+    "id": "0c24a5e2-6a23-42e8-b684-934297fa99ed",
+    "titulo": "Trump reúne seis presidentes latinoamericanos com Cuba em foco",
+    "lead": "Em reunião no clube Mar-a-Lago, Donald Trump recebeu seis chefes de Estado da América Latina, colocando a situação de Cuba como principal assunto, sinalizando nova dinâmica nas relações hemisféricas.",
+    "categoria": "Política",
+    "pais": "América Latina",
+    "publicado_em": "2026-12-30T00:57:03.047438+00:00",
+    "fontes": [
+      "GDELT"
+    ],
+    "url_fonte_original": "https://www.abc.com.py/internacionales/2026/12/29/trump-reune-en-mar-a-lago-a-seis-presidentes-latinoamericanos-con-cuba-en-el-foco/",
+    "imagem": {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e2/Palm_Beach%2C_Florida.jpg/1280px-Palm_Beach%2C_Florida.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "fonte": "Wikimedia Commons",
+      "licenca": "CC BY 4.0",
+      "licenca_url": "https://creativecommons.org/licenses/by/4.0",
+      "nivel_licenca": "cc_by",
+      "tipo_busca": "lugar",
+      "autor": "Quintin Soloviev",
+      "url_pagina": "https://commons.wikimedia.org/wiki/File:Palm_Beach,_Florida.jpg",
+      "entidade": "Palm Beach, Flórida",
+      "verificada_em": "2026-12-30",
+      "photographer": "Quintin Soloviev",
+      "photographer_url": "https://commons.wikimedia.org/wiki/File:Palm_Beach,_Florida.jpg",
+      "pexels_url": "https://commons.wikimedia.org/wiki/File:Palm_Beach,_Florida.jpg",
+      "fonte_nome": "Wikimedia Commons",
+      "fonte_url": "https://commons.wikimedia.org/wiki/File:Palm_Beach,_Florida.jpg"
+    },
+    "imagem_busca": {
+      "entidades": [
+        "Donald Trump",
+        "Mar-a-Lago"
+      ],
+      "lugares": [
+        "Mar-a-Lago, Palm Beach",
+        "Palm Beach, Flórida"
+      ],
+      "palavras_chave": [
+        "Donald Trump meeting Latin American presidents Mar-a-Lago",
+        "Mar-a-Lago diplomatic summit",
+        "US foreign leaders meeting"
+      ]
+    },
+    "imagem_tentativas": 0,
+    "imagem_ultima_tentativa_em": null,
+    "selo_ia": "Conteúdo redigido com auxílio de inteligência artificial, a partir de fontes verificadas",
+    "traducoes": {
+      "es": {
+        "titulo": "Trump reúne a seis presidentes latinoamericanos con Cuba en foco",
+        "lead": "En reunión en el club Mar-a-Lago, Donald Trump recibió a seis jefes de Estado de América Latina, colocando la situación de Cuba como tema principal, señalando una nueva dinámica en las relaciones hemisféricas."
+      },
+      "en": {
+        "titulo": "Trump gathers six Latin American presidents with Cuba in focus",
+        "lead": "In a meeting at Mar-a-Lago, Donald Trump hosted six Latin American heads of state, making Cuba the main topic and signalling a new dynamic in hemispheric relations."
+      }
+    },
+    "atualizacao_de": null
+  },
+  {
     "id": "2b493228-b018-4513-84eb-28b2d6e89fd8",
     "titulo": "El Niño deixa 20 mortos e 4 desaparecidos na Bolívia",
     "lead": "Chuvas extremas ligadas ao fenômeno climático já mataram 20 pessoas e deixaram 4 desaparecidas na Bolívia, evidenciando a fragilidade da infraestrutura local.",
