@@ -1,5 +1,64 @@
 [
   {
+    "id": "c8a2baaa-38f3-41f1-b39a-157a6e1d40ba",
+    "titulo": "Brasil perde 12 mil empregos em novembro, mas ano avança",
+    "lead": "Em novembro, o país registrou perda de 12.751 empregos formais, mas o acumulado de janeiro a novembro ainda soma 1,25 milhão de vagas criadas, mantendo saldo positivo para 2026.",
+    "categoria": "Economia",
+    "pais": "Brasil",
+    "publicado_em": "2026-12-30T15:28:33.628968+00:00",
+    "fontes": [
+      "Agência Brasil"
+    ],
+    "url_fonte_original": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/brasil-perde-12-mil-empregos-em-novembro-saldo-do-ano-e-positivo",
+    "imagem": {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/84/CENU%2C_S%C3%A3o_Paulo%2C_Brasil.jpg/1280px-CENU%2C_S%C3%A3o_Paulo%2C_Brasil.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "fonte": "Wikimedia Commons",
+      "licenca": "CC0",
+      "licenca_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "nivel_licenca": "sem_restricoes",
+      "tipo_busca": "lugar",
+      "autor": "ikedaleo",
+      "url_pagina": "https://commons.wikimedia.org/wiki/File:CENU,_S%C3%A3o_Paulo,_Brasil.jpg",
+      "entidade": "São Paulo",
+      "verificada_em": "2026-12-30",
+      "photographer": "ikedaleo",
+      "photographer_url": "https://commons.wikimedia.org/wiki/File:CENU,_S%C3%A3o_Paulo,_Brasil.jpg",
+      "pexels_url": "https://commons.wikimedia.org/wiki/File:CENU,_S%C3%A3o_Paulo,_Brasil.jpg",
+      "fonte_nome": "Wikimedia Commons",
+      "fonte_url": "https://commons.wikimedia.org/wiki/File:CENU,_S%C3%A3o_Paulo,_Brasil.jpg"
+    },
+    "imagem_busca": {
+      "entidades": [
+        "Ministério do Trabalho e Emprego (Brasília)",
+        "Instituto Brasileiro de Geografia e Estatística (IBGE) headquarters",
+        "Palácio do Planalto"
+      ],
+      "lugares": [
+        "Ministério do Trabalho e Emprego, Brasília",
+        "São Paulo"
+      ],
+      "palavras_chave": [
+        "Brazil unemployment office November 2026",
+        "Brazil Ministry of Labor data release",
+        "Brazil job market statistics"
+      ]
+    },
+    "imagem_tentativas": 0,
+    "imagem_ultima_tentativa_em": null,
+    "selo_ia": "Conteúdo redigido com auxílio de inteligência artificial, a partir de fontes verificadas",
+    "traducoes": {
+      "es": {
+        "titulo": "Brasil pierde 12 mil empleos en noviembre, pero año avanza",
+        "lead": "En noviembre, el país registró una pérdida de 12.751 empleos formales, pero el acumulado de enero a noviembre sigue sumando 1,25 millones de vacantes creadas, manteniendo saldo positivo para 2026."
+      },
+      "en": {
+        "titulo": "Brazil loses 12,000 jobs in November, yet year stays positive",
+        "lead": "In November, the country recorded a loss of 12,751 formal jobs, but the January‑to‑November total still adds up to 1.25 million positions created, keeping a positive balance for 2026."
+      }
+    },
+    "atualizacao_de": null
+  },
+  {
     "id": "2118d5f0-ce4d-4a86-abe1-ec3a16f378e8",
     "titulo": "Venezuela derruba 320 edifícios danificados por terremotos",
     "lead": "Autoridades venezuelanas iniciam a demolição de 320 edifícios comprometidos pelos sismos de junho, visando evitar riscos de colapso e proteger a população nas áreas afetadas.",
