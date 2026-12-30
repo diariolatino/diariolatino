@@ -1,0 +1,60 @@
+{
+  "id": "a8e0c605-6765-4e82-9f52-a9f6704c957c",
+  "titulo": "EUA lançam ataque contra Cuba; Trump busca alívio pós-Maduro",
+  "lead": "Um ataque militar dos Estados Unidos sobre Cuba surpreendeu a região, enquanto o ex-presidente Donald Trump tenta se desvincular das consequências do caso do presidente venezuelano Nicolás Maduro.",
+  "corpo": "Explosões ecoaram na madrugada cubana, quando aeronaves americanas cruzaram o espaço aéreo da ilha, atingindo alvos estratégicos em Havana. Testemunhas relataram fumaça densa sobre o antigo Palácio da Revolução, enquanto sirenes de alerta soavam nas ruas. O incidente, ainda sem declaração oficial dos EUA, já gera ondas de tensão diplomática entre Washington e Havana.\n\nEm Washington, Donald Trump, que ainda mantém influência sobre setores do Partido Republicano, aproveitou a repercussão para lançar um discurso de defesa nacional, alegando que a ação foi resposta a supostas ameaças venezuelanas apoiadas por Cuba. O ex-presidente, que busca retornar ao cenário político, afirmou que o episódio pode servir como \"cobertura\" para aliviar a pressão internacional que recai sobre ele após o recente caso envolvendo o presidente Nicolás Maduro, acusado de violar sanções americanas.\n\nA comunidade internacional reagiu com cautela. A União Europeia pediu clareza, enquanto a Organização dos Estados Americanos (OEA) convocou uma reunião de emergência para avaliar possíveis violações da Carta das Nações Unidas. Em Cuba, o governo de Miguel Díaz‑Canel condenou o que chamou de \"agressão imperialista\" e prometeu responder de forma proporcional, sem detalhar os meios.\n\nAnalistas regionais veem o ataque como um teste de limites da política externa dos EUA na América Latina, especialmente num momento em que o continente busca maior autonomia frente a potências globais. Para Trump, a manobra pode ser uma tentativa de recuperar apoio entre eleitores que valorizam uma postura firme contra regimes considerados autoritários.\n\nEnquanto as negociações diplomáticas se desenrolam, a população cubana enfrenta interrupções de energia e comunicações, aumentando a pressão interna sobre o regime de Díaz‑Canel e levantando dúvidas sobre a estabilidade da região nas próximas semanas.",
+  "categoria": "Política",
+  "pais": "Cuba",
+  "publicado_em": "2026-12-30T21:34:08.436583+00:00",
+  "fontes": [
+    "GDELT"
+  ],
+  "url_fonte_original": "https://www.am.com.mx/leon/2026/12/30/ataque-de-eu-contra-cuba-trump-insinua-un-cambio-de-regimen-pero-no-halla-una-delcy-rodriguez-1882586.html",
+  "imagem": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6c/Donald_Trump_swearing_in_ceremony.jpg/1280px-Donald_Trump_swearing_in_ceremony.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "fonte": "Wikimedia Commons",
+    "licenca": "Public domain",
+    "licenca_url": "",
+    "nivel_licenca": "sem_restricoes",
+    "tipo_busca": "entidade",
+    "autor": "The White House",
+    "url_pagina": "https://commons.wikimedia.org/wiki/File:Donald_Trump_swearing_in_ceremony.jpg",
+    "entidade": "Donald Trump",
+    "verificada_em": "2026-12-30",
+    "photographer": "The White House",
+    "photographer_url": "https://commons.wikimedia.org/wiki/File:Donald_Trump_swearing_in_ceremony.jpg",
+    "pexels_url": "https://commons.wikimedia.org/wiki/File:Donald_Trump_swearing_in_ceremony.jpg",
+    "fonte_nome": "Wikimedia Commons",
+    "fonte_url": "https://commons.wikimedia.org/wiki/File:Donald_Trump_swearing_in_ceremony.jpg"
+  },
+  "imagem_busca": {
+    "entidades": [
+      "Donald Trump",
+      "Miguel Díaz‑Canel",
+      "Palácio da Revolução de Havana",
+      "Casa de la Moneda de Cuba"
+    ],
+    "lugares": [],
+    "palavras_chave": [
+      "Donald Trump speaking after US attack on Cuba",
+      "Cuba military response to US strike",
+      "US naval aircraft over Havana"
+    ]
+  },
+  "imagem_tentativas": 0,
+  "imagem_ultima_tentativa_em": null,
+  "selo_ia": "Conteúdo redigido com auxílio de inteligência artificial, a partir de fontes verificadas",
+  "traducoes": {
+    "es": {
+      "titulo": "EE.UU. lanzan ataque contra Cuba; Trump busca alivio tras Maduro",
+      "lead": "Un ataque militar de Estados Unidos sobre Cuba sorprendió a la región, mientras el ex‑presidente Donald Trump intenta desvincularse de las consecuencias del caso del presidente venezolano Nicolás Maduro.",
+      "cuerpo": "Explosiones resonaron en la madrugada cubana cuando aviones estadounidenses cruzaron el espacio aéreo de la isla, alcanzando objetivos estratégicos en La Habana. Testigos reportaron densa humareda sobre el antiguo Palacio de la Revolución, mientras sirenas de alerta sonaban en las calles. El incidente, aún sin declaración oficial de EE.UU., ya genera ondas de tensión diplomática entre Washington y La Habana.\n\nEn Washington, Donald Trump, que aún mantiene influencia sobre sectores del Partido Republicano, aprovechó la repercusión para lanzar un discurso de defensa nacional, alegando que la acción fue respuesta a supuestas amenazas venezolanas apoyadas por Cuba. El ex‑presidente afirmó que el episodio puede servir como \"cobertura\" para aliviar la presión internacional que recae sobre él tras el reciente caso que involucra al presidente Nicolás Maduro, acusado de violar sanciones estadounidenses.\n\nLa comunidad internacional reaccionó con cautela. La Unión Europea pidió claridad, mientras la Organización de los Estados Americanos (OEA) convocó una reunión de emergencia para evaluar posibles violaciones de la Carta de la ONU. En Cuba, el gobierno de Miguel Díaz‑Canel condenó lo que llamó \"agresión imperialista\" y prometió responder de forma proporcional, sin detallar los medios.\n\nAnalistas regionales ven el ataque como una prueba de los límites de la política exterior de EE.UU. en América Latina, especialmente en un momento en que el continente busca mayor autonomía frente a potencias globales. Para Trump, la maniobra puede ser un intento de recuperar apoyo entre votantes que valoran una postura firme contra regímenes considerados autoritarios.\n\nMientras se desarrollan las negociaciones diplomáticas, la población cubana enfrenta interrupciones de energía y comunicaciones, aumentando la presión interna sobre el régimen de Díaz‑Canel y generando dudas sobre la estabilidad de la región en las próximas semanas."
+    },
+    "en": {
+      "titulo": "US Launch Attack on Cuba; Trump Seeks Relief After Maduro Case",
+      "lead": "A US military strike on Cuba shocked the region, while former President Donald Trump tries to distance himself from the fallout of the Nicolás Maduro case.",
+      "cuerpo": "Explosions rang out in the Cuban pre‑dawn as American aircraft breached the island's airspace, hitting strategic targets in Havana. Witnesses reported thick smoke over the former Palace of the Revolution, while emergency sirens blared through the streets. The incident, still without an official US statement, has already sparked diplomatic tension between Washington and Havana.\n\nIn Washington, Donald Trump—still influential within Republican circles—used the fallout to deliver a national‑defense speech, claiming the action was a response to alleged Venezuelan threats backed by Cuba. The ex‑president said the episode could serve as \"cover\" to ease the international pressure mounting on him after the recent case involving President Nicolás Maduro, accused of breaching US sanctions.\n\nThe international community responded cautiously. The European Union called for clarity, while the Organization of American States convened an emergency meeting to assess possible UN Charter violations. In Cuba, President Miguel Díaz‑Canel condemned what he called \"imperialist aggression\" and promised a proportional response, without detailing the means.\n\nRegional analysts view the strike as a test of the limits of US foreign policy in Latin America, especially as the continent seeks greater autonomy from global powers. For Trump, the maneuver may be an attempt to regain support among voters who favor a tough stance against regimes deemed authoritarian.\n\nAs diplomatic talks unfold, Cuban citizens face power and communication outages, heightening internal pressure on Díaz‑Canel's regime and raising doubts about regional stability in the coming weeks."
+    }
+  },
+  "atualizacao_de": null
+}
