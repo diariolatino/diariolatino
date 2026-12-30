@@ -1,0 +1,48 @@
+{
+  "id": "2118d5f0-ce4d-4a86-abe1-ec3a16f378e8",
+  "titulo": "Venezuela derruba 320 edifícios danificados por terremotos",
+  "lead": "Autoridades venezuelanas iniciam a demolição de 320 edifícios comprometidos pelos sismos de junho, visando evitar riscos de colapso e proteger a população nas áreas afetadas.",
+  "corpo": "Trêscentos e vinte estruturas já foram marcadas para destruição, número que supera qualquer ação de limpeza urbana recente no país. As obras começam nas primeiras horas do dia, com equipes de demolição equipadas com máquinas pesadas e equipes de segurança para isolar as áreas. \n\nOs sismos que sacudiram o território venezuelano em junho deixaram centenas de casas, escolas e pequenos comércios em estado crítico, sem condições de habitabilidade. As autoridades afirmam que a decisão de demolir, ao invés de reparar, responde à urgência de eliminar riscos de colapso que podem colocar vidas em perigo. \n\nO governo venezuelano, por meio de seus órgãos de habitação e obras públicas, coordenou a logística, definindo rotas de retirada de entulho e preparando terrenos para futuras reconstruções. A população tem sido orientada a permanecer afastada das zonas de demolição, enquanto programas de reassentamento são avaliados. \n\nEspecialistas em gestão de desastres ressaltam que a remoção rápida de edificações comprometidas reduz a probabilidade de desabamentos inesperados, sobretudo em períodos de chuvas intensas. A iniciativa também abre espaço para projetos de moradia mais seguros, embora a falta de recursos financeiros ainda seja um obstáculo para a reconstrução em larga escala. \n\nEnquanto isso, organizações humanitárias acompanham o processo, oferecendo apoio temporário às famílias deslocadas e cobrando transparência na destinação dos recursos. A medida, ainda que dolorosa, reflete a tentativa do Estado de prevenir novas tragédias e restaurar a confiança nas áreas mais atingidas pelos temblores de junho.",
+  "categoria": "Segurança",
+  "pais": "Venezuela",
+  "publicado_em": "2026-12-30T07:32:38.270356+00:00",
+  "fontes": [
+    "GDELT"
+  ],
+  "url_fonte_original": "https://www.entornointeligente.com/venezuela-demuele-320-edificios-danados-por-terremotos-de-junio-2/",
+  "imagem": {
+    "url": "https://images.pexels.com/photos/15861615/pexels-photo-15861615.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
+    "photographer": "Doruk Aksel Anıl",
+    "photographer_url": "https://www.pexels.com/@doruk-aksel-anil-477355556",
+    "fonte_nome": "Pexels",
+    "fonte_url": "https://www.pexels.com/photo/destroyed-buildings-after-earthquake-15861615/"
+  },
+  "imagem_busca": {
+    "entidades": [
+      "Gobierno de Venezuela",
+      "Edificios demolidos en Venezuela"
+    ],
+    "lugares": [],
+    "palavras_chave": [
+      "Venezuela building demolition earthquake",
+      "Venezuela earthquake damaged buildings",
+      "Venezuela demolition site"
+    ]
+  },
+  "imagem_tentativas": 0,
+  "imagem_ultima_tentativa_em": null,
+  "selo_ia": "Conteúdo redigido com auxílio de inteligência artificial, a partir de fontes verificadas",
+  "traducoes": {
+    "es": {
+      "titulo": "Venezuela derriba 320 edificios dañados por sismos",
+      "lead": "Autoridades venezolanas inician la demolición de 320 edificios comprometidos por los sismos de junio, con el objetivo de evitar riesgos de colapso y proteger a la población en las zonas afectadas.",
+      "corpo": "Trescientos veinte estructuras ya fueron marcadas para su destrucción, cifra que supera cualquier acción de limpieza urbana reciente en el país. Las obras comienzan en las primeras horas del día, con equipos de demolición equipados con maquinaria pesada y personal de seguridad para aislar las áreas.\n\nLos sismos que sacudieron el territorio venezolano en junio dejaron cientos de casas, escuelas y pequeños comercios en estado crítico, sin condiciones de habitabilidad. Las autoridades afirman que la decisión de demoler, en lugar de reparar, responde a la urgencia de eliminar riesgos de colapso que pueden poner vidas en peligro.\n\nEl gobierno venezolano, a través de sus organismos de vivienda y obras públicas, coordinó la logística, definiendo rutas de retiro de escombros y preparando terrenos para futuras reconstrucciones. La población ha sido orientada a mantenerse alejada de las zonas de demolición, mientras se evalúan programas de reasentamiento.\n\nEspecialistas en gestión de desastres resaltan que la eliminación rápida de edificaciones comprometidas reduce la probabilidad de derrumbes inesperados, sobre todo en períodos de lluvias intensas. La iniciativa también abre espacio para proyectos de vivienda más seguros, aunque la falta de recursos financieros sigue siendo un obstáculo para la reconstrucción a gran escala.\n\nMientras tanto, organizaciones humanitarias siguen el proceso, ofreciendo apoyo temporal a las familias desplazadas y exigiendo transparencia en la asignación de recursos. La medida, aunque dolorosa, refleja el intento del Estado de prevenir nuevas tragedias y restaurar la confianza en las áreas más golpeadas por los temblores de junio."
+    },
+    "en": {
+      "titulo": "Venezuela tears down 320 quake-damaged buildings",
+      "lead": "Venezuelan authorities have begun demolishing 320 structures compromised by June's earthquakes, aiming to prevent collapse risks and protect residents in the affected zones.",
+      "corpo": "Three hundred and twenty buildings have already been slated for demolition, a figure that exceeds any recent urban‑clearing effort in the country. Work starts in the early hours, with demolition crews equipped with heavy machinery and safety teams cordoning off the sites.\n\nThe June tremors that rattled Venezuela left hundreds of homes, schools and small businesses in a critical state, unfit for occupation. Officials say the choice to tear down rather than repair reflects the urgency of removing collapse hazards that could endanger lives.\n\nThe Venezuelan government, through its housing and public works agencies, coordinated logistics, mapping debris‑removal routes and preparing land for future reconstruction. Residents have been urged to stay clear of demolition zones while resettlement plans are evaluated.\n\nDisaster‑management experts note that swift removal of compromised structures reduces the likelihood of unexpected collapses, especially during heavy rains. The move also opens space for safer housing projects, although limited financial resources remain a barrier to large‑scale rebuilding.\n\nHumanitarian groups are monitoring the process, providing temporary aid to displaced families and demanding transparency in fund allocation. Though painful, the action underscores the state's effort to prevent further tragedies and rebuild confidence in the areas hardest hit by June's quakes."
+    }
+  },
+  "atualizacao_de": null
+}

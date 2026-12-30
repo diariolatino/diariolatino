@@ -1,5 +1,50 @@
 [
   {
+    "id": "2118d5f0-ce4d-4a86-abe1-ec3a16f378e8",
+    "titulo": "Venezuela derruba 320 edifícios danificados por terremotos",
+    "lead": "Autoridades venezuelanas iniciam a demolição de 320 edifícios comprometidos pelos sismos de junho, visando evitar riscos de colapso e proteger a população nas áreas afetadas.",
+    "categoria": "Segurança",
+    "pais": "Venezuela",
+    "publicado_em": "2026-12-30T07:32:38.270356+00:00",
+    "fontes": [
+      "GDELT"
+    ],
+    "url_fonte_original": "https://www.entornointeligente.com/venezuela-demuele-320-edificios-danados-por-terremotos-de-junio-2/",
+    "imagem": {
+      "url": "https://images.pexels.com/photos/15861615/pexels-photo-15861615.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
+      "photographer": "Doruk Aksel Anıl",
+      "photographer_url": "https://www.pexels.com/@doruk-aksel-anil-477355556",
+      "fonte_nome": "Pexels",
+      "fonte_url": "https://www.pexels.com/photo/destroyed-buildings-after-earthquake-15861615/"
+    },
+    "imagem_busca": {
+      "entidades": [
+        "Gobierno de Venezuela",
+        "Edificios demolidos en Venezuela"
+      ],
+      "lugares": [],
+      "palavras_chave": [
+        "Venezuela building demolition earthquake",
+        "Venezuela earthquake damaged buildings",
+        "Venezuela demolition site"
+      ]
+    },
+    "imagem_tentativas": 0,
+    "imagem_ultima_tentativa_em": null,
+    "selo_ia": "Conteúdo redigido com auxílio de inteligência artificial, a partir de fontes verificadas",
+    "traducoes": {
+      "es": {
+        "titulo": "Venezuela derriba 320 edificios dañados por sismos",
+        "lead": "Autoridades venezolanas inician la demolición de 320 edificios comprometidos por los sismos de junio, con el objetivo de evitar riesgos de colapso y proteger a la población en las zonas afectadas."
+      },
+      "en": {
+        "titulo": "Venezuela tears down 320 quake-damaged buildings",
+        "lead": "Venezuelan authorities have begun demolishing 320 structures compromised by June's earthquakes, aiming to prevent collapse risks and protect residents in the affected zones."
+      }
+    },
+    "atualizacao_de": null
+  },
+  {
     "id": "0c24a5e2-6a23-42e8-b684-934297fa99ed",
     "titulo": "Trump reúne seis presidentes latinoamericanos com Cuba em foco",
     "lead": "Em reunião no clube Mar-a-Lago, Donald Trump recebeu seis chefes de Estado da América Latina, colocando a situação de Cuba como principal assunto, sinalizando nova dinâmica nas relações hemisféricas.",
