@@ -1,5 +1,62 @@
 [
   {
+    "id": "d5ef40ff-002c-4d1a-84fe-e04cbca14629",
+    "titulo": "Atualização: Trump amplia apoio latino ao ataque contra Cuba",
+    "lead": "Em Mar-a-Lago, mais de uma dezena de presidentes latino‑americanos assinam declaração que legitima a agressão dos EUA a Cuba, reforçando o “Escudo das Américas”.",
+    "categoria": "Política",
+    "pais": "Cuba",
+    "publicado_em": "2026-12-31T08:47:45.732094+00:00",
+    "fontes": [
+      "Agência Brasil"
+    ],
+    "url_fonte_original": "https://agenciabrasil.ebc.com.br/internacional/noticia/2026-12/apos-ataque-cuba-trump-reune-apoio-de-aliados-latino-americanos",
+    "imagem": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/b/b9/Trump_at_King_Khalid_International_Airport.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "fonte": "Wikimedia Commons",
+      "licenca": "Public domain",
+      "licenca_url": "",
+      "nivel_licenca": "sem_restricoes",
+      "tipo_busca": "entidade",
+      "autor": "Shealeah Craighead",
+      "url_pagina": "https://commons.wikimedia.org/wiki/File:Trump_at_King_Khalid_International_Airport.jpg",
+      "entidade": "Donald Trump",
+      "verificada_em": "2026-12-31",
+      "photographer": "Shealeah Craighead",
+      "photographer_url": "https://commons.wikimedia.org/wiki/File:Trump_at_King_Khalid_International_Airport.jpg",
+      "pexels_url": "https://commons.wikimedia.org/wiki/File:Trump_at_King_Khalid_International_Airport.jpg",
+      "fonte_nome": "Wikimedia Commons",
+      "fonte_url": "https://commons.wikimedia.org/wiki/File:Trump_at_King_Khalid_International_Airport.jpg"
+    },
+    "imagem_busca": {
+      "entidades": [
+        "Donald Trump",
+        "Javier Milei",
+        "Mar-a-Lago",
+        "Casa Branca"
+      ],
+      "lugares": [],
+      "palavras_chave": [
+        "Donald Trump Mar-a-Lago meeting with Latin American presidents",
+        "Javier Milei at Mar-a-Lago",
+        "Escudo das Américas declaration signing"
+      ]
+    },
+    "imagem_tentativas": 0,
+    "imagem_ultima_tentativa_em": null,
+    "selo_ia": "Conteúdo redigido com auxílio de inteligência artificial, a partir de fontes verificadas",
+    "traducoes": {
+      "es": {
+        "titulo": "Actualización: Trump amplía apoyo latino al ataque contra Cuba",
+        "lead": "En Mar-a-Lago, más de una docena de presidentes latinoamericanos firman una declaración que legitima la agresión de EE.UU. a Cuba, reforzando el \"Escudo de las Américas\"."
+      },
+      "en": {
+        "titulo": "Update: Trump Expands Latin Support for Cuba Attack",
+        "lead": "At Mar-a-Lago, more than a dozen Latin American presidents sign a declaration that legitimizes the U.S. assault on Cuba, bolstering the \"Shield of the Americas\"."
+      }
+    },
+    "atualizacao_de": "0c24a5e2-6a23-42e8-b684-934297fa99ed"
+  },
+  {
     "id": "a5e053ea-e935-486a-aab2-39a6018ddd6a",
     "titulo": "Argentina registra 37 mortes por calor extremo de 55°C",
     "lead": "Onda de calor histórica atinge a Argentina com termômetros marcando 55°C, resultando em 37 óbitos e sobrecarregando o sistema de saúde local.",
