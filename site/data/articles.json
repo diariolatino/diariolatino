@@ -1,5 +1,52 @@
 [
   {
+    "id": "a5e053ea-e935-486a-aab2-39a6018ddd6a",
+    "titulo": "Argentina registra 37 mortes por calor extremo de 55°C",
+    "lead": "Onda de calor histórica atinge a Argentina com termômetros marcando 55°C, resultando em 37 óbitos e sobrecarregando o sistema de saúde local.",
+    "categoria": "Sociedade",
+    "pais": "Argentina",
+    "publicado_em": "2026-12-31T01:55:13.358983+00:00",
+    "fontes": [
+      "GDELT"
+    ],
+    "url_fonte_original": "https://www.subrayado.com.uy/al-menos-37-muertos-ola-calor-argentina-la-temperatura-llego-los-55-n1027342",
+    "imagem": {
+      "url": "https://images.pexels.com/photos/34104793/pexels-photo-34104793.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
+      "photographer": "Aleson Padilha",
+      "photographer_url": "https://www.pexels.com/@aleson-padilha-945919991",
+      "fonte_nome": "Pexels",
+      "fonte_url": "https://www.pexels.com/photo/paramedic-assisting-near-ambulance-vehicle-34104793/"
+    },
+    "imagem_busca": {
+      "entidades": [
+        "Sistema de saúde argentino",
+        "Argentina"
+      ],
+      "lugares": [
+        "Argentina"
+      ],
+      "palavras_chave": [
+        "Argentina heat wave emergency medical response",
+        "Extreme heat wave in South America",
+        "Hot weather crowd seeking shade"
+      ]
+    },
+    "imagem_tentativas": 0,
+    "imagem_ultima_tentativa_em": null,
+    "selo_ia": "Conteúdo redigido com auxílio de inteligência artificial, a partir de fontes verificadas",
+    "traducoes": {
+      "es": {
+        "titulo": "Argentina registra 37 muertes por calor extremo de 55°C",
+        "lead": "Onda de calor histórica atinge la Argentina con termómetros marcando 55°C, resultando en 37 óbitos y sobrecargando el sistema de salud local."
+      },
+      "en": {
+        "titulo": "Argentina records 37 deaths from extreme 55°C heat",
+        "lead": "Historic heat wave hits Argentina with thermometers marking 55°C, resulting in 37 deaths and overloading the local health system."
+      }
+    },
+    "atualizacao_de": null
+  },
+  {
     "id": "a8e0c605-6765-4e82-9f52-a9f6704c957c",
     "titulo": "EUA lançam ataque contra Cuba; Trump busca alívio pós-Maduro",
     "lead": "Um ataque militar dos Estados Unidos sobre Cuba surpreendeu a região, enquanto o ex-presidente Donald Trump tenta se desvincular das consequências do caso do presidente venezuelano Nicolás Maduro.",

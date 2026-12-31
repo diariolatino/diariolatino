@@ -1,0 +1,50 @@
+{
+  "id": "a5e053ea-e935-486a-aab2-39a6018ddd6a",
+  "titulo": "Argentina registra 37 mortes por calor extremo de 55°C",
+  "lead": "Onda de calor histórica atinge a Argentina com termômetros marcando 55°C, resultando em 37 óbitos e sobrecarregando o sistema de saúde local.",
+  "corpo": "Trinta e sete pessoas perderam a vida na Argentina devido a uma onda de calor severa, com temperaturas que alcançaram o recorde de 55 graus Celsius. O fenômeno meteorológico extremo colocou em risco a população e desafiou as estruturas de resposta a emergências do país.\n\nA intensidade do calor gerou um aumento significativo nos atendimentos hospitalares, pressionando a capacidade dos serviços de saúde. As autoridades locais alertam para os perigos de exposição direta ao sol e a necessidade de hidratação constante durante os dias de pico térmico.\n\nEste evento climático destaca a vulnerabilidade da região sul da América Latina às mudanças climáticas, que tendem a intensificar eventos extremos como secas e ondas de calor. A comunidade internacional observa com atenção os impactos humanitários e econômicos dessa crise sanitária na Argentina.",
+  "categoria": "Sociedade",
+  "pais": "Argentina",
+  "publicado_em": "2026-12-31T01:55:13.358983+00:00",
+  "fontes": [
+    "GDELT"
+  ],
+  "url_fonte_original": "https://www.subrayado.com.uy/al-menos-37-muertos-ola-calor-argentina-la-temperatura-llego-los-55-n1027342",
+  "imagem": {
+    "url": "https://images.pexels.com/photos/34104793/pexels-photo-34104793.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
+    "photographer": "Aleson Padilha",
+    "photographer_url": "https://www.pexels.com/@aleson-padilha-945919991",
+    "fonte_nome": "Pexels",
+    "fonte_url": "https://www.pexels.com/photo/paramedic-assisting-near-ambulance-vehicle-34104793/"
+  },
+  "imagem_busca": {
+    "entidades": [
+      "Sistema de saúde argentino",
+      "Argentina"
+    ],
+    "lugares": [
+      "Argentina"
+    ],
+    "palavras_chave": [
+      "Argentina heat wave emergency medical response",
+      "Extreme heat wave in South America",
+      "Hot weather crowd seeking shade"
+    ]
+  },
+  "imagem_tentativas": 0,
+  "imagem_ultima_tentativa_em": null,
+  "selo_ia": "Conteúdo redigido com auxílio de inteligência artificial, a partir de fontes verificadas",
+  "traducoes": {
+    "es": {
+      "titulo": "Argentina registra 37 muertes por calor extremo de 55°C",
+      "lead": "Onda de calor histórica atinge la Argentina con termómetros marcando 55°C, resultando en 37 óbitos y sobrecargando el sistema de salud local.",
+      "corpo": "Treinta y siete personas perdieron la vida en Argentina debido a una ola de calor severa, con temperaturas que alcanzaron el récord de 55 grados Celsius. El fenómeno meteorológico extremo puso en riesgo a la población y desafió las estructuras de respuesta a emergencias del país.\n\nLa intensidad del calor generó un aumento significativo en las atenciones hospitalarias, presionando la capacidad de los servicios de salud. Las autoridades locales alertan sobre los peligros de la exposición directa al sol y la necesidad de hidratación constante durante los días de pico térmico.\n\nEste evento climático destaca la vulnerabilidad de la región sur de América Latina a los cambios climáticos, que tienden a intensificar eventos extremos como sequías y olas de calor. La comunidad internacional observa con atención los impactos humanitarios y económicos de esta crisis sanitaria en Argentina."
+    },
+    "en": {
+      "titulo": "Argentina records 37 deaths from extreme 55°C heat",
+      "lead": "Historic heat wave hits Argentina with thermometers marking 55°C, resulting in 37 deaths and overloading the local health system.",
+      "corpo": "Thirty-seven people lost their lives in Argentina due to a severe heat wave, with temperatures reaching a record of 55 degrees Celsius. The extreme weather phenomenon put the population at risk and challenged the country's emergency response structures.\n\nThe intensity of the heat generated a significant increase in hospital visits, pressuring the capacity of health services. Local authorities warn of the dangers of direct sun exposure and the need for constant hydration during peak heat days.\n\nThis climate event highlights the vulnerability of South America's southern region to climate change, which tends to intensify extreme events such as droughts and heat waves. The international community watches closely the humanitarian and economic impacts of this health crisis in Argentina."
+    }
+  },
+  "atualizacao_de": null
+}
