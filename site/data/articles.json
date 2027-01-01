@@ -1,5 +1,67 @@
 [
   {
+    "id": "78609e7b-1e8a-4163-8e82-2daa99c3abac",
+    "titulo": "Bogotá arrecada mais de US$ 772 bilhões em 2026 com Alivios",
+    "lead": "A capital colombiana registrou mais de US$ 772 bilhões em receitas tributárias e não tributárias, impulsionada pelo programa Alivios 2026, reforçando sua capacidade de investimento em serviços públicos.",
+    "categoria": "Economia",
+    "pais": "Colombia",
+    "publicado_em": "2027-01-01T03:02:58.051115+00:00",
+    "fontes": [
+      "GDELT"
+    ],
+    "url_fonte_original": "https://www.radiosantafe.com/2026/12/31/con-los-alivios-2026-bogota-recaudo-mas-de-772-mil-millones-por-obligaciones-tributarias-y-no-tributarias/",
+    "imagem": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/9/9c/La_vegetaci%C3%B3n_de_Bogot%C3%A1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "fonte": "Wikimedia Commons",
+      "licenca": "CC BY 4.0",
+      "licenca_url": "https://creativecommons.org/licenses/by/4.0",
+      "nivel_licenca": "cc_by",
+      "tipo_busca": "lugar",
+      "autor": "Ferferic",
+      "url_pagina": "https://commons.wikimedia.org/wiki/File:La_vegetaci%C3%B3n_de_Bogot%C3%A1.jpg",
+      "entidade": "Bogotá",
+      "verificada_em": "2027-01-01",
+      "photographer": "Ferferic",
+      "photographer_url": "https://commons.wikimedia.org/wiki/File:La_vegetaci%C3%B3n_de_Bogot%C3%A1.jpg",
+      "pexels_url": "https://commons.wikimedia.org/wiki/File:La_vegetaci%C3%B3n_de_Bogot%C3%A1.jpg",
+      "fonte_nome": "Wikimedia Commons",
+      "fonte_url": "https://commons.wikimedia.org/wiki/File:La_vegetaci%C3%B3n_de_Bogot%C3%A1.jpg"
+    },
+    "imagem_busca": {
+      "entidades": [
+        "Bogotá City Hall",
+        "Bogotá Metropolitan Police",
+        "Bogotá City Hall building",
+        "Colombian Ministry of Finance"
+      ],
+      "lugares": [
+        "Bogotá City Hall",
+        "Bogotá",
+        "Colombia"
+      ],
+      "palavras_chave": [
+        "Bogotá",
+        "recaudación",
+        "impuestos",
+        "finanzas"
+      ]
+    },
+    "imagem_tentativas": 0,
+    "imagem_ultima_tentativa_em": null,
+    "selo_ia": "Conteúdo redigido com auxílio de inteligência artificial, a partir de fontes verificadas",
+    "traducoes": {
+      "es": {
+        "titulo": "Bogotá recauda más de 772 mil millones de dólares con Alivios 2026",
+        "lead": "La capital colombiana registró más de 772 mil millones de dólares en ingresos tributarios y no tributarios, impulsando su capacidad de inversión en servicios públicos."
+      },
+      "en": {
+        "titulo": "Bogotá Raises Over $772 Billion with Alivios 2026",
+        "lead": "The Colombian capital logged more than $772 billion in tax and non‑tax revenues, boosting its capacity to invest in public services."
+      }
+    },
+    "atualizacao_de": null
+  },
+  {
     "id": "561d0196-07cb-448c-be8c-4304df85751d",
     "titulo": "Potências da ONU condenam ataque dos EUA a Cuba",
     "lead": "Em reunião de emergência, China, Rússia, França e Reino Unido denunciaram a ofensiva militar americana contra Havana, alegando violação ao direito internacional e pedindo moderação dos EUA.",
