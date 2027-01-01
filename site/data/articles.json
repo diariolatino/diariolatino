@@ -1,5 +1,47 @@
 [
   {
+    "id": "11391618-19b0-415e-90f7-d5ee8a61ee76",
+    "titulo": "Chuva intensa alerta sete províncias dominicanas",
+    "lead": "Hoje, fortes chuvas levaram o governo dominicano a declarar alertas em sete províncias, colocando em risco inundações e deslocamentos de comunidades locais, especialmente em áreas costeiras.",
+    "categoria": "Sociedade",
+    "pais": "República Dominicana",
+    "publicado_em": "2027-01-01T18:42:30.678622+00:00",
+    "fontes": [
+      "GDELT"
+    ],
+    "url_fonte_original": "https://acento.com.do/ecologia/clima-en-republica-dominicana-hoy-lluvias-ponen-en-alerta-a-siete-provincias-9817745.html",
+    "imagem": {
+      "url": "https://images.pexels.com/photos/5924836/pexels-photo-5924836.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
+      "photographer": "Lucas Pezeta",
+      "photographer_url": "https://www.pexels.com/@lucaspezeta",
+      "fonte_nome": "Pexels",
+      "fonte_url": "https://www.pexels.com/photo/cloudless-sky-over-residential-buildings-5924836/"
+    },
+    "imagem_busca": {
+      "entidades": [
+        "Departamento de Meteorologia de la República Dominicana",
+        "Gobierno de la República Dominicana",
+        "Banco Central de la República Dominicana"
+      ],
+      "lugares": [],
+      "palavras_chave": [
+        "chuva",
+        "alerta meteorológico",
+        "República Dominicana"
+      ]
+    },
+    "imagem_tentativas": 0,
+    "imagem_ultima_tentativa_em": null,
+    "selo_ia": "Conteúdo redigido com auxílio de inteligência artificial, a partir de fontes verificadas",
+    "traducoes": {
+      "es": {
+        "titulo": "Lluvias intensas alertan a siete provincias dominicanas",
+        "lead": "Hoy, fuertes lluvias han llevado al gobierno dominicano a declarar alertas en siete provincias, poniendo en riesgo inundaciones y desplazamientos de comunidades locales, especialmente en zonas costeras."
+      }
+    },
+    "atualizacao_de": null
+  },
+  {
     "id": "73c4c707-4596-4013-95e0-b48954bb8c77",
     "titulo": "Atualização: Mais de 100 especialistas dos EUA chamam ataque a Cuba de ilegal",
     "lead": "Mais de 100 estudiosos de direito internacional sediados nos EUA declararam a agressão de Donald Trump contra Cuba como ilegal, citando a Carta das Nações Unidas e a falta de ameaça iminente.",

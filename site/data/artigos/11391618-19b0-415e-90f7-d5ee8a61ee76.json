@@ -1,0 +1,44 @@
+{
+  "id": "11391618-19b0-415e-90f7-d5ee8a61ee76",
+  "titulo": "Chuva intensa alerta sete províncias dominicanas",
+  "lead": "Hoje, fortes chuvas levaram o governo dominicano a declarar alertas em sete províncias, colocando em risco inundações e deslocamentos de comunidades locais, especialmente em áreas costeiras.",
+  "corpo": "A chuva torrencial que se estende desde a madrugada de hoje tem inundado bairros da capital e áreas rurais, exigindo atenção imediata das autoridades locais. Em resposta, o Serviço Meteorológico Nacional (SMN) emitiu alertas de alarme para sete províncias, incluindo a região norte e a zona costeira, onde o risco de deslizamentos aumenta. O governo dominicano, por meio do Ministério da Defesa Civil, mobilizou equipes de resgate e recursos de bombeiros para prevenir danos e proteger as comunidades mais vulneráveis. Especialistas apontam que a combinação de chuvas intensas e solos saturados pode levar a alagamentos em rios e córregos, especialmente nas áreas de baixa altitude. As autoridades recomendam que os moradores evitem áreas de risco, mantenham-se informados por meio de boletins meteorológicos e sigam as orientações das autoridades locais. A situação continua em evolução, e o SMN continuará monitorando as condições climáticas e atualizando as alertas conforme necessário. Além disso, os agricultores nas regiões afetadas já relataram prejuízos nas lavouras de café e banana, o que pode afetar a produção local e os preços no mercado interno. Os residentes de áreas urbanas foram instruídos a desligar eletricidade em áreas inundadas para evitar acidentes elétricos, enquanto os veículos de emergência foram posicionados em pontos estratégicos. A comunidade internacional, incluindo a Organização das Nações Unidas, acompanhou a situação e se posicionou para oferecer ajuda humanitária caso a necessidade se intensifique. O alerta faz parte do Plano Nacional de Gestão de Riscos de Desastres, que visa coordenar ações entre diferentes órgãos governamentais e a sociedade civil. Os cidadãos são encorajados a verificar as atualizações nas redes sociais e no site oficial do SMN, onde se disponibilizam mapas interativos e instruções de evacuação. A expectativa é que as chuvas diminuam gradualmente nas próximas 48 horas, mas as autoridades permanecem vigilantes diante de possíveis mudanças climáticas repentinas.",
+  "categoria": "Sociedade",
+  "pais": "República Dominicana",
+  "publicado_em": "2027-01-01T18:42:30.678622+00:00",
+  "fontes": [
+    "GDELT"
+  ],
+  "url_fonte_original": "https://acento.com.do/ecologia/clima-en-republica-dominicana-hoy-lluvias-ponen-en-alerta-a-siete-provincias-9817745.html",
+  "imagem": {
+    "url": "https://images.pexels.com/photos/5924836/pexels-photo-5924836.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
+    "photographer": "Lucas Pezeta",
+    "photographer_url": "https://www.pexels.com/@lucaspezeta",
+    "fonte_nome": "Pexels",
+    "fonte_url": "https://www.pexels.com/photo/cloudless-sky-over-residential-buildings-5924836/"
+  },
+  "imagem_busca": {
+    "entidades": [
+      "Departamento de Meteorologia de la República Dominicana",
+      "Gobierno de la República Dominicana",
+      "Banco Central de la República Dominicana"
+    ],
+    "lugares": [],
+    "palavras_chave": [
+      "chuva",
+      "alerta meteorológico",
+      "República Dominicana"
+    ]
+  },
+  "imagem_tentativas": 0,
+  "imagem_ultima_tentativa_em": null,
+  "selo_ia": "Conteúdo redigido com auxílio de inteligência artificial, a partir de fontes verificadas",
+  "traducoes": {
+    "es": {
+      "titulo": "Lluvias intensas alertan a siete provincias dominicanas",
+      "lead": "Hoy, fuertes lluvias han llevado al gobierno dominicano a declarar alertas en siete provincias, poniendo en riesgo inundaciones y desplazamientos de comunidades locales, especialmente en zonas costeras.",
+      "corpo": "La lluvia torrencial que se extiende desde la madrugada de hoy ha inundado barrios de la capital y áreas rurales, exigiendo la atención inmediata de las autoridades locales. En respuesta, el Servicio Meteorológico Nacional (SMN) emitió alertas de alarma para siete provincias, incluyendo la región norte y la zona costera, donde aumenta el riesgo de deslizamientos. El gobierno dominicano, a través del Ministerio de Defensa Civil, movilizó equipos de rescate y recursos de bomberos para prevenir daños y proteger a las comunidades más vulnerables. Los expertos señalan que la combinación de lluvias intensas y suelos saturados puede provocar inundaciones en ríos y arroyos, especialmente en zonas de baja altitud. Las autoridades recomiendan que los residentes eviten áreas de riesgo, se mantengan informados a través de boletines meteorológicos y sigan las orientaciones de las autoridades locales. La situación sigue evolucionando, y el SMN continuará monitoreando las condiciones climáticas y actualizando las alertas según sea necesario. Además, los agricultores en las regiones afectadas ya han reportado pérdidas en cultivos de café y plátano, lo que puede afectar la producción local y los precios en el mercado interno. Los residentes urbanos fueron instruidos a apagar la electricidad en áreas inundadas para evitar accidentes eléctricos, mientras que los vehículos de emergencia se posicionaron en puntos estratégicos. La comunidad internacional, incluida la Organización de las Naciones Unidas, ha seguido la situación y se ha posicionado para ofrecer ayuda humanitaria en caso de que la necesidad se intensifique. La alerta forma parte del Plan Nacional de Gestión de Riesgos de Desastres, que busca coordinar acciones entre diferentes organismos gubernamentales y la sociedad civil. Los ciudadanos son alentados a verificar actualizaciones en redes sociales y en el sitio web oficial del SMN, donde se ofrecen mapas interactivos e instrucciones de evacuación. Se espera que las lluvias disminuyan gradualmente en las próximas 48 horas, pero las autoridades permanecen vigilantes ante posibles cambios climáticos repentinos."
+    }
+  },
+  "atualizacao_de": null
+}
