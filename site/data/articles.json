@@ -1,5 +1,54 @@
 [
   {
+    "id": "1a18a65c-0203-4ac0-9e5d-63cf96cd0eed",
+    "titulo": "Atualização: ONU agenda reunião de emergência sobre ataque dos EUA a Cuba",
+    "lead": "O Conselho de Segurança da ONU convocou reunião extraordinária nesta terça‑feira (29) para analisar o ataque militar dos Estados Unidos a Cuba, pedido pela delegação cubana e apoiado por China e Rússia.",
+    "categoria": "Política",
+    "pais": "Cuba",
+    "publicado_em": "2027-01-02T06:55:53.152826+00:00",
+    "fontes": [
+      "Agência Brasil"
+    ],
+    "url_fonte_original": "https://agenciabrasil.ebc.com.br/internacional/noticia/2026-12/conselho-de-seguranca-da-onu-se-reune-para-discutir-ataque-cuba",
+    "imagem": {
+      "url": "https://images.pexels.com/photos/36207471/pexels-photo-36207471.jpeg?auto=compress&cs=tinysrgb&h=650&w=940",
+      "photographer": "Christian Wasserfallen",
+      "photographer_url": "https://www.pexels.com/@christian-wasserfallen-14125573",
+      "fonte_nome": "Pexels",
+      "fonte_url": "https://www.pexels.com/photo/swiss-parliament-council-chamber-in-bern-36207471/"
+    },
+    "imagem_busca": {
+      "entidades": [
+        "Conselho de Segurança da ONU",
+        "Delegação cubana na ONU",
+        "Secretário‑Geral António Guterres"
+      ],
+      "lugares": [
+        "Sala de Reuniões do Conselho de Segurança da ONU, Nova Iorque",
+        "Sede da ONU, Nova Iorque"
+      ],
+      "palavras_chave": [
+        "United Nations Security Council meeting New York",
+        "Cuba United Nations",
+        "UN headquarters New York"
+      ]
+    },
+    "imagem_tentativas": 0,
+    "imagem_ultima_tentativa_em": null,
+    "selo_ia": "Conteúdo redigido com auxílio de inteligência artificial, a partir de fontes verificadas",
+    "traducoes": {
+      "es": {
+        "titulo": "Actualización: ONU agenda reunión de emergencia sobre ataque de EE. UU. a Cuba",
+        "lead": "El Consejo de Seguridad de la ONU convocó una reunión extraordinaria este martes (29) para analizar el ataque militar de Estados Unidos a Cuba, solicitado por la delegación cubana y respaldado por China y Rusia."
+      },
+      "en": {
+        "titulo": "Update: UN Schedules Emergency Security Council Meeting on US Attack on Cuba",
+        "lead": "The UN Security Council has called an extraordinary meeting this Tuesday (29) to examine the United States' military attack on Cuba, a session requested by Havana’s delegation and backed by China and Russia."
+      }
+    },
+    "atualizacao_de": "561d0196-07cb-448c-be8c-4304df85751d"
+  },
+  {
     "id": "b3ac4cb1-a786-4cc5-934f-be47213ec166",
     "titulo": "Multas de trânsito ficam digitais a partir de 1º de janeiro",
     "lead": "A partir de 1º de janeiro de 2027, motoristas e proprietários de veículos receberão as notificações de infrações via aplicativo CNH e portal da Senatran, eliminando o papel.",
