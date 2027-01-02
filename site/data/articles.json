@@ -1,5 +1,64 @@
 [
   {
+    "id": "843abec5-bbb7-4c1d-ae89-59b7e2113cad",
+    "titulo": "Banco Central impõe limites menores ao rotativo em julho",
+    "lead": "A partir de 1º de julho, o Banco Central reduzirá os limites de crédito rotativo para quem usar o cartão de forma recorrente, após exigir o cruzamento de dados consolidado desde 1º de janeiro, para conter o superendividamento das famílias brasileiras.",
+    "categoria": "Economia",
+    "pais": "Brasil",
+    "publicado_em": "2027-01-02T14:13:44.098441+00:00",
+    "fontes": [
+      "Agência Brasil"
+    ],
+    "url_fonte_original": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/cartoes-de-credito-terao-novas-regras-partir-de-janeiro",
+    "imagem": {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fc/CDR_-_Comiss%C3%A3o_de_Desenvolvimento_Regional_e_Turismo_%2854533216345%29.jpg/1280px-CDR_-_Comiss%C3%A3o_de_Desenvolvimento_Regional_e_Turismo_%2854533216345%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "fonte": "Wikimedia Commons",
+      "licenca": "CC BY 2.0",
+      "licenca_url": "https://creativecommons.org/licenses/by/2.0",
+      "nivel_licenca": "cc_by",
+      "tipo_busca": "lugar",
+      "autor": "Agência Senado from Brasilia, Brazil",
+      "url_pagina": "https://commons.wikimedia.org/wiki/File:CDR_-_Comiss%C3%A3o_de_Desenvolvimento_Regional_e_Turismo_(54533216345).jpg",
+      "entidade": "Setor financeiro de Brasília",
+      "verificada_em": "2027-01-02",
+      "photographer": "Agência Senado from Brasilia, Brazil",
+      "photographer_url": "https://commons.wikimedia.org/wiki/File:CDR_-_Comiss%C3%A3o_de_Desenvolvimento_Regional_e_Turismo_(54533216345).jpg",
+      "pexels_url": "https://commons.wikimedia.org/wiki/File:CDR_-_Comiss%C3%A3o_de_Desenvolvimento_Regional_e_Turismo_(54533216345).jpg",
+      "fonte_nome": "Wikimedia Commons",
+      "fonte_url": "https://commons.wikimedia.org/wiki/File:CDR_-_Comiss%C3%A3o_de_Desenvolvimento_Regional_e_Turismo_(54533216345).jpg"
+    },
+    "imagem_busca": {
+      "entidades": [
+        "Banco Central do Brasil",
+        "Cartão de crédito",
+        "Agência bancária"
+      ],
+      "lugares": [
+        "Sede do Banco Central do Brasil, Brasília",
+        "Setor financeiro de Brasília"
+      ],
+      "palavras_chave": [
+        "Brazil central bank credit card limits",
+        "Brazil credit card rotativo",
+        "Brazil bank office"
+      ]
+    },
+    "imagem_tentativas": 0,
+    "imagem_ultima_tentativa_em": null,
+    "selo_ia": "Conteúdo redigido com auxílio de inteligência artificial, a partir de fontes verificadas",
+    "traducoes": {
+      "es": {
+        "titulo": "Banco Central impone límites menores al rotativo en julio",
+        "lead": "A partir del 1 de julio, el Banco Central reducirá los límites de crédito rotativo para quienes usen la tarjeta de forma recurrente, tras exigir el cruce de datos consolidado desde el 1 de enero, para contener el sobreendeudamiento de las familias brasileñas."
+      },
+      "en": {
+        "titulo": "Central Bank imposes lower limits on revolving credit in July",
+        "lead": "From July 1, the Central Bank will cut revolving credit limits for recurring card users after requiring consolidated data cross‑checking from January 1, aiming to curb household over‑indebtedness in Brazil."
+      }
+    },
+    "atualizacao_de": "b3ac4cb1-a786-4cc5-934f-be47213ec166"
+  },
+  {
     "id": "1a18a65c-0203-4ac0-9e5d-63cf96cd0eed",
     "titulo": "Atualização: ONU agenda reunião de emergência sobre ataque dos EUA a Cuba",
     "lead": "O Conselho de Segurança da ONU convocou reunião extraordinária nesta terça‑feira (29) para analisar o ataque militar dos Estados Unidos a Cuba, pedido pela delegação cubana e apoiado por China e Rússia.",
