@@ -1,5 +1,64 @@
 [
   {
+    "id": "b3ac4cb1-a786-4cc5-934f-be47213ec166",
+    "titulo": "Multas de trânsito ficam digitais a partir de 1º de janeiro",
+    "lead": "A partir de 1º de janeiro de 2027, motoristas e proprietários de veículos receberão as notificações de infrações via aplicativo CNH e portal da Senatran, eliminando o papel.",
+    "categoria": "Política",
+    "pais": "Brasil",
+    "publicado_em": "2027-01-02T00:25:37.256682+00:00",
+    "fontes": [
+      "Agência Brasil"
+    ],
+    "url_fonte_original": "https://agenciabrasil.ebc.com.br/geral/noticia/2026-12/notificacoes-de-multas-passam-ser-digitais-partir-desta-sexta",
+    "imagem": {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b4/CI_-_Comiss%C3%A3o_de_Servi%C3%A7os_de_Infraestrutura_%2854533185213%29.jpg/1280px-CI_-_Comiss%C3%A3o_de_Servi%C3%A7os_de_Infraestrutura_%2854533185213%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "fonte": "Wikimedia Commons",
+      "licenca": "CC BY 2.0",
+      "licenca_url": "https://creativecommons.org/licenses/by/2.0",
+      "nivel_licenca": "cc_by",
+      "tipo_busca": "lugar",
+      "autor": "Agência Senado from Brasilia, Brazil",
+      "url_pagina": "https://commons.wikimedia.org/wiki/File:CI_-_Comiss%C3%A3o_de_Servi%C3%A7os_de_Infraestrutura_(54533185213).jpg",
+      "entidade": "Ministério dos Transportes, Brasília",
+      "verificada_em": "2027-01-02",
+      "photographer": "Agência Senado from Brasilia, Brazil",
+      "photographer_url": "https://commons.wikimedia.org/wiki/File:CI_-_Comiss%C3%A3o_de_Servi%C3%A7os_de_Infraestrutura_(54533185213).jpg",
+      "pexels_url": "https://commons.wikimedia.org/wiki/File:CI_-_Comiss%C3%A3o_de_Servi%C3%A7os_de_Infraestrutura_(54533185213).jpg",
+      "fonte_nome": "Wikimedia Commons",
+      "fonte_url": "https://commons.wikimedia.org/wiki/File:CI_-_Comiss%C3%A3o_de_Servi%C3%A7os_de_Infraestrutura_(54533185213).jpg"
+    },
+    "imagem_busca": {
+      "entidades": [
+        "Aplicativo CNH do Brasil",
+        "Portal de Serviços da Senatran",
+        "Ministério dos Transportes (Brasil)"
+      ],
+      "lugares": [
+        "Sede da Secretaria Nacional de Trânsito (Senatran), Brasília",
+        "Ministério dos Transportes, Brasília"
+      ],
+      "palavras_chave": [
+        "Brazil traffic fine digital notification app",
+        "CNH do Brasil app",
+        "Senatran portal"
+      ]
+    },
+    "imagem_tentativas": 0,
+    "imagem_ultima_tentativa_em": null,
+    "selo_ia": "Conteúdo redigido com auxílio de inteligência artificial, a partir de fontes verificadas",
+    "traducoes": {
+      "es": {
+        "titulo": "Multas de tránsito se vuelven digitales a partir del 1 de enero",
+        "lead": "A partir del 1 de enero de 2027, conductores y propietarios de vehículos recibirán las notificaciones de infracciones a través de la app CNH y el portal de la Senatran, eliminando el papel."
+      },
+      "en": {
+        "titulo": "Traffic fines go digital starting January 1",
+        "lead": "From January 1, 2027, drivers and vehicle owners will receive infringement notices via the CNH app and Senatran portal, ending paper notifications."
+      }
+    },
+    "atualizacao_de": null
+  },
+  {
     "id": "11391618-19b0-415e-90f7-d5ee8a61ee76",
     "titulo": "Chuva intensa alerta sete províncias dominicanas",
     "lead": "Hoje, fortes chuvas levaram o governo dominicano a declarar alertas em sete províncias, colocando em risco inundações e deslocamentos de comunidades locais, especialmente em áreas costeiras.",
